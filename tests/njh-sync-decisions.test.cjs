@@ -95,10 +95,10 @@ test('Kang Parkir and Manusia Silver sit on r=41.5, trees left door/use/spawn ti
  // offline 0.1.2: trees re-placed by tools/offline/layout (their canopies covered Toko Loak, stalls and houses)
  const moved={
   'jakarta-green-v5-22249':[37.5,22.0],
-  'jakarta-green-v5-22258':[10.0,50.0],
-  'jakarta-green-v5-22445':[37.5,37.5],
-  'jakarta-green-v5-22447':[10.0,57.0],
-  'jakarta-green-v5-22452':[25.0,57.0],
+  'jakarta-green-v5-22258':[25.0,57.0],
+  'jakarta-green-v5-22445':[-26.0,49.5],
+  'jakarta-green-v5-22447':[22.0,62.5],
+  'jakarta-green-v5-22452':[22.5,57.0],
   'jakarta-green-v5-22589':[-47.0,62.0]
  };
  for(const [id,pos] of Object.entries(moved)){
