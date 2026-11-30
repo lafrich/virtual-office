@@ -30,7 +30,7 @@ function walk(dir){const out=[];for(const e of fs.readdirSync(dir,{withFileTypes
 const voFiles=new Set();
 for(const p of VO_PATHS){const rel=p.replace(/^\/virtual-office\//,'').replace(/\/$/,'/index.html');if(fs.existsSync(path.join(REPO,rel))&&fs.statSync(path.join(REPO,rel)).isFile())voFiles.add(rel);}
 for(const d of DYNAMIC_DIRS)for(const f of walk(path.join(REPO,d)))voFiles.add(path.relative(REPO,f));
-for(const must of ['mainkan/index.html','world-builder/index.html','mainkan/config.js'])voFiles.add(must);
+for(const must of ['mainkan/index.html','world-builder/index.html','mainkan/config.js','mainkan/njh-offline-phone.css'])voFiles.add(must);
 const kept=[...voFiles].filter(r=>!PRUNE.some(rx=>rx.test(r))).sort();
 // --- transforms ------------------------------------------------------------------------------
 const RAW=/https:\/\/raw\.githubusercontent\.com\/lafrich\/virtual-life-asset-pipeline\/main\//g;
@@ -53,7 +53,11 @@ function rewrite(rel,s){
   if(rel.endsWith('index.html')){
     s=s.replace(/<script src="https:\/\/accounts\.google\.com\/gsi\/client"[^>]*><\/script>\n?/g,'');
     s=s.replace(/<head>/i,'<head>\n<script>window.NJH_OFFLINE=true;</script>');
-    if(rel==='mainkan/index.html')s=s.replace('<title>','<link rel="icon" href="data:,">\n<title>');
+    if(rel==='mainkan/index.html'){
+      s=s.replace('<title>','<link rel="icon" href="data:,">\n<title>');
+      // offline-only phone fixes (B1-B4 in tools/offline/audit); last in <head> so they win
+      s=s.replace(/<\/head>/i,'<link rel="stylesheet" href="njh-offline-phone.css">\n</head>');
+    }
   }
   return s;
 }

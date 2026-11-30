@@ -1,0 +1,20 @@
+/* Offline APK only: linked into mainkan/index.html by tools/offline/build-offline.mjs.
+ * Every rule is scoped to body.njh-offline (set by app.js setupOfflineMenu), so the live web
+ * is unaffected even if this file were served. Proposed for Layar to port into njh98.css:
+ *  B1 teal strip   : the full-screen play window must not keep .window's max-width/max-height.
+ *  B2 Profil panel : on a short touch screen show a compact panel (no avatar, smaller text).
+ *  B3 joystick     : cap the invisible hit zone so it stops eating map taps.
+ *  B4 door tooltip : smaller and lifted on touch so it doesn't sit mid-screen over the player. */
+body.njh-offline.njh-play .window,body.njh-offline.mainkan-playing.njh-play .window{max-width:none!important;max-height:none!important;left:0!important;right:0!important}
+body.njh-offline.njh-play #desktop{background:#000!important}
+@media (pointer:coarse) and (max-height:500px){
+ body.njh-offline #njhProfile{max-width:168px!important;font-size:10px}
+ body.njh-offline #njhProfile .w98-title{padding:1px 4px;font-size:10px;min-height:0}
+ body.njh-offline #njhProfile .njh-hudtabs button{padding:1px 6px;font-size:10px;min-height:0}
+ body.njh-offline #njhProfile .njh-avatar{display:none!important}
+ body.njh-offline #njhProfile .w98-body{padding:3px 5px}
+ body.njh-offline #njhProfile .njh-token{display:none!important}
+ body.njh-offline #njhProfile .njh-wallet{padding:1px 4px}
+ body.njh-offline .njh-joy{width:min(40%,250px)!important;height:min(62%,230px)!important}
+ body.njh-offline .njh-doortip{font-size:10px;padding:1px 4px;opacity:.92}
+}

@@ -18,12 +18,12 @@ const DATA_DB='jiwa-mechanics-v1',DATA_STORE='projects';
 const SITES=[
  {id:'fish',label:'Mancing',icon:'🎣',pattern:/sungai|river|danau|kolam|fishing|mancing/i,action:'fish',offset:[5,-5]},
  {id:'siomay_batagor',label:'Bang Siomay / Batagor',icon:'🥟',pattern:/siomay|batagor/i,action:'sell_fish',offset:[7,0],landing:[0,1]},
- {id:'pasar_ikan',label:'Pasar Ikan',icon:'🐟',pattern:/pasar.?ikan|fish.?market/i,action:'sell_fish',offset:[-7,3]},
+ {id:'pasar_ikan',label:'Pasar Ikan',icon:'🐟',pattern:/pasar.?ikan|fish.?market/i,action:'sell_fish',offset:[-7,3],landing:[0,1.8]},
  {id:'job_silver',jobId:'manusia_silver',label:'Kerja Manusia Silver',icon:'🪙',pattern:/manusia.?silver|street.performer/i,action:'work',offset:[-5,4]},
  {id:'job_pak_ogah',jobId:'pak_ogah',label:'Kerja Pak Ogah',icon:'🚦',pattern:/pak.?ogah/i,action:'work',offset:[-3,6]},
  {id:'job_kang_parkir',jobId:'kang_parkir',label:'Kerja Kang Parkir',icon:'🅿️',pattern:/kang.?parkir|parking.attendant/i,action:'work',offset:[-7,5]},
  {id:'premium_job',jobId:'kantor_premium',label:'Kerja Premium / Kantor',icon:'🏢',pattern:/kantor.?premium|premium.?job|office.?job/i,action:'work',offset:[-2,5]},
- {id:'loak',label:'Toko Loak',icon:'♻',pattern:/toko.?loak|babeh|pawnshop/i,action:'sell_loak',offset:[8,5]},
+ {id:'loak',label:'Toko Loak',icon:'♻',pattern:/toko.?loak|babeh|pawnshop/i,action:'sell_loak',offset:[8,5],landing:[0,2.6]},
  {id:'scavenge',label:'Titik Mulung',icon:'📦',pattern:/botol|kardus|sampah|trash|barang.?bekas|scavenge/i,action:'scavenge',offset:[-8,-3]},
  {id:'tree',label:'Pohon Buah',icon:'🌳',pattern:/\bpohon\b|\btree\b|mangga|jambu/i,action:'catch_fruit',offset:[-4,-8]},
  {id:'minimarket',label:'NJH Mart (Minimarket)',icon:'🛒',pattern:/minimarket|njh.?mart|swalayan|supermarket/i,action:'shop',offset:[4,-6]},
@@ -233,8 +233,30 @@ function persist(){
    const snap=typeof clock.snapshot==='function'?clock.snapshot():(typeof clock.get==='function'?clock.get():null);
    if(snap&&Number.isFinite(Number(snap.day)))state.visualClock={minute:Number(snap.minute),day:Number(snap.day),speed:Number(snap.speed)||1,paused:!!snap.paused};
   }
-  localStorage.setItem(dataKey(),JSON.stringify({schema:1,cityId:projectId,state}));
+  // Offline APK: remember where the player stood (outdoors only) so "Lanjutkan" resumes there.
+  let pos=null;
+  if(root.NJH_OFFLINE===true){
+   const inside=!!(bridge?.playInteriors?.active?.()||bridge?.interiorKind?.());
+   const p=bridge?.getPosition?.();
+   if(!inside&&p&&Number.isFinite(Number(p.x))&&Number.isFinite(Number(p.z)))pos={x:Math.round(Number(p.x)*100)/100,z:Math.round(Number(p.z)*100)/100};
+   else{try{pos=JSON.parse(localStorage.getItem(dataKey())||'null')?.pos||null;}catch{pos=null;}}
+  }
+  localStorage.setItem(dataKey(),JSON.stringify(pos?{schema:1,cityId:projectId,state,pos}:{schema:1,cityId:projectId,state}));
  }catch{}
+}
+// Offline APK: put the player back on the saved outdoor tile once the walk rig exists.
+function restorePosition(pos){
+ if(root.NJH_OFFLINE!==true||!pos||!Number.isFinite(Number(pos.x))||!Number.isFinite(Number(pos.z)))return;
+ let tries=0;const rev=sessionRevision;
+ const go=()=>{
+  if(!active||rev!==sessionRevision)return;
+  tries++;
+  let ok=false;
+  try{if(!bridge?.canStand||bridge.canStand(pos.x,pos.z))ok=!!bridge?.teleport?.(pos.x,pos.z);}catch{ok=false;}
+  if(ok){root.__njhRestoredPos={x:pos.x,z:pos.z};return;}
+  if(tries<12)root.setTimeout(go,500);
+ };
+ root.setTimeout(go,700);
 }
 // Save-on-hide (restored after the CP3 rollback): flush the autosave when the tab/app is hidden,
 // the page is unloaded (Android WebView backgrounding fires visibilitychange), plus a light 5 s interval
@@ -259,7 +281,8 @@ function disarmSavePersist(){
 function restore(){
  if(!RULES)return;
  let saved=null;
- try{const raw=JSON.parse(localStorage.getItem(dataKey())||'null');if(raw?.cityId===projectId)saved=raw.state;}catch{}
+ let savedPos=null;
+ try{const raw=JSON.parse(localStorage.getItem(dataKey())||'null');if(raw?.cityId===projectId){saved=raw.state;savedPos=raw.pos||null;}}catch{}
  // New saves take their start stats from config (balancing start.* when loaded).
  state=RULES.stateFrom(saved||{},config);
  if(saved&&saved.testSeed)state.testSeed=saved.testSeed;
@@ -267,6 +290,7 @@ function restore(){
  if(state.visualClock){
   try{bridge?.getClock?.()?.restore?.(state.visualClock);}catch{}
  }
+ if(saved&&savedPos)restorePosition(savedPos);
  const id=playerId(),rev=sessionRevision;
  if(id)startProfilesReady.then(()=>{if(!active||rev!==sessionRevision)return;
   if(applyStart(state,id,false)){

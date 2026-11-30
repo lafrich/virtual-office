@@ -3431,6 +3431,27 @@ if(njhMapPreview){
   const label=document.querySelector('.canvas-head .right');
   if(label)label.textContent='BOUNDED MAP · PINCH TO ZOOM';
  }catch{}
+ const __alphaCache=new WeakMap();
+ const __maskCache=new WeakMap();
+ function alphaMask(img){
+  if(__maskCache.has(img))return __maskCache.get(img);
+  let r=null;
+  try{const c=document.createElement('canvas');c.width=img.width;c.height=img.height;const g=c.getContext('2d');g.drawImage(img,0,0);
+   const d=g.getImageData(0,0,c.width,c.height).data;const a=new Uint8Array(c.width*c.height);
+   for(let i=0;i<a.length;i++)a[i]=d[i*4+3]>110?1:0;r={w:c.width,h:c.height,a};
+  }catch{r=null;}
+  __maskCache.set(img,r);return r;
+ }
+ function alphaTrim(img){
+  if(__alphaCache.has(img))return __alphaCache.get(img);
+  let r=null;
+  try{const c=document.createElement('canvas');c.width=img.width;c.height=img.height;const g=c.getContext('2d');g.drawImage(img,0,0);
+   const d=g.getImageData(0,0,c.width,c.height).data;let x0=c.width,y0=c.height,x1=-1,y1=-1;
+   for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++)if(d[(y*c.width+x)*4+3]>40){if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y;}
+   if(x1>=0)r=[x0/c.width,y0/c.height,(x1+1)/c.width,(y1+1)/c.height];
+  }catch{r=null;}
+  __alphaCache.set(img,r);return r;
+ }
  window.VLNjhMapPreviewRuntime=Object.freeze({
   map(){return {name:documentMap.map?.name||'',unbounded:documentMap.map?.unbounded===true,
    worldBounds:documentMap.map?.worldBounds||null,count:documentMap.objects.length};},
@@ -3438,6 +3459,136 @@ if(njhMapPreview){
    x:Number(o.x)||0,z:Number(o.z)||0,enterable:o.enterable===true,
    hasInterior:!!o.interior?.floors?.length,doorId:o.njhDoorId||null,
    template:o.njhInteriorTemplate||null}));},
+  // Offline audit hook: footprint (style rules) + projected sprite bbox per object.
+  layout(){
+   const v=new THREE.Vector3(),box=new THREE.Box3();
+   return documentMap.objects.map(o=>{
+    let fp=null;try{fp=style.footprint(o,assetByName);}catch{}
+    const root=owners.get(o.id);let sb=null;
+    if(root){
+     root.updateWorldMatrix(true,true);box.makeEmpty();
+     root.traverse(n=>{if(n.isMesh&&n.visible!==false&&n.geometry){n.geometry.computeBoundingBox?.();
+      if(n.geometry.boundingBox){const b=n.geometry.boundingBox.clone().applyMatrix4(n.matrixWorld);box.union(b);}}});
+     if(!box.isEmpty()){
+      let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+      for(const X of [box.min.x,box.max.x])for(const Y of [box.min.y,box.max.y])for(const Z of [box.min.z,box.max.z]){
+       v.set(X,Y,Z).project(camera);x0=Math.min(x0,v.x);x1=Math.max(x1,v.x);y0=Math.min(y0,v.y);y1=Math.max(y1,v.y);}
+      sb=[x0,y0,x1,y1];
+     }
+    }
+    let order=null;root?.traverse(n=>{if(n.isMesh&&order==null)order=n.renderOrder;});
+    // Alpha-trimmed screen rect of billboard planes (what the eye actually sees).
+    let ab=null;
+    root?.traverse(n=>{
+     if(!n.isMesh||!n.geometry?.parameters||n.geometry.type!=='PlaneGeometry')return;
+     const img=n.material?.map?.image;if(!img||!(img.width>0))return;
+     const t=alphaTrim(img);if(!t)return;
+     const {width:w,height:h}=n.geometry.parameters;
+     n.updateWorldMatrix(true,false);
+     let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+     for(const fx of [t[0],t[2]])for(const fy of [t[1],t[3]]){
+      v.set(-w/2+fx*w,h/2-fy*h,0).applyMatrix4(n.matrixWorld).project(camera);
+      x0=Math.min(x0,v.x);x1=Math.max(x1,v.x);y0=Math.min(y0,v.y);y1=Math.max(y1,v.y);}
+     ab=ab?[Math.min(ab[0],x0),Math.min(ab[1],y0),Math.max(ab[2],x1),Math.max(ab[3],y1)]:[x0,y0,x1,y1];
+    });
+    return {id:o.id,type:o.type,asset:o.asset||'',name:o.name||'',x:Number(o.x)||0,z:Number(o.z)||0,
+     rotation:Number(o.rotation)||0,scale:Number(o.scale)||1,cat:style.category(o,assetByName),fp,sb,ab,order,
+     collision:o.collision!==false,layer:o.layer||''};
+   });
+  },
+  // Pixel-accurate sprite overlap: pairs of static billboards whose OPAQUE pixels
+  // cover the same screen point. area = overlapped screen area in tile units².
+  // Opaque silhouette of every static sprite in screen tile units, relative to the
+  // screen point of its ground anchor (x,0,z). Billboards face the camera, so the
+  // silhouette is translation-invariant: an offline solver can test new positions.
+  spriteMasks(opts={}){
+   const step=Number(opts.step)||0.1;
+   const sx=(camera.right-camera.left)/2/(camera.zoom||1),sy=(camera.top-camera.bottom)/2/(camera.zoom||1);
+   const v=new THREE.Vector3();const res=[];
+   const byRoot=new Map();
+   for(const e of billboardSprites){if(e.root&&e.plane)(byRoot.get(e.root)||byRoot.set(e.root,[]).get(e.root)).push(e.plane);}
+   for(const o of documentMap.objects){
+    const root=owners.get(o.id);if(!root||!byRoot.has(root))continue;
+    if(['avatar','npc','pedestrian','crowd','quest_npc','vehicle','marker'].includes(o.type))continue;
+    v.set(Number(o.x)||0,0,Number(o.z)||0).project(camera);const ax=v.x*sx,ay=v.y*sy;
+    const planes=[];
+    for(const n of byRoot.get(root)){
+     if(!n.visible||n.geometry?.type!=='PlaneGeometry')continue;
+     const img=n.material?.map?.image;if(!img||!(img.width>0))continue;
+     const m=alphaMask(img);if(!m)continue;
+     const {width:w,height:h}=n.geometry.parameters;n.updateWorldMatrix(true,false);
+     const P=(lx,ly)=>{v.set(lx,ly,0).applyMatrix4(n.matrixWorld).project(camera);return [v.x*sx-ax,v.y*sy-ay];};
+     const p0=P(-w/2,h/2),p1=P(w/2,h/2),p2=P(-w/2,-h/2);
+     const AX=[p1[0]-p0[0],p1[1]-p0[1]],AY=[p2[0]-p0[0],p2[1]-p0[1]];
+     const det=AX[0]*AY[1]-AX[1]*AY[0];if(Math.abs(det)<1e-9)continue;
+     planes.push({p0,AX,AY,det,m,xs:[p0[0],p1[0],p2[0],p0[0]+AX[0]+AY[0]],ys:[p0[1],p1[1],p2[1],p0[1]+AX[1]+AY[1]]});
+    }
+    if(!planes.length)continue;
+    const X0=Math.min(...planes.flatMap(q=>q.xs)),X1=Math.max(...planes.flatMap(q=>q.xs)),Y0=Math.min(...planes.flatMap(q=>q.ys)),Y1=Math.max(...planes.flatMap(q=>q.ys));
+    const i0=Math.floor(X0/step),i1=Math.ceil(X1/step),j0=Math.floor(Y0/step),j1=Math.ceil(Y1/step);
+    const rows=[];
+    for(let j=j0;j<=j1;j++){const Y=(j+.5)*step;let run=null;const r=[];
+     for(let i=i0;i<=i1;i++){const X=(i+.5)*step;let op=false;
+      for(const q of planes){const dx=X-q.p0[0],dy=Y-q.p0[1];const u=(dx*q.AY[1]-dy*q.AY[0])/q.det,w=(q.AX[0]*dy-q.AX[1]*dx)/q.det;
+       if(u<0||u>=1||w<0||w>=1)continue;if(q.m.a[Math.floor(w*q.m.h)*q.m.w+Math.floor(u*q.m.w)]){op=true;break;}}
+      if(op){if(run)run[1]=i;else{run=[i,i];r.push(run);}}else run=null;}
+     if(r.length)rows.push([j,r]);}
+    let fp=null;try{fp=style.footprint(o,assetByName);}catch{}
+    res.push({id:o.id,name:o.name||'',asset:o.asset||'',x:Number(o.x)||0,z:Number(o.z)||0,cat:style.category(o,assetByName),fp,rows,
+     order:planes.length?byRoot.get(root)[0].renderOrder:null});
+   }
+   return {step,objects:res};
+  },
+  spriteOverlaps(opts={}){
+   const step=Number(opts.step)||0.08,min=Number(opts.min)||0.02;
+   const sx=(camera.right-camera.left)/2/(camera.zoom||1),sy=(camera.top-camera.bottom)/2/(camera.zoom||1);
+   const v=new THREE.Vector3();
+   const items=[];
+   const byRoot=new Map();
+   for(const e of billboardSprites){if(e.root&&e.plane)(byRoot.get(e.root)||byRoot.set(e.root,[]).get(e.root)).push(e.plane);}
+   for(const o of documentMap.objects){
+    const root=owners.get(o.id);if(!root||!byRoot.has(root))continue;
+    if(['avatar','npc','pedestrian','crowd','quest_npc','vehicle','marker'].includes(o.type))continue;
+    const planes=[];
+    for(const n of byRoot.get(root)){
+     if(!n.visible||n.geometry?.type!=='PlaneGeometry')continue;
+     const img=n.material?.map?.image;if(!img||!(img.width>0))continue;
+     const m=alphaMask(img);if(!m)continue;
+     const {width:w,height:h}=n.geometry.parameters;n.updateWorldMatrix(true,false);
+     const P=(lx,ly)=>{v.set(lx,ly,0).applyMatrix4(n.matrixWorld).project(camera);return [v.x*sx,v.y*sy];};
+     const p0=P(-w/2,h/2),p1=P(w/2,h/2),p2=P(-w/2,-h/2);
+     const ax=[p1[0]-p0[0],p1[1]-p0[1]],ay=[p2[0]-p0[0],p2[1]-p0[1]];
+     const det=ax[0]*ay[1]-ax[1]*ay[0];if(Math.abs(det)<1e-9)continue;
+     const t=alphaTrim(img)||[0,0,1,1];
+     let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+     for(const fx of [t[0],t[2]])for(const fy of [t[1],t[3]]){const X=p0[0]+ax[0]*fx+ay[0]*fy,Y=p0[1]+ax[1]*fx+ay[1]*fy;
+      x0=Math.min(x0,X);x1=Math.max(x1,X);y0=Math.min(y0,Y);y1=Math.max(y1,Y);}
+     planes.push({p0,ax,ay,det,m,bb:[x0,y0,x1,y1],order:n.renderOrder});
+    }
+    if(!planes.length)continue;
+    const bb=planes.reduce((a,q)=>[Math.min(a[0],q.bb[0]),Math.min(a[1],q.bb[1]),Math.max(a[2],q.bb[2]),Math.max(a[3],q.bb[3])],[1e9,1e9,-1e9,-1e9]);
+    items.push({o,planes,bb,order:planes[0].order});
+   }
+   const opaque=(it,X,Y)=>{for(const q of it.planes){const dx=X-q.p0[0],dy=Y-q.p0[1];
+     const u=(dx*q.ay[1]-dy*q.ay[0])/q.det,w=(q.ax[0]*dy-q.ax[1]*dx)/q.det;
+     if(u<0||u>=1||w<0||w>=1)continue;const px=Math.floor(u*q.m.w),py=Math.floor(w*q.m.h);
+     if(q.m.a[py*q.m.w+px])return true;}return false;};
+   const out=[];
+   for(let i=0;i<items.length;i++)for(let j=i+1;j<items.length;j++){
+    const A=items[i],B=items[j];
+    const X0=Math.max(A.bb[0],B.bb[0]),X1=Math.min(A.bb[2],B.bb[2]),Y0=Math.max(A.bb[1],B.bb[1]),Y1=Math.min(A.bb[3],B.bb[3]);
+    if(X1<=X0||Y1<=Y0)continue;
+    // base band = lowest 35% of each sprite's opaque rect (ground contact, doors, counters)
+    const bandA=A.bb[1]+(A.bb[3]-A.bb[1])*.35,bandB=B.bb[1]+(B.bb[3]-B.bb[1])*.35;
+    let n=0,na=0,nb=0;for(let X=X0+step/2;X<X1;X+=step)for(let Y=Y0+step/2;Y<Y1;Y+=step)if(opaque(A,X,Y)&&opaque(B,X,Y)){n++;if(Y<bandA)na++;if(Y<bandB)nb++;}
+    const area=n*step*step;if(area<min)continue;
+    out.push({a:A.o.id,b:B.o.id,an:A.o.name||A.o.asset,bn:B.o.name||B.o.asset,area:+area.toFixed(3),
+     baseA:+(na*step*step).toFixed(3),baseB:+(nb*step*step).toFixed(3),bbA:A.bb.map(x=>+x.toFixed(2)),bbB:B.bb.map(x=>+x.toFixed(2)),
+     A:{x:+A.o.x,z:+A.o.z,order:A.order},B:{x:+B.o.x,z:+B.o.z,order:B.order}});
+   }
+   return out;
+  },
+  camInfo(){return {dir:{x:direction.x,y:direction.y,z:direction.z},zoom:camera.zoom,l:camera.left,r:camera.right,t:camera.top,b:camera.bottom};},
   walkPos(){const r=rigs.get(walkActorId)?.root;return r?{x:r.position.x,z:r.position.z,id:walkActorId,mode}:null;},
   setWalk(){setMode('walk');return !!walkActorId;},
   teleport(x,z){
