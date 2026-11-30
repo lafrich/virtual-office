@@ -74,7 +74,8 @@ def audit(objs, S, strict_region=None, min_area=0.02):
             if base>0.05: rs.append('covers-base')
             if side and ar>0.05: rs.append('side-by-side')
             arA=len(S.by[a['id']]['cells'])*S.step**2; arB=len(S.by[b['id']]['cells'])*S.step**2
-            if strict_region and ar>0.10*min(arA,arB) and any(strict_region[0]<=o['x']<=strict_region[1] and strict_region[2]<=o['z']<=strict_region[3] for o in (a,b)): rs.append('strict-region')
+            regs=strict_region if (strict_region and isinstance(strict_region[0],(list,tuple))) else ([strict_region] if strict_region else [])
+            if ar>0.02 and any(R[0]<=o['x']<=R[1] and R[2]<=o['z']<=R[3] for R in regs for o in (a,b)): rs.append('strict-region')
             rec=dict(a=a['id'],b=b['id'],an=a.get('name'),bn=b.get('name'),area=round(ar,2),base=round(base,2),reasons=rs)
             (hard if rs else soft).append(rec)
     return dict(fp=fph,hard=hard,soft=soft)

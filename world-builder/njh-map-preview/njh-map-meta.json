@@ -12,7 +12,7 @@
  },
  "bounds": {
   "minC": -57,
-  "maxC": -6,
+  "maxC": 44,
   "minR": 14,
   "maxR": 76
  },
@@ -54,7 +54,7 @@
    "objectId": "njh-kos-noor",
    "interiorTemplate": "njh_kos_ichsan",
    "homeSpawn": [
-    -26.25,
+    -27.25,
     71.5
    ],
    "partnerPlayer": "t_noor",
@@ -68,7 +68,7 @@
    "objectId": "njh-kos-noor",
    "interiorTemplate": "njh_kos_noor",
    "homeSpawn": [
-    -26.25,
+    -27.25,
     71.5
    ],
    "partnerPlayer": "t_ichsan",
@@ -272,22 +272,22 @@
    "label": "Laundry Kiloan",
    "facing": "sw",
    "doorPoint": [
-    -46.5,
-    41.0
+    -48.5,
+    39.0
    ],
    "useTile": [
-    -47,
-    41
+    -49.0,
+    39.0
    ],
    "usePoint": [
-    -46.5,
-    41.5
+    -48.5,
+    39.5
    ],
    "footprintRect": [
-    -48.0,
-    -45.0,
-    37.0,
-    41.0
+    -50.0,
+    -47.0,
+    35.0,
+    39.0
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null
@@ -301,20 +301,20 @@
    "label": "Warung Madura (warung pojok)",
    "facing": "sw",
    "doorPoint": [
-    -43.5,
+    -42.0,
     41.0
    ],
    "useTile": [
-    -44,
-    41
+    -42.5,
+    41.0
    ],
    "usePoint": [
-    -43.5,
+    -42.0,
     41.5
    ],
    "footprintRect": [
-    -45.0,
-    -42.0,
+    -43.5,
+    -40.5,
     38.0,
     41.0
    ],
@@ -332,22 +332,22 @@
    "label": "Warteg (warung makan)",
    "facing": "sw",
    "doorPoint": [
-    -39.5,
-    41.0
+    -38.5,
+    39.0
    ],
    "useTile": [
-    -40,
-    41
+    -39.0,
+    39.0
    ],
    "usePoint": [
-    -39.5,
-    41.5
+    -38.5,
+    39.5
    ],
    "footprintRect": [
-    -41.0,
-    -38.0,
-    38.0,
-    41.0
+    -40.0,
+    -37.0,
+    36.0,
+    39.0
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null
@@ -362,21 +362,21 @@
    "facing": "sw",
    "doorPoint": [
     -38.5,
-    51.0
+    50.0
    ],
    "useTile": [
-    -39,
-    51
+    -39.0,
+    50.0
    ],
    "usePoint": [
     -38.5,
-    51.5
+    50.5
    ],
    "footprintRect": [
     -40.0,
     -37.0,
-    48.0,
-    51.0
+    47.0,
+    50.0
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -392,20 +392,20 @@
    "label": "Rumah Ichsan",
    "facing": "sw",
    "doorPoint": [
-    -45.5,
+    -45.0,
     57.0
    ],
    "useTile": [
-    -46,
-    57
+    -45.5,
+    57.0
    ],
    "usePoint": [
-    -45.5,
+    -45.0,
     57.5
    ],
    "footprintRect": [
-    -47.0,
-    -44.0,
+    -46.5,
+    -43.5,
     53.8,
     57.0
    ],
@@ -450,20 +450,20 @@
    "label": "WC / Mandi Umum",
    "facing": "sw",
    "doorPoint": [
-    -43.0,
+    -39.5,
     71.0
    ],
    "useTile": [
-    -43,
-    71
+    -39.5,
+    71.0
    ],
    "usePoint": [
-    -43.0,
+    -39.5,
     71.5
    ],
    "footprintRect": [
-    -45.0,
-    -41.0,
+    -41.5,
+    -37.5,
     67.3,
     71.0
    ],
@@ -479,20 +479,20 @@
    "label": "Kost Cove (lobi)",
    "facing": "sw",
    "doorPoint": [
-    -26.25,
+    -27.25,
     71.0
    ],
    "useTile": [
-    -27,
-    71
+    -28.0,
+    71.0
    ],
    "usePoint": [
-    -26.25,
+    -27.25,
     71.5
    ],
    "footprintRect": [
-    -29.0,
-    -23.5,
+    -30.0,
+    -24.5,
     66.4,
     71.0
    ],
@@ -508,20 +508,20 @@
    "label": "Warung nasi Sunda · Jakarta",
    "facing": "sw",
    "doorPoint": [
-    -21.15,
+    -21.65,
     71.0
    ],
    "useTile": [
-    -22,
-    71
+    -22.5,
+    71.0
    ],
    "usePoint": [
-    -21.15,
+    -21.65,
     71.5
    ],
    "footprintRect": [
-    -23.0,
-    -19.3,
+    -23.5,
+    -19.8,
     67.6,
     71.0
    ],
@@ -540,21 +540,21 @@
    "facing": "sw",
    "doorPoint": [
     -17.0,
-    71.0
+    70.0
    ],
    "useTile": [
-    -17,
-    71
+    -17.0,
+    70.0
    ],
    "usePoint": [
     -17.0,
-    71.5
+    70.5
    ],
    "footprintRect": [
     -19.0,
     -15.0,
-    67.3,
-    71.0
+    66.3,
+    70.0
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -601,22 +601,22 @@
    "label": "Mushola Kampung",
    "facing": "sw",
    "doorPoint": [
-    -16.25,
-    26.1
+    -15.75,
+    25.6
    ],
    "useTile": [
-    -17,
-    26
+    -16.5,
+    25.5
    ],
    "usePoint": [
-    -16.25,
-    26.6
+    -15.75,
+    26.1
    ],
    "footprintRect": [
-    -19.0,
-    -13.5,
-    21.5,
-    26.1
+    -18.5,
+    -13.0,
+    21.0,
+    25.6
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -633,22 +633,22 @@
    "pending": false,
    "facing": "sw",
    "doorPoint": [
-    -26.0,
-    38.0
+    -28.0,
+    35.0
    ],
    "useTile": [
-    -26,
-    38
+    -28.0,
+    35.0
    ],
    "usePoint": [
-    -26.0,
-    38.5
+    -28.0,
+    35.5
    ],
    "footprintRect": [
-    -26.625,
-    -25.375,
-    37.0,
-    38.0
+    -28.625,
+    -27.375,
+    34.0,
+    35.0
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -665,22 +665,22 @@
    "pending": false,
    "facing": "sw",
    "doorPoint": [
-    -19.0,
-    38.0
+    -20.5,
+    37.0
    ],
    "useTile": [
-    -19,
-    38
+    -20.5,
+    37.0
    ],
    "usePoint": [
-    -19.0,
-    38.5
+    -20.5,
+    37.5
    ],
    "footprintRect": [
-    -19.625,
-    -18.375,
-    37.0,
-    38.0
+    -21.125,
+    -19.875,
+    36.0,
+    37.0
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -696,22 +696,22 @@
    "label": "NJH Mart (Minimarket)",
    "facing": "sw",
    "doorPoint": [
-    -26.5,
-    58.0
+    -27.0,
+    59.0
    ],
    "useTile": [
-    -27,
-    58
+    -27.5,
+    59.0
    ],
    "usePoint": [
-    -26.5,
-    58.5
+    -27.0,
+    59.5
    ],
    "footprintRect": [
-    -29.0,
-    -24.0,
-    54.0,
-    58.0
+    -29.5,
+    -24.5,
+    55.0,
+    59.0
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -726,8 +726,8 @@
    "kind": "sit",
    "side": "front",
    "usePoint": [
-    -49.0,
-    41.5
+    -42.5,
+    50.0
    ],
    "asset": "pipeline:pos_ronda",
    "baymaxInteractionId": null,
@@ -739,8 +739,8 @@
    "kind": "sit",
    "side": "front",
    "usePoint": [
-    -19.0,
-    58.5
+    -22.0,
+    57.0
    ],
    "asset": "pipeline:pos_ronda",
    "baymaxInteractionId": null,
@@ -752,8 +752,8 @@
    "kind": "buy_sell",
    "side": "front",
    "usePoint": [
-    -23.0,
-    25.5
+    -20.5,
+    28.0
    ],
    "asset": "pipeline:lapak_barang_bekas",
    "baymaxInteractionId": null,
@@ -765,8 +765,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -27.5,
-    31.3
+    -28.0,
+    30.8
    ],
    "asset": "pipeline:id200_pasar_lapak_sayur_segar",
    "baymaxInteractionId": null,
@@ -778,8 +778,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -24.0,
-    31.3
+    -20.5,
+    32.8
    ],
    "asset": "pipeline:id200_pasar_lapak_buah_lokal",
    "baymaxInteractionId": null,
@@ -791,8 +791,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -20.5,
-    31.3
+    -13.0,
+    35.3
    ],
    "asset": "pipeline:id200_pasar_lapak_ikan_basah",
    "baymaxInteractionId": null,
@@ -804,8 +804,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -17.0,
-    31.3
+    10.0,
+    32.4
    ],
    "asset": "pipeline:id200_pasar_lapak_bumbu_dapur",
    "baymaxInteractionId": null,
@@ -817,8 +817,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -27.5,
-    35.3
+    -1.5,
+    24.4
    ],
    "asset": "pipeline:id200_pasar_lapak_ikan_basah",
    "baymaxInteractionId": null,
@@ -830,8 +830,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -24.0,
-    35.3
+    -3.5,
+    26.9
    ],
    "asset": "pipeline:id200_pasar_lapak_bumbu_dapur",
    "baymaxInteractionId": null,
@@ -843,8 +843,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -20.5,
-    35.3
+    2.5,
+    35.9
    ],
    "asset": "pipeline:id200_pasar_lapak_ayam_potong",
    "baymaxInteractionId": null,
@@ -856,8 +856,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -17.0,
-    35.3
+    -1.0,
+    37.4
    ],
    "asset": "pipeline:id200_pasar_tenda_biru_pasar",
    "baymaxInteractionId": null,
@@ -869,8 +869,8 @@
    "kind": "sit",
    "side": "front",
    "usePoint": [
-    -13.0,
-    38.5
+    -12.0,
+    39.0
    ],
    "asset": "pipeline:pos_ronda",
    "baymaxInteractionId": null,
@@ -883,8 +883,8 @@
    "side": "front",
    "pending": true,
    "usePoint": [
-    -50.375,
-    44.0
+    -49.875,
+    43.0
    ],
    "asset": "object:njh_dermaga_mancing",
    "baymaxInteractionId": null,
@@ -911,7 +911,7 @@
    "side": "front",
    "usePoint": [
     -50.5,
-    67.5
+    68.0
    ],
    "useTile": [
     -51,
@@ -954,8 +954,8 @@
    "side": "front",
    "pending": true,
    "usePoint": [
-    -27.5,
-    40.5
+    -29.0,
+    39.5
    ],
    "asset": "object:njh_lapak_silver",
    "baymaxInteractionId": null,
@@ -982,8 +982,8 @@
    "side": "front",
    "pending": true,
    "usePoint": [
-    -19.5,
-    26.5
+    -21.5,
+    23.5
    ],
    "asset": "object:njh_kotak_amal",
    "baymaxInteractionId": null,
@@ -1049,8 +1049,8 @@
    "kind": "sell_fish",
    "side": "front",
    "usePoint": [
-    -20.5,
-    31.0
+    -13.0,
+    35.0
    ],
    "asset": "pipeline:id200_pasar_lapak_ikan_basah"
   },
@@ -1060,8 +1060,8 @@
    "kind": "sell_fish",
    "side": "front",
    "usePoint": [
-    -22.5,
-    38.5
+    -21.0,
+    41.0
    ],
    "asset": "pipeline:id_mainkan_siomay_cart"
   },
@@ -1071,8 +1071,8 @@
    "kind": "sleep",
    "side": "front",
    "usePoint": [
-    -51.5,
-    64.5
+    -50.0,
+    61.0
    ],
    "asset": "pipeline:id200_pasar_tenda_biru_pasar"
   },
@@ -1082,8 +1082,8 @@
    "kind": "arrest",
    "side": "front",
    "usePoint": [
-    -49.0,
-    41.5
+    -42.5,
+    50.0
    ],
    "asset": "pipeline:pos_ronda"
   },
@@ -1104,8 +1104,8 @@
    "kind": "scavenge",
    "side": "any",
    "usePoint": [
-    -47.5,
-    26.25
+    -51.0,
+    24.75
    ],
    "asset": "pipeline:tong_sampah"
   },
@@ -1137,8 +1137,8 @@
    "kind": "scavenge",
    "side": "any",
    "usePoint": [
-    -47.5,
-    52.25
+    -48.0,
+    41.75
    ],
    "asset": "pipeline:tong_sampah"
   },
@@ -1170,8 +1170,8 @@
    "kind": "scavenge",
    "side": "any",
    "usePoint": [
-    -47.5,
-    64.25
+    -44.5,
+    59.75
    ],
    "asset": "pipeline:tong_sampah"
   },
@@ -1203,8 +1203,8 @@
    "kind": "scavenge",
    "side": "any",
    "usePoint": [
-    -24.5,
-    65.25
+    -18.5,
+    63.25
    ],
    "asset": "pipeline:tong_sampah"
   },
@@ -1258,8 +1258,8 @@
    "kind": "scavenge",
    "side": "any",
    "usePoint": [
-    -51.5,
-    29.25
+    -45.5,
+    28.25
    ],
    "asset": "pipeline:tong_sampah"
   },
@@ -1753,8 +1753,8 @@
    "asset": "object:njh_dermaga_mancing",
    "source": "/workspace/lfb-placeholders-v2 (njh_dermaga_mancing)",
    "minCorner": {
-    "c": -52,
-    "r": 43
+    "c": -51.5,
+    "r": 42.0
    },
    "footprintRotated": [
     1,
@@ -1770,8 +1770,8 @@
    "asset": "object:njh_lapak_silver",
    "source": "/workspace/lfb-placeholders-v2 (njh_lapak_silver)",
    "minCorner": {
-    "c": -28,
-    "r": 39
+    "c": -29.5,
+    "r": 38.0
    },
    "footprintRotated": [
     1,
@@ -1804,8 +1804,8 @@
    "asset": "object:njh_kotak_amal",
    "source": "/workspace/lfb-placeholders-v2 (njh_kotak_amal)",
    "minCorner": {
-    "c": -20,
-    "r": 25
+    "c": -22.0,
+    "r": 22.0
    },
    "footprintRotated": [
     1,
@@ -1821,8 +1821,8 @@
    "asset": "studio:br-warung-pecel-lele",
    "source": "/workspace/lfb-quality-guide/demo/bangunan-tenda/br-warung-pecel-lele.json",
    "minCorner": {
-    "c": -28,
-    "r": 36
+    "c": -30.0,
+    "r": 33.0
    },
    "footprintRotated": [
     4,
@@ -1838,8 +1838,8 @@
    "asset": "studio:br-lapak-sate-madura",
    "source": "/workspace/lfb-quality-guide/demo/bangunan-tenda/br-lapak-sate-madura.json",
    "minCorner": {
-    "c": -21,
-    "r": 36
+    "c": -22.5,
+    "r": 35.0
    },
    "footprintRotated": [
     4,
@@ -1935,27 +1935,27 @@
    "spotId": "njh-fishing-spot-kali-selatan",
    "label": "Tempat Mancing Kali Selatan",
    "x": -51.5,
-   "z": 68.0,
+   "z": 68.5,
    "source": "world",
    "objectId": "njh-fishing-spot-kali-selatan",
    "action": "fish",
    "rangeOk": 2.5,
    "useTile": [
-    -51,
-    67
+    -51.0,
+    67.5
    ],
    "usePoint": [
     -50.5,
-    67.5
+    68.0
    ],
    "waterTiles": [
     [
-     -53,
-     67
+     -53.0,
+     67.5
     ],
     [
-     -53,
-     68
+     -53.0,
+     68.5
     ]
    ],
    "zone": "zone_kali",

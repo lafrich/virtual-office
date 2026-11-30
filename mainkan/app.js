@@ -479,6 +479,7 @@ function defaultFreshCharacter(){
 function startup(){
  if(booted)return;
  booted=true;setLoginMode('login');
+ if(window.NJH_OFFLINE===true)document.body.classList.add('njh-offline');
  if(offlineMode)setupOfflineMenu();
  if(freshMode){
   guest=true;session=null;testPlayerId='';firstTime=true;

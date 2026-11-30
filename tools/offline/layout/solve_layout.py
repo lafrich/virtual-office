@@ -23,17 +23,18 @@ SHIFT=25
 if EXPAND and mp['worldBounds']['maxX']<=-5:
     new={}
     for (c,r),t in list(cells.items()):
-        if -31<=c<=-7 and t!='plaza': new[(c+SHIFT,r)]=t          # middle block + east road copied east
+        if -31<=c<=-7:
+            if t!='plaza' or 20<=r<=40: new[(c+SHIFT,r)]=t        # block 1 east (+ its road): Pasar Timur plaza kept
+            if t!='plaza': new[(c+2*SHIFT,r)]=t                   # block 2 east (+ road): kampung, no plaza
     for r in range(14,77):
         t=cells.get((-6,r))
-        if t: new[(19,r)]=t                         # outer sidewalk column
-    # the old outer sidewalk column c=-6 becomes the new block's west sidewalk (copy of c=-31)
+        if t: new[(44,r)]=t                         # outer sidewalk column
     for (c,r),t in new.items(): cells[(c,r)]=t
     mp['terrain']['cells']=[{'c':c,'r':r,'type':t} for (c,r),t in sorted(cells.items(),key=lambda k:(k[0][1],k[0][0]))]
-    mp['worldBounds']={'minX':-57,'maxX':20,'minZ':14,'maxZ':77}
+    mp['worldBounds']={'minX':-57,'maxX':45,'minZ':14,'maxZ':77}
     mp['presetBounds']=dict(mp['worldBounds'])
-    mp['worldBoundsNote']='Offline APK: map extended east by one block (c -6..19). Players/NPCs stay inside minX=-57,maxX=20,minZ=14,maxZ=77.'
-    meta['bounds']={'minC':-57,'maxC':19,'minR':14,'maxR':76}
+    mp['worldBoundsNote']='Offline APK 0.1.2: map extended east by two blocks (c -6..44: Pasar Timur + Kampung Timur, roads c 15..18 and 40..43). Players/NPCs stay inside minX=-57,maxX=45,minZ=14,maxZ=77.'
+    meta['bounds']={'minC':-57,'maxC':44,'minR':14,'maxR':76}
 WB=mp['worldBounds']
 def ttype(c,r): return cells.get((c,r),'grass')
 FORBID={'road','river','drain'}
@@ -55,7 +56,9 @@ def flood():
 flood()
 def block_of(x,z): return comp.get((math.floor(x),math.floor(z)))
 MARKET=(-31,-11,20,40.9)   # strict: zero sprite overlap
-def in_market(x,z): return MARKET[0]<=x<=MARKET[1] and MARKET[2]<=z<=MARKET[3]
+MARKET2=(-6,14,20,40.9)   # Pasar Timur (east expansion), same strict rule
+def in_m2(x,z): return MARKET2[0]-1<=x<=MARKET2[1]+1 and MARKET2[2]-1<=z<=MARKET2[3]+1
+def in_market(x,z): return (MARKET[0]<=x<=MARKET[1] and MARKET[2]<=z<=MARKET[3]) or (MARKET2[0]<=x<=MARKET2[1] and MARKET2[2]<=z<=MARKET2[3])
 AREA={k:len(e['cells'])*S.step*S.step for k,e in S.by.items()}
 # ---------------- object classes --------------------------------------------------------
 ACTOR={'avatar','npc','pedestrian','crowd','quest_npc','vehicle','marker'}
@@ -111,6 +114,9 @@ def valid(o,x,z):
     for (ux,uz) in own:
         tt=ttype(math.floor(ux),math.floor(uz))
         if tt in FORBID and tt not in o['_allow']: return False
+    mk=o.get('_market')
+    if mk and not in_market(x,z): return False
+    if not mk and in_m2(x,z): return False
     if c=='tree' and (in_market(x-1,z-1) or in_market(x+1,z+1) or in_market(x,z)): return False
     gap=0.25 if solid(o) else 0.0
     for p in placed:
@@ -121,7 +127,7 @@ def valid(o,x,z):
         ar,ba,bb,_=L.sprite_pair(S,o['id'],(x,z),p['id'],(p['x'],p['z']))
         if ar<0.02: continue
         strict=in_market(x,z) or in_market(p['x'],p['z'])
-        if strict and ar>0.10*min(AREA[o['id']],AREA[p['id']]): return False
+        if strict: return False
         t=L.iso_truth((x,z,fp),(p['x'],p['z'],p['fp']))
         if t==0: t=1 if (p['x']+p['z'])>(x+z) else -1
         base=ba if t>0 else bb
@@ -142,14 +148,16 @@ for o in fixed:
     placed.append(dict(id=o['id'],x=o['x'],z=o['z'],fp=fp_of(o) or [1,1],solid=False))
 for o in movable:
     o['_x0'],o['_z0']=o['x'],o['z']
+    o['_market']=in_market(o['x'],o['z']) and o['id'] not in PIN and not doors.get(o['id']) and cat_of(o)!='tree'
     o['_allow']={ttype(cc,rr) for (cc,rr) in fp_tiles(o['x'],o['z'],fp_of(o))}|{ttype(math.floor(u[0]),math.floor(u[1])) for u in door_points(o,0,0)}
     spot=None
     for (x,z) in candidates(o, 2 if o['id'] in PIN else 14):
         if valid(o,x,z): spot=(x,z); break
-    if spot is None and EXPAND and not doors.get(o['id']) and not inter.get(o['id']):
+    if spot is None and EXPAND and not doors.get(o['id']) and (o['_market'] or not inter.get(o['id'])):
         o['_anyblock']=True
-        ex=[(x,z) for x in [v*0.5 for v in range(-12,40)] for z in [v*0.5 for v in range(30,152)]]
+        ex=[(x,z) for x in [v*0.5 for v in range(-12,90)] for z in [v*0.5 for v in range(30,152)]]
         ex.sort(key=lambda p:(p[1],p[0]) if cat_of(o)=='building' else (abs(p[1]-o['_z0']),p[0]))
+        if o['_market']: ex=[q for q in ex if in_market(*q)]
         for (x,z) in ex:
             if x<-6: continue
             if valid(o,x,z): spot=(x,z); break
@@ -183,10 +191,10 @@ def tiles_ok(o,x,z):
 items=[]
 for o in movable:
     items.append(dict(id=o['id'],x=o['x'],z=o['z'],x0=o['_x0'],z0=o['_z0'],fp=fp_of(o),cat=cat_of(o),solid=solid(o),
-        pin=o['id'] in PIN,noeast=bool(doors.get(o['id']) or inter.get(o['id'])),anyblock=bool(o.get('_anyblock')) or abs(o['x']-o['_x0'])>20,
+        pin=o['id'] in PIN,noeast=bool(doors.get(o['id']) or (inter.get(o['id']) and not in_market(o['_x0'],o['_z0']))),market=o['_market'],anyblock=o['_market'] or bool(o.get('_anyblock')) or abs(o['x']-o['_x0'])>20,
         use=[(u[0]-o['_x0'],u[1]-o['_z0']) for u in door_points(o,0,0)]))
 statics=[dict(id=p['id'],x=p['x'],z=p['z'],fp=p['fp'],solid=p['solid'],use=[]) for p in placed[:len([1 for o in fixed if not(L.is_flat(masks.get(o['id'],{})) or fp_of(o) is None)])]]
-anneal.run(items,statics,dict(tiles_ok=tiles_ok,in_market=in_market,bit=anneal.Bit(S),east=[(x*1.0,z*1.0) for x in range(-5,19) for z in range(16,75)]),iters=int(os.environ.get('NJH_ITERS','40000')))
+anneal.run(items,statics,dict(tiles_ok=tiles_ok,in_market=in_market,bit=anneal.Bit(S),in_m2=in_m2,east=[(x*1.0,z*1.0) for x in range(-5,44) for z in range(16,75)]),iters=int(os.environ.get('NJH_ITERS','40000')))
 plan=[]
 for it in items:
     o=byid[it['id']]; o['x'],o['z']=it['x'],it['z']
@@ -221,13 +229,13 @@ for oid,(dx,dz) in moved.items():
             if isinstance(hs,dict): hs['x']=round(hs['x']+dx,3); hs['z']=round(hs['z']+dz,3)
             elif isinstance(hs,list): h['homeSpawn']=[round(hs[0]+dx,3),round(hs[1]+dz,3)]
 for o in objs:
-    for k in ('_x0','_z0','_anyblock','_allow'): o.pop(k,None)
+    for k in ('_x0','_z0','_anyblock','_allow','_market'): o.pop(k,None)
 if '--write' in sys.argv:
     open(CITY,'w').write(json.dumps(city,indent=2,ensure_ascii=False)+'\n')
     open(META,'w').write(json.dumps(meta,indent=1,ensure_ascii=False)+'\n')
     print('written')
 # verify with the same rules
 chk=[dict(id=o['id'],x=o['x'],z=o['z'],fp=fp_of(o),cat=cat_of(o),name=o.get('name',''),asset=o.get('asset','')) for o in objs if o['id'] in S.by]
-r=L.audit(chk,S,strict_region=MARKET)
+r=L.audit(chk,S,strict_region=[MARKET,MARKET2])
 print('verify fp',len(r['fp']),'hard',len(r['hard']),'soft',len(r['soft']))
 json.dump(r,open('/workspace/njh-apk/layout/verify.json','w'),indent=1)

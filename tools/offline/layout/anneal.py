@@ -39,6 +39,8 @@ def run(items, statics, ctx, iters=60000, seed=7, log=print):
         d=abs(x-o['x0'])+abs(z-o['z0'])
         if o['pin'] and d>8.01: c+=200
         if not o['anyblock'] and d>18: c+=200
+        if o.get('market') and not inm(x,z): c+=200
+        if not o.get('market') and ctx['in_m2'](x,z): c+=200
         if o['cat']=='tree' and (inm(x,z) or inm(x-1,z-1) or inm(x+1,z+1)): c+=200
         return c+0.04*d
     def pc(o,x,z,p,px,pz):
@@ -61,7 +63,7 @@ def run(items, statics, ctx, iters=60000, seed=7, log=print):
         base=ba if t>0 else bb
         if base>0.05: c+=30+20*base
         if abs((x+z)-(px+pz))/L.S2<1.5 and ar>0.05: c+=30+20*ar
-        if (inm(x,z) or inm(px,pz)) and ar>0.10*min(bit.b[o['id']][4],bit.b[p['id']][4]): c+=15+8*ar
+        if (inm(x,z) or inm(px,pz)) and ar>0.02: c+=15+10*ar
         return c
     def ocost(i,x,z):
         o=items[i]; c=unary(o,x,z)
