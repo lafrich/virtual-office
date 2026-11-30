@@ -551,6 +551,141 @@
    }
   },
   {
+   "file": "pipeline:id200_bangunan_rumah_kampung_tembok",
+   "id": "id200_bangunan_rumah_kampung_tembok",
+   "source": "pipeline-street",
+   "group": "kampung",
+   "objectCategory": "building",
+   "footprint": [
+    5.5,
+    4.6
+   ],
+   "width": 6.76,
+   "height": 5.72,
+   "pivot": [
+    159,
+    205
+   ],
+   "size": [
+    338,
+    286
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {
+    "sw": {
+     "size": [
+      338,
+      286
+     ],
+     "pivot": [
+      159,
+      205
+     ]
+    },
+    "se": {
+     "size": [
+      338,
+      284
+     ],
+     "pivot": [
+      160,
+      203
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_bangunan_rumah_kontrakan_petak",
+   "id": "id200_bangunan_rumah_kontrakan_petak",
+   "source": "pipeline-street",
+   "group": "kampung",
+   "objectCategory": "building",
+   "footprint": [
+    5.5,
+    4.6
+   ],
+   "width": 6.76,
+   "height": 5.72,
+   "pivot": [
+    159,
+    205
+   ],
+   "size": [
+    338,
+    286
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {
+    "sw": {
+     "size": [
+      338,
+      286
+     ],
+     "pivot": [
+      159,
+      205
+     ]
+    },
+    "se": {
+     "size": [
+      338,
+      284
+     ],
+     "pivot": [
+      160,
+      203
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_bangunan_rumah_subsidi_sederhana",
+   "id": "id200_bangunan_rumah_subsidi_sederhana",
+   "source": "pipeline-street",
+   "group": "kampung",
+   "objectCategory": "building",
+   "footprint": [
+    5.5,
+    4.6
+   ],
+   "width": 6.76,
+   "height": 5.72,
+   "pivot": [
+    159,
+    205
+   ],
+   "size": [
+    338,
+    286
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {
+    "sw": {
+     "size": [
+      338,
+      286
+     ],
+     "pivot": [
+      159,
+      205
+     ]
+    },
+    "se": {
+     "size": [
+      338,
+      284
+     ],
+     "pivot": [
+      160,
+      203
+     ]
+    }
+   }
+  },
+  {
    "file": "pipeline:id200_budaya_rak_sandal_masjid",
    "id": "id200_budaya_rak_sandal_masjid",
    "source": "pipeline-street",
@@ -591,6 +726,266 @@
      "pivot": [
       61,
       128
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_gerobak_gerobak_bakmi_ayam",
+   "id": "id200_gerobak_gerobak_bakmi_ayam",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    3,
+    1.8
+   ],
+   "width": 3.36,
+   "height": 3.96,
+   "pivot": [
+    74,
+    158
+   ],
+   "size": [
+    168,
+    198
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      168,
+      198
+     ],
+     "pivot": [
+      74,
+      158
+     ]
+    },
+    "se": {
+     "size": [
+      168,
+      196
+     ],
+     "pivot": [
+      75,
+      157
+     ]
+    },
+    "ne": {
+     "size": [
+      168,
+      198
+     ],
+     "pivot": [
+      74,
+      158
+     ]
+    },
+    "nw": {
+     "size": [
+      168,
+      196
+     ],
+     "pivot": [
+      75,
+      157
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_gerobak_gerobak_bubur_ayam",
+   "id": "id200_gerobak_gerobak_bubur_ayam",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    3,
+    1.8
+   ],
+   "width": 3.36,
+   "height": 3.96,
+   "pivot": [
+    74,
+    158
+   ],
+   "size": [
+    168,
+    198
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      168,
+      198
+     ],
+     "pivot": [
+      74,
+      158
+     ]
+    },
+    "se": {
+     "size": [
+      168,
+      196
+     ],
+     "pivot": [
+      75,
+      157
+     ]
+    },
+    "ne": {
+     "size": [
+      168,
+      198
+     ],
+     "pivot": [
+      74,
+      158
+     ]
+    },
+    "nw": {
+     "size": [
+      168,
+      196
+     ],
+     "pivot": [
+      75,
+      157
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_gerobak_gerobak_es_cendol",
+   "id": "id200_gerobak_gerobak_es_cendol",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    3,
+    1.8
+   ],
+   "width": 3.36,
+   "height": 3.96,
+   "pivot": [
+    74,
+    158
+   ],
+   "size": [
+    168,
+    198
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      168,
+      198
+     ],
+     "pivot": [
+      74,
+      158
+     ]
+    },
+    "se": {
+     "size": [
+      168,
+      196
+     ],
+     "pivot": [
+      75,
+      157
+     ]
+    },
+    "ne": {
+     "size": [
+      168,
+      198
+     ],
+     "pivot": [
+      74,
+      158
+     ]
+    },
+    "nw": {
+     "size": [
+      168,
+      196
+     ],
+     "pivot": [
+      75,
+      157
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_gerobak_gerobak_ketoprak",
+   "id": "id200_gerobak_gerobak_ketoprak",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    3,
+    1.8
+   ],
+   "width": 3.36,
+   "height": 3.96,
+   "pivot": [
+    74,
+    158
+   ],
+   "size": [
+    168,
+    198
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      168,
+      198
+     ],
+     "pivot": [
+      74,
+      158
+     ]
+    },
+    "se": {
+     "size": [
+      168,
+      196
+     ],
+     "pivot": [
+      75,
+      157
+     ]
+    },
+    "ne": {
+     "size": [
+      168,
+      198
+     ],
+     "pivot": [
+      74,
+      158
+     ]
+    },
+    "nw": {
+     "size": [
+      168,
+      196
+     ],
+     "pivot": [
+      75,
+      157
      ]
     }
    }
@@ -681,6 +1076,186 @@
      "pivot": [
       61,
       31
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_pasar_galon_air_bertumpuk",
+   "id": "id200_pasar_galon_air_bertumpuk",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 2.12,
+   "pivot": [
+    62,
+    73
+   ],
+   "size": [
+    142,
+    106
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      106
+     ],
+     "pivot": [
+      62,
+      73
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      96
+     ],
+     "pivot": [
+      61,
+      63
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_pasar_karung_beras_bertumpuk",
+   "id": "id200_pasar_karung_beras_bertumpuk",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 2.04,
+   "pivot": [
+    62,
+    70
+   ],
+   "size": [
+    142,
+    102
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      102
+     ],
+     "pivot": [
+      62,
+      70
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      88
+     ],
+     "pivot": [
+      61,
+      56
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_pasar_kotak_styrofoam_ikan",
+   "id": "id200_pasar_kotak_styrofoam_ikan",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 1.96,
+   "pivot": [
+    62,
+    66
+   ],
+   "size": [
+    142,
+    98
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      98
+     ],
+     "pivot": [
+      62,
+      66
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      88
+     ],
+     "pivot": [
+      61,
+      55
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_pasar_kursi_plastik_warung",
+   "id": "id200_pasar_kursi_plastik_warung",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "furniture",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 2.96,
+   "pivot": [
+    62,
+    116
+   ],
+   "size": [
+    142,
+    148
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      148
+     ],
+     "pivot": [
+      62,
+      116
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      150
+     ],
+     "pivot": [
+      61,
+      117
      ]
     }
    }
@@ -1011,6 +1586,186 @@
    }
   },
   {
+   "file": "pipeline:id200_pasar_meja_makan_warung",
+   "id": "id200_pasar_meja_makan_warung",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "furniture",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 2.36,
+   "pivot": [
+    62,
+    85
+   ],
+   "size": [
+    142,
+    118
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      118
+     ],
+     "pivot": [
+      62,
+      85
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      118
+     ],
+     "pivot": [
+      61,
+      85
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_pasar_payung_pedagang_pasar",
+   "id": "id200_pasar_payung_pedagang_pasar",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 3.16,
+   "pivot": [
+    62,
+    126
+   ],
+   "size": [
+    142,
+    158
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      158
+     ],
+     "pivot": [
+      62,
+      126
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      158
+     ],
+     "pivot": [
+      61,
+      126
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_pasar_peti_buah_plastik",
+   "id": "id200_pasar_peti_buah_plastik",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 1.96,
+   "pivot": [
+    62,
+    66
+   ],
+   "size": [
+    142,
+    98
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      98
+     ],
+     "pivot": [
+      62,
+      66
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      88
+     ],
+     "pivot": [
+      61,
+      55
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_pasar_tabung_lpg_bertumpuk",
+   "id": "id200_pasar_tabung_lpg_bertumpuk",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 1.88,
+   "pivot": [
+    62,
+    62
+   ],
+   "size": [
+    142,
+    94
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      94
+     ],
+     "pivot": [
+      62,
+      62
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      90
+     ],
+     "pivot": [
+      61,
+      57
+     ]
+    }
+   }
+  },
+  {
    "file": "pipeline:id200_pasar_tenda_biru_pasar",
    "id": "id200_pasar_tenda_biru_pasar",
    "source": "pipeline-street",
@@ -1076,6 +1831,51 @@
    }
   },
   {
+   "file": "pipeline:id200_pasar_timbangan_pasar",
+   "id": "id200_pasar_timbangan_pasar",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 1.8,
+   "pivot": [
+    62,
+    57
+   ],
+   "size": [
+    142,
+    90
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      90
+     ],
+     "pivot": [
+      62,
+      57
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      90
+     ],
+     "pivot": [
+      61,
+      57
+     ]
+    }
+   }
+  },
+  {
    "file": "pipeline:id200_publik_koperasi_simpan_pinjam",
    "id": "id200_publik_koperasi_simpan_pinjam",
    "source": "pipeline-street",
@@ -1116,6 +1916,51 @@
      "pivot": [
       121,
       201
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_publik_pangkalan_ojek",
+   "id": "id200_publik_pangkalan_ojek",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 3.6,
+   "pivot": [
+    62,
+    147
+   ],
+   "size": [
+    142,
+    180
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      180
+     ],
+     "pivot": [
+      62,
+      147
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      180
+     ],
+     "pivot": [
+      61,
+      147
      ]
     }
    }
@@ -1256,6 +2101,51 @@
    }
   },
   {
+   "file": "pipeline:id200_rumah_pagar_roster",
+   "id": "id200_rumah_pagar_roster",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 2.28,
+   "pivot": [
+    62,
+    82
+   ],
+   "size": [
+    142,
+    114
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      114
+     ],
+     "pivot": [
+      62,
+      82
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      114
+     ],
+     "pivot": [
+      61,
+      82
+     ]
+    }
+   }
+  },
+  {
    "file": "pipeline:id200_rumah_papan_pengumuman_rt_rw",
    "id": "id200_rumah_papan_pengumuman_rt_rw",
    "source": "pipeline-street",
@@ -1296,6 +2186,51 @@
      "pivot": [
       61,
       133
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_rumah_parabola_rumah",
+   "id": "id200_rumah_parabola_rumah",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 3.16,
+   "pivot": [
+    62,
+    126
+   ],
+   "size": [
+    142,
+    158
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      158
+     ],
+     "pivot": [
+      62,
+      126
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      158
+     ],
+     "pivot": [
+      61,
+      126
      ]
     }
    }
@@ -1346,6 +2281,51 @@
    }
   },
   {
+   "file": "pipeline:id200_rumah_sumur_pompa_air",
+   "id": "id200_rumah_sumur_pompa_air",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 2.16,
+   "pivot": [
+    62,
+    76
+   ],
+   "size": [
+    142,
+    108
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      108
+     ],
+     "pivot": [
+      62,
+      76
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      118
+     ],
+     "pivot": [
+      61,
+      86
+     ]
+    }
+   }
+  },
+  {
    "file": "pipeline:id200_rumah_toren_air_rumah",
    "id": "id200_rumah_toren_air_rumah",
    "source": "pipeline-street",
@@ -1386,6 +2366,681 @@
      "pivot": [
       61,
       119
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_tanaman_bougenville_berbunga",
+   "id": "id200_tanaman_bougenville_berbunga",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "plant",
+   "footprint": [
+    1.6,
+    1.6
+   ],
+   "width": 2.32,
+   "height": 2.72,
+   "pivot": [
+    49,
+    110
+   ],
+   "size": [
+    116,
+    136
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      116,
+      136
+     ],
+     "pivot": [
+      49,
+      110
+     ]
+    },
+    "se": {
+     "size": [
+      116,
+      136
+     ],
+     "pivot": [
+      49,
+      110
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_tanaman_pohon_kamboja_bunga",
+   "id": "id200_tanaman_pohon_kamboja_bunga",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "plant",
+   "footprint": [
+    2.3,
+    2.3
+   ],
+   "width": 3.2,
+   "height": 3.68,
+   "pivot": [
+    71,
+    147
+   ],
+   "size": [
+    160,
+    184
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      160,
+      184
+     ],
+     "pivot": [
+      71,
+      147
+     ]
+    },
+    "se": {
+     "size": [
+      160,
+      176
+     ],
+     "pivot": [
+      71,
+      140
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_tanaman_pohon_mangga_rindang",
+   "id": "id200_tanaman_pohon_mangga_rindang",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "plant",
+   "footprint": [
+    2.7,
+    2.7
+   ],
+   "width": 3.72,
+   "height": 4.36,
+   "pivot": [
+    84,
+    174
+   ],
+   "size": [
+    186,
+    218
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      186,
+      218
+     ],
+     "pivot": [
+      84,
+      174
+     ]
+    },
+    "se": {
+     "size": [
+      186,
+      222
+     ],
+     "pivot": [
+      84,
+      179
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_tanaman_pohon_pepaya_berbuah",
+   "id": "id200_tanaman_pohon_pepaya_berbuah",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "plant",
+   "footprint": [
+    1.9,
+    1.9
+   ],
+   "width": 2.72,
+   "height": 3.68,
+   "pivot": [
+    59,
+    153
+   ],
+   "size": [
+    136,
+    184
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      136,
+      184
+     ],
+     "pivot": [
+      59,
+      153
+     ]
+    },
+    "se": {
+     "size": [
+      136,
+      184
+     ],
+     "pivot": [
+      59,
+      153
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_tanaman_pohon_rambutan",
+   "id": "id200_tanaman_pohon_rambutan",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "plant",
+   "footprint": [
+    2.8,
+    2.8
+   ],
+   "width": 3.84,
+   "height": 4.64,
+   "pivot": [
+    87,
+    188
+   ],
+   "size": [
+    192,
+    232
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      192,
+      232
+     ],
+     "pivot": [
+      87,
+      188
+     ]
+    },
+    "se": {
+     "size": [
+      192,
+      240
+     ],
+     "pivot": [
+      87,
+      196
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_tanaman_pohon_sawo",
+   "id": "id200_tanaman_pohon_sawo",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "plant",
+   "footprint": [
+    2.6,
+    2.6
+   ],
+   "width": 3.6,
+   "height": 4.2,
+   "pivot": [
+    81,
+    169
+   ],
+   "size": [
+    180,
+    210
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      180,
+      210
+     ],
+     "pivot": [
+      81,
+      169
+     ]
+    },
+    "se": {
+     "size": [
+      180,
+      210
+     ],
+     "pivot": [
+      81,
+      169
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_tanaman_pucuk_merah_pekarangan",
+   "id": "id200_tanaman_pucuk_merah_pekarangan",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "plant",
+   "footprint": [
+    2.1,
+    2.1
+   ],
+   "width": 2.96,
+   "height": 2.8,
+   "pivot": [
+    65,
+    106
+   ],
+   "size": [
+    148,
+    140
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      148,
+      140
+     ],
+     "pivot": [
+      65,
+      106
+     ]
+    },
+    "se": {
+     "size": [
+      148,
+      138
+     ],
+     "pivot": [
+      65,
+      105
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_warung_booth_es_teh_dan_jus",
+   "id": "id200_warung_booth_es_teh_dan_jus",
+   "source": "pipeline-street",
+   "group": "kampung",
+   "objectCategory": "building",
+   "footprint": [
+    3.7,
+    3.4
+   ],
+   "width": 4.84,
+   "height": 4.72,
+   "pivot": [
+    112,
+    180
+   ],
+   "size": [
+    242,
+    236
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {
+    "sw": {
+     "size": [
+      242,
+      236
+     ],
+     "pivot": [
+      112,
+      180
+     ]
+    },
+    "se": {
+     "size": [
+      242,
+      236
+     ],
+     "pivot": [
+      111,
+      180
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_warung_booth_martabak",
+   "id": "id200_warung_booth_martabak",
+   "source": "pipeline-street",
+   "group": "kampung",
+   "objectCategory": "building",
+   "footprint": [
+    3.7,
+    3.4
+   ],
+   "width": 4.84,
+   "height": 4.72,
+   "pivot": [
+    112,
+    180
+   ],
+   "size": [
+    242,
+    236
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {
+    "sw": {
+     "size": [
+      242,
+      236
+     ],
+     "pivot": [
+      112,
+      180
+     ]
+    },
+    "se": {
+     "size": [
+      242,
+      236
+     ],
+     "pivot": [
+      111,
+      180
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_warung_depot_air_isi_ulang",
+   "id": "id200_warung_depot_air_isi_ulang",
+   "source": "pipeline-street",
+   "group": "kampung",
+   "objectCategory": "building",
+   "footprint": [
+    3.7,
+    3.4
+   ],
+   "width": 4.84,
+   "height": 4.52,
+   "pivot": [
+    112,
+    169
+   ],
+   "size": [
+    242,
+    226
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {
+    "sw": {
+     "size": [
+      242,
+      226
+     ],
+     "pivot": [
+      112,
+      169
+     ]
+    },
+    "se": {
+     "size": [
+      242,
+      226
+     ],
+     "pivot": [
+      111,
+      169
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_warung_fotokopi_dan_atk",
+   "id": "id200_warung_fotokopi_dan_atk",
+   "source": "pipeline-street",
+   "group": "kampung",
+   "objectCategory": "building",
+   "footprint": [
+    3.7,
+    3.4
+   ],
+   "width": 4.84,
+   "height": 4.92,
+   "pivot": [
+    112,
+    190
+   ],
+   "size": [
+    242,
+    246
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {
+    "sw": {
+     "size": [
+      242,
+      246
+     ],
+     "pivot": [
+      112,
+      190
+     ]
+    },
+    "se": {
+     "size": [
+      242,
+      246
+     ],
+     "pivot": [
+      111,
+      190
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_warung_konter_pulsa_dan_hp",
+   "id": "id200_warung_konter_pulsa_dan_hp",
+   "source": "pipeline-street",
+   "group": "kampung",
+   "objectCategory": "building",
+   "footprint": [
+    3.7,
+    3.4
+   ],
+   "width": 4.84,
+   "height": 4.72,
+   "pivot": [
+    112,
+    179
+   ],
+   "size": [
+    242,
+    236
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {
+    "sw": {
+     "size": [
+      242,
+      236
+     ],
+     "pivot": [
+      112,
+      179
+     ]
+    },
+    "se": {
+     "size": [
+      242,
+      222
+     ],
+     "pivot": [
+      111,
+      165
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_warung_pangkas_rambut",
+   "id": "id200_warung_pangkas_rambut",
+   "source": "pipeline-street",
+   "group": "kampung",
+   "objectCategory": "building",
+   "footprint": [
+    3.7,
+    3.4
+   ],
+   "width": 4.84,
+   "height": 4.96,
+   "pivot": [
+    112,
+    191
+   ],
+   "size": [
+    242,
+    248
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {
+    "sw": {
+     "size": [
+      242,
+      248
+     ],
+     "pivot": [
+      112,
+      191
+     ]
+    },
+    "se": {
+     "size": [
+      242,
+      248
+     ],
+     "pivot": [
+      111,
+      191
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_warung_tambal_ban_motor",
+   "id": "id200_warung_tambal_ban_motor",
+   "source": "pipeline-street",
+   "group": "kampung",
+   "objectCategory": "building",
+   "footprint": [
+    3.7,
+    3.4
+   ],
+   "width": 4.84,
+   "height": 4.56,
+   "pivot": [
+    112,
+    172
+   ],
+   "size": [
+    242,
+    228
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {
+    "sw": {
+     "size": [
+      242,
+      228
+     ],
+     "pivot": [
+      112,
+      172
+     ]
+    },
+    "se": {
+     "size": [
+      242,
+      228
+     ],
+     "pivot": [
+      111,
+      172
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:id200_warung_toko_sembako",
+   "id": "id200_warung_toko_sembako",
+   "source": "pipeline-street",
+   "group": "kampung",
+   "objectCategory": "building",
+   "footprint": [
+    3.7,
+    3.4
+   ],
+   "width": 4.84,
+   "height": 4.52,
+   "pivot": [
+    112,
+    169
+   ],
+   "size": [
+    242,
+    226
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {
+    "sw": {
+     "size": [
+      242,
+      226
+     ],
+     "pivot": [
+      112,
+      169
+     ]
+    },
+    "se": {
+     "size": [
+      242,
+      226
+     ],
+     "pivot": [
+      111,
+      169
      ]
     }
    }
@@ -1691,6 +3346,50 @@
      "pivot": [
       96,
       168
+     ]
+    }
+   }
+  },
+  {
+   "file": "pipeline:lapak_aksesori",
+   "id": "lapak_aksesori",
+   "source": "pipeline-street",
+   "group": "loak",
+   "footprint": [
+    2,
+    1.5
+   ],
+   "width": 2.55,
+   "height": 3.593,
+   "pivot": [
+    56,
+    152
+   ],
+   "size": [
+    128,
+    180
+   ],
+   "collision": true,
+   "published": true,
+   "variants": {
+    "sw": {
+     "size": [
+      128,
+      180
+     ],
+     "pivot": [
+      56,
+      152
+     ]
+    },
+    "se": {
+     "size": [
+      112,
+      180
+     ],
+     "pivot": [
+      56,
+      152
      ]
     }
    }
@@ -2437,6 +4136,29 @@
    "variants": {}
   },
   {
+   "file": "vegetation:pohon_asam_S",
+   "id": "pohon_asam_S",
+   "source": "pipeline-vegetation",
+   "group": "Vegetation • trees",
+   "footprint": [
+    1.25,
+    1.25
+   ],
+   "width": 2.386,
+   "height": 3.036,
+   "pivot": [
+    54,
+    101
+   ],
+   "size": [
+    108,
+    119
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {}
+  },
+  {
    "file": "vegetation:pohon_beringin",
    "id": "pohon_beringin",
    "source": "pipeline-vegetation",
@@ -2455,6 +4177,52 @@
     178,
     187
    ],
+   "collision": true,
+   "variants": {}
+  },
+  {
+   "file": "vegetation:pohon_bungur",
+   "id": "pohon_bungur",
+   "source": "pipeline-vegetation",
+   "group": "Vegetation • trees",
+   "footprint": [
+    1.25,
+    1.25
+   ],
+   "width": 2.254,
+   "height": 3.648,
+   "pivot": [
+    51,
+    124
+   ],
+   "size": [
+    102,
+    143
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {}
+  },
+  {
+   "file": "vegetation:pohon_glodokan_tiang",
+   "id": "pohon_glodokan_tiang",
+   "source": "pipeline-vegetation",
+   "group": "Vegetation • trees",
+   "footprint": [
+    1.25,
+    1.25
+   ],
+   "width": 1.37,
+   "height": 4.745,
+   "pivot": [
+    31,
+    175
+   ],
+   "size": [
+    62,
+    186
+   ],
+   "published": true,
    "collision": true,
    "variants": {}
   },
@@ -2525,6 +4293,75 @@
    "variants": {}
   },
   {
+   "file": "vegetation:pohon_mahoni_M",
+   "id": "pohon_mahoni_M",
+   "source": "pipeline-vegetation",
+   "group": "Vegetation • trees",
+   "footprint": [
+    1.25,
+    1.25
+   ],
+   "width": 1.723,
+   "height": 3.316,
+   "pivot": [
+    39,
+    113
+   ],
+   "size": [
+    78,
+    130
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {}
+  },
+  {
+   "file": "vegetation:pohon_palem_raja",
+   "id": "pohon_palem_raja",
+   "source": "pipeline-vegetation",
+   "group": "Vegetation • trees",
+   "footprint": [
+    1.25,
+    1.25
+   ],
+   "width": 1.812,
+   "height": 5.357,
+   "pivot": [
+    41,
+    197
+   ],
+   "size": [
+    82,
+    210
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {}
+  },
+  {
+   "file": "vegetation:pohon_tabebuya_kuning",
+   "id": "pohon_tabebuya_kuning",
+   "source": "pipeline-vegetation",
+   "group": "Vegetation • trees",
+   "footprint": [
+    1.25,
+    1.25
+   ],
+   "width": 2.298,
+   "height": 3.98,
+   "pivot": [
+    52,
+    139
+   ],
+   "size": [
+    104,
+    156
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {}
+  },
+  {
    "file": "vegetation:pohon_trembesi_M",
    "id": "pohon_trembesi_M",
    "source": "pipeline-vegetation",
@@ -2545,50 +4382,6 @@
    ],
    "collision": true,
    "variants": {}
-  },
-  {
-   "file": "pipeline:lapak_aksesori",
-   "id": "lapak_aksesori",
-   "source": "pipeline-street",
-   "group": "loak",
-   "footprint": [
-    2,
-    1.5
-   ],
-   "width": 2.55,
-   "height": 3.593,
-   "pivot": [
-    56,
-    152
-   ],
-   "size": [
-    128,
-    180
-   ],
-   "collision": true,
-   "published": true,
-   "variants": {
-    "sw": {
-     "size": [
-      128,
-      180
-     ],
-     "pivot": [
-      56,
-      152
-     ]
-    },
-    "se": {
-     "size": [
-      112,
-      180
-     ],
-     "pivot": [
-      56,
-      152
-     ]
-    }
-   }
   }
  ]
 }

@@ -1,0 +1,1067 @@
+{
+ "terrain": [
+  [
+   29,
+   21,
+   "sidewalk"
+  ],
+  [
+   30,
+   21,
+   "sidewalk"
+  ],
+  [
+   29,
+   22,
+   "sidewalk"
+  ],
+  [
+   30,
+   22,
+   "sidewalk"
+  ],
+  [
+   29,
+   23,
+   "sidewalk"
+  ],
+  [
+   30,
+   23,
+   "sidewalk"
+  ],
+  [
+   29,
+   24,
+   "sidewalk"
+  ],
+  [
+   30,
+   24,
+   "sidewalk"
+  ],
+  [
+   29,
+   25,
+   "sidewalk"
+  ],
+  [
+   30,
+   25,
+   "sidewalk"
+  ],
+  [
+   29,
+   26,
+   "sidewalk"
+  ],
+  [
+   30,
+   26,
+   "sidewalk"
+  ],
+  [
+   29,
+   27,
+   "sidewalk"
+  ],
+  [
+   30,
+   27,
+   "sidewalk"
+  ],
+  [
+   29,
+   28,
+   "sidewalk"
+  ],
+  [
+   30,
+   28,
+   "sidewalk"
+  ],
+  [
+   29,
+   29,
+   "sidewalk"
+  ],
+  [
+   30,
+   29,
+   "sidewalk"
+  ],
+  [
+   29,
+   30,
+   "sidewalk"
+  ],
+  [
+   30,
+   30,
+   "sidewalk"
+  ],
+  [
+   29,
+   31,
+   "sidewalk"
+  ],
+  [
+   30,
+   31,
+   "sidewalk"
+  ],
+  [
+   29,
+   32,
+   "sidewalk"
+  ],
+  [
+   30,
+   32,
+   "sidewalk"
+  ],
+  [
+   29,
+   33,
+   "sidewalk"
+  ],
+  [
+   30,
+   33,
+   "sidewalk"
+  ],
+  [
+   29,
+   34,
+   "sidewalk"
+  ],
+  [
+   30,
+   34,
+   "sidewalk"
+  ],
+  [
+   29,
+   35,
+   "sidewalk"
+  ],
+  [
+   30,
+   35,
+   "sidewalk"
+  ],
+  [
+   29,
+   36,
+   "sidewalk"
+  ],
+  [
+   30,
+   36,
+   "sidewalk"
+  ],
+  [
+   29,
+   37,
+   "sidewalk"
+  ],
+  [
+   30,
+   37,
+   "sidewalk"
+  ],
+  [
+   29,
+   38,
+   "sidewalk"
+  ],
+  [
+   30,
+   38,
+   "sidewalk"
+  ],
+  [
+   29,
+   39,
+   "sidewalk"
+  ],
+  [
+   30,
+   39,
+   "sidewalk"
+  ],
+  [
+   29,
+   40,
+   "sidewalk"
+  ],
+  [
+   30,
+   40,
+   "sidewalk"
+  ]
+ ],
+ "set": {
+  "njh-lapak-bekas": {
+   "asset": "pipeline:lapak_aksesori"
+  },
+  "njh-sw3-h4": {
+   "asset": "pipeline:id200_bangunan_rumah_kampung_tembok",
+   "name": "Rumah tembok Timur 18",
+   "rotation": 90
+  },
+  "njh-nw2-h2": {
+   "asset": "pipeline:id200_bangunan_rumah_kontrakan_petak",
+   "name": "Kontrakan petak Timur",
+   "rotation": 90
+  },
+  "njh-nw2-h1": {
+   "asset": "pipeline:rumah_kampung_c",
+   "rotation": 90
+  },
+  "ref-infill-extra-168": {
+   "asset": "pipeline:id200_bangunan_rumah_subsidi_sederhana",
+   "name": "Rumah subsidi Timur 09",
+   "rotation": 90
+  },
+  "njh-sw1-h3": {
+   "asset": "pipeline:rumah_kampung_e",
+   "rotation": 90
+  },
+  "njh-sw1-h2": {
+   "asset": "pipeline:id200_warung_konter_pulsa_dan_hp",
+   "name": "Konter pulsa & HP"
+  },
+  "njh-sw3-h3": {
+   "asset": "pipeline:id200_warung_toko_sembako",
+   "name": "Toko sembako Timur"
+  },
+  "njh-se3-h1": {
+   "asset": "pipeline:id200_warung_depot_air_isi_ulang",
+   "name": "Depot air isi ulang"
+  },
+  "njh-se3-h2": {
+   "asset": "pipeline:id200_warung_fotokopi_dan_atk",
+   "name": "Fotokopi & ATK"
+  },
+  "njh-se3-h4": {
+   "asset": "pipeline:id200_warung_tambal_ban_motor",
+   "name": "Tambal ban motor"
+  },
+  "ref-infill-extra-135": {
+   "asset": "pipeline:id200_warung_pangkas_rambut",
+   "name": "Pangkas rambut"
+  },
+  "jakarta-v3-20125": {
+   "asset": "pipeline:id200_warung_booth_martabak",
+   "name": "Booth martabak \u00b7 Pasar Timur"
+  },
+  "jakarta-green-v5-22589": {
+   "asset": "vegetation:pohon_mahoni_L",
+   "name": "Mahoni (besar) \u00b7 Big Canopy",
+   "scale": 1.6
+  },
+  "jakarta-green-v5-22413": {
+   "asset": "vegetation:pohon_tabebuya_kuning",
+   "name": "Tabebuya kuning \u00b7 Big Canopy",
+   "scale": 1.45
+  },
+  "jakarta-green-v5-22445": {
+   "asset": "vegetation:pohon_ketapang_kencana",
+   "name": "Ketapang kencana \u00b7 Big Canopy",
+   "scale": 1.6
+  },
+  "jakarta-green-v5-22255": {
+   "asset": "vegetation:pohon_asam_M",
+   "name": "Asam jawa (sedang) \u00b7 Big Canopy",
+   "scale": 1.6
+  },
+  "jakarta-green-v5-22586": {
+   "asset": "vegetation:pohon_angsana_M",
+   "name": "Angsana (sedang) \u00b7 Big Canopy",
+   "scale": 1.6
+  },
+  "jakarta-green-v5-22585": {
+   "asset": "vegetation:pohon_palem_raja",
+   "name": "Palem raja \u00b7 Big Canopy",
+   "scale": 1.3
+  },
+  "jakarta-green-v5-22588": {
+   "asset": "vegetation:pohon_kiara_payung",
+   "name": "Kiara payung \u00b7 Big Canopy",
+   "scale": 1.6
+  },
+  "jakarta-green-v5-22249": {
+   "asset": "vegetation:pohon_bungur",
+   "name": "Bungur \u00b7 Big Canopy",
+   "scale": 1.5
+  },
+  "jakarta-green-v5-22452": {
+   "asset": "vegetation:pohon_mahoni_M",
+   "name": "Mahoni (sedang) \u00b7 Big Canopy",
+   "scale": 1.5
+  },
+  "jakarta-green-v5-22258": {
+   "asset": "vegetation:pohon_asam_S",
+   "name": "Asam jawa (kecil) \u00b7 Big Canopy",
+   "scale": 1.6
+  },
+  "jakarta-green-v5-22447": {
+   "asset": "vegetation:pohon_glodokan_tiang",
+   "name": "Glodokan tiang \u00b7 Big Canopy",
+   "scale": 1.3
+  }
+ },
+ "move": {
+  "njh-toko-loak": [
+   -14.0,
+   23.0
+  ],
+  "njh-mushola": [
+   -26.5,
+   23.5
+  ],
+  "jakarta-v3-4942": [
+   -13.5,
+   37.5
+  ],
+  "njh-lapak-bekas": [
+   -19.5,
+   23.5
+  ],
+  "jakarta-v3-5046": [
+   -27.5,
+   30.5
+  ],
+  "njh-tenda-sate-madura": [
+   -22.5,
+   30.5
+  ],
+  "ref-hospital": [
+   -17.0,
+   30.5
+  ],
+  "jakarta-v3-13369": [
+   -26.5,
+   37.5
+  ],
+  "njh-tenda-pecel-lele": [
+   -20.5,
+   37.5
+  ],
+  "njh-lapak-siomay-batagor": [
+   -12.5,
+   35.0
+  ],
+  "njh-penanda-doa": [
+   -20.5,
+   27.0
+  ],
+  "jakarta-v3-22020": [
+   -23.0,
+   21.75
+  ],
+  "sprite-zhf6zq": [
+   -23.75,
+   40.5
+  ],
+  "jakarta-green-v5-22740": [
+   -22.5,
+   23.0
+  ],
+  "jakarta-green-v5-22819": [
+   -15.0,
+   40.5
+  ],
+  "njh-scavenge-botol-pasar-1": [
+   -18.25,
+   21.75
+  ],
+  "njh-scavenge-kardus-pasar-1": [
+   -28.25,
+   33.5
+  ],
+  "njh-nw1-h1": [
+   -48.5,
+   23.0
+  ],
+  "njh-nw1-h4": [
+   -39.0,
+   23.0
+  ],
+  "njh-nw1-h2": [
+   -48.0,
+   29.5
+  ],
+  "njh-nw2-h4": [
+   -39.0,
+   30.0
+  ],
+  "njh-atm-13": [
+   -41.25,
+   25.5
+  ],
+  "njh-scavenge-botol-nw-1": [
+   -41.5,
+   27.0
+  ],
+  "njh-scavenge-kardus-nw-1": [
+   -37.25,
+   25.5
+  ],
+  "njh-atm-03": [
+   -50.75,
+   25.5
+  ],
+  "njh-atm-02": [
+   -49.0,
+   33.0
+  ],
+  "njh-atm-07": [
+   -50.25,
+   42.0
+  ],
+  "jakarta-v3-8252": [
+   -44.5,
+   22.5
+  ],
+  "jakarta-green-v5-22787": [
+   -45.0,
+   34.5
+  ],
+  "njh-kotak-amal": [
+   4.0,
+   31.5
+  ],
+  "jakarta-v3-20101": [
+   -2.0,
+   24.0
+  ],
+  "jakarta-v3-20110": [
+   11.5,
+   33.5
+  ],
+  "jakarta-v3-18928": [
+   11.0,
+   38.5
+  ],
+  "njh-pasar-tenda-biru": [
+   10.5,
+   23.0
+  ],
+  "jakarta-v3-20125": [
+   -2.5,
+   37.5
+  ],
+  "njh-sw3-h4": [
+   26.5,
+   24.0
+  ],
+  "ref-infill-extra-168": [
+   36.5,
+   24.0
+  ],
+  "njh-nw2-h2": [
+   24.5,
+   31.5
+  ],
+  "njh-sw1-h3": [
+   36.0,
+   31.0
+  ],
+  "njh-nw2-h1": [
+   36.0,
+   36.5
+  ],
+  "njh-sw1-h2": [
+   22.0,
+   37.5
+  ],
+  "jakarta-v3-13525": [
+   23.0,
+   50.0
+  ],
+  "njh-sw3-h3": [
+   29.5,
+   50.0
+  ],
+  "njh-se3-h2": [
+   23.0,
+   62.0
+  ],
+  "ref-infill-extra-135": [
+   30.0,
+   62.0
+  ],
+  "njh-se3-h4": [
+   23.0,
+   68.5
+  ],
+  "njh-se3-h1": [
+   30.5,
+   69.0
+  ],
+  "jakarta-green-v5-22258": [
+   23.0,
+   55.5
+  ],
+  "jakarta-green-v5-22452": [
+   31.5,
+   56.5
+  ],
+  "ref-west-center-a": [
+   -38.5,
+   49.0
+  ],
+  "ref-gas-station": [
+   -48.0,
+   55.0
+  ],
+  "njh-sw2-h3": [
+   -39.5,
+   55.0
+  ],
+  "njh-wc-umum": [
+   -40.0,
+   69.0
+  ],
+  "njh-sw3-h2": [
+   -40.0,
+   61.0
+  ],
+  "njh-tenda-hobo": [
+   -48.5,
+   60.0
+  ],
+  "njh-atm-04": [
+   -42.75,
+   48.0
+  ],
+  "njh-atm-05": [
+   -43.0,
+   61.0
+  ],
+  "njh-atm-06": [
+   -43.0,
+   63.75
+  ],
+  "njh-atm-08": [
+   -36.75,
+   67.0
+  ],
+  "njh-atm-14": [
+   -43.75,
+   55.0
+  ],
+  "njh-atm-09": [
+   -38.0,
+   64.75
+  ],
+  "njh-atm-18": [
+   -49.75,
+   62.75
+  ],
+  "njh-se1-h2": [
+   -21.5,
+   50.0
+  ],
+  "ref-infill-extra-137": [
+   -15.5,
+   50.0
+  ],
+  "njh-atm-16": [
+   -22.75,
+   56.5
+  ],
+  "njh-se1-h3": [
+   -24.5,
+   62.0
+  ],
+  "njh-atm-17": [
+   -13.75,
+   63.0
+  ],
+  "jakarta-v3-13541": [
+   -16.0,
+   68.0
+  ],
+  "njh-kos-noor": [
+   -26.25,
+   68.75
+  ],
+  "njh-atm-11": [
+   -23.0,
+   52.5
+  ],
+  "jakarta-green-v5-22589": [
+   -28.0,
+   49.0
+  ],
+  "jakarta-green-v5-22413": [
+   -45.0,
+   48.0
+  ],
+  "jakarta-green-v5-22445": [
+   -3.0,
+   67.0
+  ],
+  "jakarta-green-v5-22255": [
+   7.5,
+   67.0
+  ],
+  "jakarta-green-v5-22586": [
+   -16.5,
+   63.0
+  ],
+  "jakarta-green-v5-22588": [
+   10.0,
+   57.0
+  ],
+  "jakarta-green-v5-22249": [
+   10.0,
+   49.0
+  ],
+  "jakarta-green-v5-22447": [
+   -42.0,
+   23.5
+  ],
+  "njh-atm-01": [
+   -50.25,
+   15.0
+  ],
+  "jakarta-green-v5-22715": [
+   -49.25,
+   16.5
+  ],
+  "jakarta-green-v5-22716": [
+   -44.0,
+   15.25
+  ],
+  "jakarta-green-v5-22720": [
+   -15.75,
+   15.0
+  ],
+  "jakarta-green-v5-22721": [
+   -28.25,
+   14.75
+  ],
+  "jakarta-green-v5-22722": [
+   -20.75,
+   14.75
+  ]
+ },
+ "add": [
+  {
+   "id": "njh-kt-pohon-1",
+   "name": "Pohon mangga pekarangan",
+   "asset": "pipeline:id200_tanaman_pohon_mangga_rindang",
+   "x": 21.5,
+   "z": 24.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ],
+   "layer": "vegetation"
+  },
+  {
+   "id": "njh-kt-pohon-2",
+   "name": "Pohon rambutan pekarangan",
+   "asset": "pipeline:id200_tanaman_pohon_rambutan",
+   "x": 34.5,
+   "z": 39.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ],
+   "layer": "vegetation"
+  },
+  {
+   "id": "njh-kt-pohon-3",
+   "name": "Pohon sawo pekarangan",
+   "asset": "pipeline:id200_tanaman_pohon_sawo",
+   "x": 27.5,
+   "z": 39.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ],
+   "layer": "vegetation"
+  },
+  {
+   "id": "njh-kt-ojek",
+   "name": "Pangkalan ojek",
+   "asset": "pipeline:id200_publik_pangkalan_ojek",
+   "x": 31.5,
+   "z": 39.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-kt-pagar-2",
+   "name": "Pagar roster",
+   "asset": "pipeline:id200_rumah_pagar_roster",
+   "x": 25.0,
+   "z": 38.5,
+   "rotation": 90,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-kt-parabola",
+   "name": "Parabola rumah",
+   "asset": "pipeline:id200_rumah_parabola_rumah",
+   "x": 32.75,
+   "z": 36.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-kt-sumur",
+   "name": "Sumur pompa air",
+   "asset": "pipeline:id200_rumah_sumur_pompa_air",
+   "x": 26.0,
+   "z": 36.75,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-kt-bougenville-1",
+   "name": "Bougenville",
+   "asset": "pipeline:id200_tanaman_bougenville_berbunga",
+   "x": 21.25,
+   "z": 34.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-kt-bougenville-2",
+   "name": "Bougenville",
+   "asset": "pipeline:id200_tanaman_bougenville_berbunga",
+   "x": 32.5,
+   "z": 25.75,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-gerobak-bakmi",
+   "name": "Gerobak bakmi ayam",
+   "asset": "pipeline:id200_gerobak_gerobak_bakmi_ayam",
+   "x": -3.0,
+   "z": 30.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-gerobak-cendol",
+   "name": "Gerobak es cendol",
+   "asset": "pipeline:id200_gerobak_gerobak_es_cendol",
+   "x": 0.5,
+   "z": 28.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-gerobak-ketoprak",
+   "name": "Gerobak ketoprak",
+   "asset": "pipeline:id200_gerobak_gerobak_ketoprak",
+   "x": 8.0,
+   "z": 27.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-gerobak-bubur",
+   "name": "Gerobak bubur ayam",
+   "asset": "pipeline:id200_gerobak_gerobak_bubur_ayam",
+   "x": 5.0,
+   "z": 22.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-booth-esteh",
+   "name": "Booth es teh & jus",
+   "asset": "pipeline:id200_warung_booth_es_teh_dan_jus",
+   "x": 4.0,
+   "z": 37.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ],
+   "layer": "structure"
+  },
+  {
+   "id": "njh-pt-meja-1",
+   "name": "Meja makan pujasera",
+   "asset": "pipeline:id200_pasar_meja_makan_warung",
+   "x": 2.0,
+   "z": 26.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-meja-2",
+   "name": "Meja makan pujasera",
+   "asset": "pipeline:id200_pasar_meja_makan_warung",
+   "x": 12.0,
+   "z": 35.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-kursi-1",
+   "name": "Kursi plastik pujasera",
+   "asset": "pipeline:id200_pasar_kursi_plastik_warung",
+   "x": 12.0,
+   "z": 28.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-kursi-2",
+   "name": "Kursi plastik pujasera",
+   "asset": "pipeline:id200_pasar_kursi_plastik_warung",
+   "x": 1.5,
+   "z": 22.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-payung-1",
+   "name": "Payung pedagang",
+   "asset": "pipeline:id200_pasar_payung_pedagang_pasar",
+   "x": 6.5,
+   "z": 32.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-payung-2",
+   "name": "Payung pedagang",
+   "asset": "pipeline:id200_pasar_payung_pedagang_pasar",
+   "x": -3.0,
+   "z": 27.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-karung",
+   "name": "Karung beras grosir",
+   "asset": "pipeline:id200_pasar_karung_beras_bertumpuk",
+   "x": 12.5,
+   "z": 25.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-galon",
+   "name": "Galon air grosir",
+   "asset": "pipeline:id200_pasar_galon_air_bertumpuk",
+   "x": 11.5,
+   "z": 30.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-lpg",
+   "name": "Tabung LPG grosir",
+   "asset": "pipeline:id200_pasar_tabung_lpg_bertumpuk",
+   "x": 5.0,
+   "z": 27.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-peti",
+   "name": "Peti buah plastik",
+   "asset": "pipeline:id200_pasar_peti_buah_plastik",
+   "x": 2.0,
+   "z": 30.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-styrofoam",
+   "name": "Kotak styrofoam ikan",
+   "asset": "pipeline:id200_pasar_kotak_styrofoam_ikan",
+   "x": 8.0,
+   "z": 40.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-pt-timbangan",
+   "name": "Timbangan pasar",
+   "asset": "pipeline:id200_pasar_timbangan_pasar",
+   "x": 2.0,
+   "z": 40.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-se-pohon-1",
+   "name": "Pohon sawo depan toko",
+   "asset": "pipeline:id200_tanaman_pohon_sawo",
+   "x": 34.5,
+   "z": 50.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ],
+   "layer": "vegetation"
+  },
+  {
+   "id": "njh-se-pohon-2",
+   "name": "Pohon kamboja depan toko",
+   "asset": "pipeline:id200_tanaman_pohon_kamboja_bunga",
+   "x": 25.0,
+   "z": 56.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ],
+   "layer": "vegetation"
+  },
+  {
+   "id": "njh-se-pohon-3",
+   "name": "Pohon mangga depan toko",
+   "asset": "pipeline:id200_tanaman_pohon_mangga_rindang",
+   "x": 34.5,
+   "z": 62.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ],
+   "layer": "vegetation"
+  },
+  {
+   "id": "njh-se-pohon-4",
+   "name": "Pohon pepaya depan toko",
+   "asset": "pipeline:id200_tanaman_pohon_pepaya_berbuah",
+   "x": 35.0,
+   "z": 57.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ],
+   "layer": "vegetation"
+  },
+  {
+   "id": "njh-se-pucuk-1",
+   "name": "Pucuk merah",
+   "asset": "pipeline:id200_tanaman_pucuk_merah_pekarangan",
+   "x": 27.75,
+   "z": 56.0,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  },
+  {
+   "id": "njh-se-bougenville-1",
+   "name": "Bougenville",
+   "asset": "pipeline:id200_tanaman_bougenville_berbunga",
+   "x": 35.0,
+   "z": 54.75,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ]
+  }
+ ],
+ "meta": {},
+ "hold": [
+  "njh-nw1-h3",
+  "njh-nw2-h3",
+  "njh-sw2-h1"
+ ],
+ "npcs": [
+  [
+   -13.3,
+   26.2
+  ],
+  [
+   -12.8,
+   40.2
+  ],
+  [
+   -13.8,
+   34.7
+  ]
+ ]
+}

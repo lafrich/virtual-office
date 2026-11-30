@@ -15,7 +15,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs'),path=require('node:path');
 const ROOT=path.resolve(__dirname,'..');
 const city=JSON.parse(fs.readFileSync(path.join(ROOT,'world-builder/njh-map-preview/city/njh-semesta-map-draft1.with-pending-assets.city.json'),'utf8'));
-const M=JSON.parse(fs.readFileSync(path.join(__dirname,'fixtures/njh-sprite-masks.json'),'utf8'));
+const M=JSON.parse(fs.readFileSync(process.env.NJH_MASKS||path.join(__dirname,'fixtures/njh-sprite-masks.json'),'utf8'));
 const S2=Math.SQRT2,STEP=M.step;
 const FLAT=['zebra','marka','jalan_garis','aspal','trotoar_','gorong','manhole','selokan','ground/'];
 const isFlat=o=>{const s=((o.asset||'')+' '+(o.name||'')).toLowerCase();return FLAT.some(k=>s.includes(k));};

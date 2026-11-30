@@ -67,6 +67,13 @@ for a in plan.get('add', []):
     if s.get('source') == 'pipeline-vegetation': o['layer'] = 'vegetation'; o['blocking'] = 'yes'
     assert o['id'] not in by, o['id']
     objs.append(o); by[o['id']] = o
+# held off the map (not deleted): full JSON backup next to the audit note, restore = append back
+if plan.get('hold'):
+    held = [by[h] for h in plan['hold']]
+    (REPO/'docs/placement').mkdir(parents=True, exist_ok=True)
+    json.dump({'note': 'Objects taken off the preview map by the placement pass because no visually clean slot exists. NOT deleted; asset files untouched. Restore only with Ichsan\'s OK.', 'objects': held}, open(REPO/'docs/placement/held-objects.json', 'w'), indent=1)
+    objs[:] = [o for o in objs if o['id'] not in plan['hold']]
+    for h in plan['hold']: by.pop(h)
 # meta edits
 if 'spawns' in plan.get('meta', {}):
     for s, (x, z) in zip(meta['spawns'], plan['meta']['spawns']):

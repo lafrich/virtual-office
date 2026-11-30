@@ -44,7 +44,7 @@ const SITE_BIND={pasar_ikan:[/pasar.?ikan|fish.?market/i,'jakarta-v3-4942'],loak
  siomay_batagor:[/siomay|batagor/i,'njh-lapak-siomay-batagor'],hansip:[/hansip|satpam|security.guard/i,'ref-north-row-a'],
  job_silver:[/manusia.?silver|street.performer/i,null],job_pak_ogah:[/pak.?ogah/i,null],job_kang_parkir:[/kang.?parkir|parking.attendant/i,null],
  kost:[/kost|kos_|boarding.?room|cove|kamar.?sewa/i,'njh-kos-noor'],tent:[/tenda|hobo.?tent|hobo.?camp/i,null],
- charity:[/sedekah|donation|sumbangan|kotak.?amal/i,'njh-kotak-amal'],minimarket:[/minimarket|njh.?mart|swalayan|supermarket/i,'njh-minimarket'],
+ charity:[/sedekah|donation|sumbangan|kotak.?amal/i,'njh-kotak-amal-anchor'],minimarket:[/minimarket|njh.?mart|swalayan|supermarket/i,'njh-minimarket'],
  fish:[/sungai|river|danau|kolam|fishing|mancing/i,null],bench:[/bench|kursi.?taman|bangku/i,null],coffee:[/kopi|coffee|kafe|cafe/i,null],
  public_wc:[/wc.umum|public.?toilet|toilet.umum/i,'njh-wc-umum']};
 const LIFE=[['npc_silver','job_silver'],['npc_ogah','job_pak_ogah'],['npc_parkir','job_kang_parkir'],['npc_siomay','siomay_batagor',[0,1]],

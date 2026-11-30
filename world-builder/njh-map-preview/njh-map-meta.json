@@ -55,7 +55,7 @@
    "interiorTemplate": "njh_kos_ichsan",
    "homeSpawn": [
     -26.25,
-    71.5
+    71.55
    ],
    "partnerPlayer": "t_noor",
    "lobbyDoorId": "njh_door_kos_cove_lobby",
@@ -69,7 +69,7 @@
    "interiorTemplate": "njh_kos_noor",
    "homeSpawn": [
     -26.25,
-    71.5
+    71.55
    ],
    "partnerPlayer": "t_ichsan",
    "lobbyDoorId": "njh_door_kos_cove_lobby",
@@ -362,21 +362,21 @@
    "facing": "sw",
    "doorPoint": [
     -38.5,
-    51.0
+    50.5
    ],
    "useTile": [
-    -39,
-    51
+    -39.0,
+    50.5
    ],
    "usePoint": [
     -38.5,
-    51.5
+    51.0
    ],
    "footprintRect": [
     -40.0,
     -37.0,
-    48.0,
-    51.0
+    47.5,
+    50.5
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -393,21 +393,21 @@
    "facing": "sw",
    "doorPoint": [
     -48.0,
-    57.0
+    56.6
    ],
    "useTile": [
     -48.5,
-    57.0
+    56.6
    ],
    "usePoint": [
     -48.0,
-    57.5
+    57.1
    ],
    "footprintRect": [
     -49.5,
     -46.5,
-    53.8,
-    57.0
+    53.4,
+    56.6
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null
@@ -451,21 +451,21 @@
    "facing": "sw",
    "doorPoint": [
     -40.0,
-    71.0
+    70.85
    ],
    "useTile": [
     -40.0,
-    71.0
+    70.85
    ],
    "usePoint": [
     -40.0,
-    71.5
+    71.35
    ],
    "footprintRect": [
     -42.0,
     -38.0,
-    67.3,
-    71.0
+    67.15,
+    70.85
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null
@@ -480,21 +480,21 @@
    "facing": "sw",
    "doorPoint": [
     -26.25,
-    71.0
+    71.05
    ],
    "useTile": [
     -27.0,
-    71.0
+    71.05
    ],
    "usePoint": [
     -26.25,
-    71.5
+    71.55
    ],
    "footprintRect": [
     -29.0,
     -23.5,
-    66.4,
-    71.0
+    66.45,
+    71.05
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null
@@ -508,22 +508,22 @@
    "label": "Warung nasi Sunda · Jakarta",
    "facing": "sw",
    "doorPoint": [
-    32.0,
-    63.7
+    23.0,
+    51.7
    ],
    "useTile": [
-    31.15,
-    63.7
+    22.15,
+    51.7
    ],
    "usePoint": [
-    32.0,
-    64.2
+    23.0,
+    52.2
    ],
    "footprintRect": [
-    30.15,
-    33.85,
-    60.3,
-    63.7
+    21.15,
+    24.85,
+    48.3,
+    51.7
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -540,21 +540,21 @@
    "facing": "sw",
    "doorPoint": [
     -16.0,
-    70.0
+    69.85
    ],
    "useTile": [
     -16.0,
-    70.0
+    69.85
    ],
    "usePoint": [
     -16.0,
-    70.5
+    70.35
    ],
    "footprintRect": [
     -18.0,
     -14.0,
-    66.3,
-    70.0
+    66.15,
+    69.85
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -570,22 +570,22 @@
    "label": "Toko Loak",
    "facing": "sw",
    "doorPoint": [
-    -28.0,
-    25.0
+    -14.0,
+    24.75
    ],
    "useTile": [
-    -28.0,
-    25.5
+    -14.0,
+    25.25
    ],
    "usePoint": [
-    -28.0,
-    25.5
+    -14.0,
+    25.25
    ],
    "footprintRect": [
-    -30.0,
-    -26.0,
-    21.5,
-    25.0
+    -16.0,
+    -12.0,
+    21.25,
+    24.75
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -601,22 +601,22 @@
    "label": "Mushola Kampung",
    "facing": "sw",
    "doorPoint": [
-    -15.75,
-    25.6
+    -26.5,
+    25.8
    ],
    "useTile": [
-    -16.5,
-    25.5
+    -27.25,
+    25.7
    ],
    "usePoint": [
-    -15.75,
-    26.1
+    -26.5,
+    26.3
    ],
    "footprintRect": [
-    -18.5,
-    -13.0,
-    21.0,
-    25.6
+    -29.25,
+    -23.75,
+    21.2,
+    25.8
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -633,22 +633,22 @@
    "pending": false,
    "facing": "sw",
    "doorPoint": [
-    -28.0,
-    36.0
+    -20.5,
+    38.0
    ],
    "useTile": [
-    -28.0,
-    36.0
+    -20.5,
+    38.0
    ],
    "usePoint": [
-    -28.0,
-    36.5
+    -20.5,
+    38.5
    ],
    "footprintRect": [
-    -28.625,
-    -27.375,
-    35.0,
-    36.0
+    -21.125,
+    -19.875,
+    37.0,
+    38.0
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -665,22 +665,22 @@
    "pending": false,
    "facing": "sw",
    "doorPoint": [
-    -20.5,
-    38.5
+    -22.5,
+    31.0
    ],
    "useTile": [
-    -20.5,
-    38.5
+    -22.5,
+    31.0
    ],
    "usePoint": [
-    -20.5,
-    39.0
+    -22.5,
+    31.5
    ],
    "footprintRect": [
-    -21.125,
-    -19.875,
-    37.5,
-    38.5
+    -23.125,
+    -21.875,
+    30.0,
+    31.0
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -753,9 +753,9 @@
    "side": "front",
    "usePoint": [
     -19.5,
-    28.0
+    24.75
    ],
-   "asset": "pipeline:lapak_barang_bekas",
+   "asset": "pipeline:lapak_aksesori",
    "baymaxInteractionId": null,
    "baymaxAnchorId": null
   },
@@ -766,7 +766,7 @@
    "side": "front",
    "usePoint": [
     -27.5,
-    31.3
+    31.9
    ],
    "asset": "pipeline:id200_pasar_lapak_sayur_segar",
    "baymaxInteractionId": null,
@@ -778,8 +778,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -21.5,
-    32.3
+    -26.5,
+    38.9
    ],
    "asset": "pipeline:id200_pasar_lapak_buah_lokal",
    "baymaxInteractionId": null,
@@ -791,8 +791,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -13.0,
-    35.3
+    -13.5,
+    38.9
    ],
    "asset": "pipeline:id200_pasar_lapak_ikan_basah",
    "baymaxInteractionId": null,
@@ -804,8 +804,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    10.0,
-    32.4
+    -2.0,
+    25.4
    ],
    "asset": "pipeline:id200_pasar_lapak_bumbu_dapur",
    "baymaxInteractionId": null,
@@ -817,8 +817,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    12.5,
-    37.9
+    11.5,
+    34.9
    ],
    "asset": "pipeline:id200_pasar_lapak_ikan_basah",
    "baymaxInteractionId": null,
@@ -830,10 +830,10 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -2.0,
-    29.4
+    -2.5,
+    38.9
    ],
-   "asset": "pipeline:id200_pasar_lapak_bumbu_dapur",
+   "asset": "pipeline:id200_warung_booth_martabak",
    "baymaxInteractionId": null,
    "baymaxAnchorId": null
   },
@@ -843,8 +843,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    6.5,
-    40.4
+    11.0,
+    39.9
    ],
    "asset": "pipeline:id200_pasar_lapak_ayam_potong",
    "baymaxInteractionId": null,
@@ -856,8 +856,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -3.0,
-    38.4
+    10.5,
+    24.4
    ],
    "asset": "pipeline:id200_pasar_tenda_biru_pasar",
    "baymaxInteractionId": null,
@@ -869,8 +869,8 @@
    "kind": "sit",
    "side": "front",
    "usePoint": [
-    -13.0,
-    38.5
+    -17.0,
+    32.0
    ],
    "asset": "pipeline:pos_ronda",
    "baymaxInteractionId": null,
@@ -982,8 +982,8 @@
    "side": "front",
    "pending": true,
    "usePoint": [
-    6.0,
-    34.0
+    4.0,
+    32.5
    ],
    "asset": "object:njh_kotak_amal",
    "baymaxInteractionId": null,
@@ -996,8 +996,8 @@
    "side": "front",
    "pending": false,
    "usePoint": [
-    -11.5,
-    24.5
+    -20.5,
+    28.0
    ],
    "asset": "pipeline:id_mainkan_prayer_mat",
    "baymaxInteractionId": null,
@@ -1049,8 +1049,8 @@
    "kind": "sell_fish",
    "side": "front",
    "usePoint": [
-    -13.0,
-    35.0
+    -13.5,
+    38.6
    ],
    "asset": "pipeline:id200_pasar_lapak_ikan_basah"
   },
@@ -1060,8 +1060,8 @@
    "kind": "sell_fish",
    "side": "front",
    "usePoint": [
-    -25.5,
-    41.5
+    -12.5,
+    36.0
    ],
    "asset": "pipeline:id_mainkan_siomay_cart"
   },
@@ -1071,8 +1071,8 @@
    "kind": "sleep",
    "side": "front",
    "usePoint": [
-    -50.0,
-    63.5
+    -48.5,
+    61.0
    ],
    "asset": "pipeline:id200_pasar_tenda_biru_pasar"
   },
@@ -1116,7 +1116,7 @@
    "side": "any",
    "usePoint": [
     -41.5,
-    26.25
+    27.75
    ],
    "asset": "loak-v2/ground/botol_plastik_bening.png"
   },
@@ -1126,7 +1126,7 @@
    "kind": "scavenge",
    "side": "any",
    "usePoint": [
-    -37.5,
+    -37.25,
     26.25
    ],
    "asset": "loak-v2/ground/kardus_lipat.png"
@@ -1236,8 +1236,8 @@
    "kind": "scavenge",
    "side": "any",
    "usePoint": [
-    -13.5,
-    23.25
+    -18.25,
+    22.5
    ],
    "asset": "loak-v2/ground/botol_plastik_bening.png"
   },
@@ -1247,8 +1247,8 @@
    "kind": "scavenge",
    "side": "any",
    "usePoint": [
-    -29.5,
-    37.25
+    -28.25,
+    34.25
    ],
    "asset": "loak-v2/ground/kardus_lipat.png"
   },
@@ -1804,8 +1804,8 @@
    "asset": "object:njh_kotak_amal",
    "source": "/workspace/lfb-placeholders-v2 (njh_kotak_amal)",
    "minCorner": {
-    "c": 5.5,
-    "r": 32.5
+    "c": 3.5,
+    "r": 31.0
    },
    "footprintRotated": [
     1,
@@ -1821,8 +1821,8 @@
    "asset": "studio:br-warung-pecel-lele",
    "source": "/workspace/lfb-quality-guide/demo/bangunan-tenda/br-warung-pecel-lele.json",
    "minCorner": {
-    "c": -30.0,
-    "r": 34.0
+    "c": -22.5,
+    "r": 36.0
    },
    "footprintRotated": [
     4,
@@ -1838,8 +1838,8 @@
    "asset": "studio:br-lapak-sate-madura",
    "source": "/workspace/lfb-quality-guide/demo/bangunan-tenda/br-lapak-sate-madura.json",
    "minCorner": {
-    "c": -22.5,
-    "r": 36.5
+    "c": -24.5,
+    "r": 29.0
    },
    "footprintRotated": [
     4,

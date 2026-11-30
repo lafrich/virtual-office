@@ -1,0 +1,83 @@
+{
+ "note": "Objects taken off the preview map by the placement pass because no visually clean slot exists. NOT deleted; asset files untouched. Restore only with Ichsan's OK.",
+ "objects": [
+  {
+   "id": "njh-nw1-h3",
+   "type": "sprite",
+   "y": 0,
+   "scale": 1,
+   "replaceable": true,
+   "layer": "structure",
+   "tags": [
+    "njh-draft1"
+   ],
+   "interactions": [],
+   "capacity": 1,
+   "entranceFacing": "",
+   "markerKind": "",
+   "blocking": "auto",
+   "notes": "",
+   "asset": "pipeline:rumah_kampung_e",
+   "x": 28.0,
+   "z": 23.5,
+   "rotation": 0,
+   "width": 4.44,
+   "height": 4.44,
+   "name": "Rumah warga 03",
+   "subtype": "house",
+   "collision": true
+  },
+  {
+   "id": "njh-nw2-h3",
+   "type": "sprite",
+   "y": 0,
+   "scale": 1,
+   "replaceable": true,
+   "layer": "structure",
+   "tags": [
+    "njh-draft1"
+   ],
+   "interactions": [],
+   "capacity": 1,
+   "entranceFacing": "",
+   "markerKind": "",
+   "blocking": "auto",
+   "notes": "",
+   "asset": "pipeline:rumah_kampung_b",
+   "x": 28.5,
+   "z": 31.0,
+   "rotation": 0,
+   "width": 4.53,
+   "height": 4.526,
+   "name": "Rumah warga 07",
+   "subtype": "house",
+   "collision": true
+  },
+  {
+   "id": "njh-sw2-h1",
+   "type": "sprite",
+   "y": 0,
+   "scale": 1,
+   "replaceable": true,
+   "layer": "structure",
+   "tags": [
+    "njh-draft1"
+   ],
+   "interactions": [],
+   "capacity": 1,
+   "entranceFacing": "",
+   "markerKind": "",
+   "blocking": "auto",
+   "notes": "",
+   "asset": "pipeline:rumah_kampung_a",
+   "x": 33.5,
+   "z": 38.5,
+   "rotation": 0,
+   "width": 4.53,
+   "height": 4.526,
+   "name": "Rumah warga 12",
+   "subtype": "house",
+   "collision": true
+  }
+ ]
+}

@@ -27,16 +27,16 @@ swap('njh-lapak-bekas', 'pipeline:lapak_aksesori')
 # Kampung Timur: id200 houses facing the new gang/road (se view), shops on the main-road edge
 swap('njh-sw3-h4', 'pipeline:id200_bangunan_rumah_kampung_tembok', 'Rumah tembok Timur 18', rot=90)
 swap('njh-nw2-h2', 'pipeline:id200_bangunan_rumah_kontrakan_petak', 'Kontrakan petak Timur', rot=90)
+swap('njh-nw2-h1', B['njh-nw2-h1']['asset'], rot=90)
 swap('ref-infill-extra-168', 'pipeline:id200_bangunan_rumah_subsidi_sederhana', 'Rumah subsidi Timur 09', rot=90)
-swap('njh-sw1-h3', 'pipeline:id200_bangunan_rumah_kampung_tembok', 'Rumah tembok Timur 11', rot=90)
+swap('njh-sw1-h3', B['njh-sw1-h3']['asset'], rot=90)
 swap('njh-sw1-h2', 'pipeline:id200_warung_konter_pulsa_dan_hp', 'Konter pulsa & HP')
-swap('njh-sw2-h1', 'pipeline:id200_warung_pangkas_rambut', 'Pangkas rambut')
 # South-east block: pertokoan (shop-houses) instead of the copied rumah_kampung rows
 swap('njh-sw3-h3', 'pipeline:id200_warung_toko_sembako', 'Toko sembako Timur')
 swap('njh-se3-h1', 'pipeline:id200_warung_depot_air_isi_ulang', 'Depot air isi ulang')
 swap('njh-se3-h2', 'pipeline:id200_warung_fotokopi_dan_atk', 'Fotokopi & ATK')
 swap('njh-se3-h4', 'pipeline:id200_warung_tambal_ban_motor', 'Tambal ban motor')
-swap('ref-infill-extra-135', 'pipeline:id200_publik_penjahit_dan_obras', 'Penjahit & obras')
+swap('ref-infill-extra-135', 'pipeline:id200_warung_pangkas_rambut', 'Pangkas rambut')
 # Pasar Timur: the second bumbu-dapur copy becomes a martabak booth (keeps interactable njh_pasar_2_2)
 swap('jakarta-v3-20125', 'pipeline:id200_warung_booth_martabak', 'Booth martabak · Pasar Timur')
 # Trees: narrower canopies, scale toward the 2x-LGR minimum (catalog minVisualScale)
@@ -119,7 +119,7 @@ W = World(masks, tile, [(-31, -11, 20, 40.9), (-6, 14, 20, 40.9)])
 def entry(oid):
     o = B[oid]; m = masks.by[oid]['m']
     s = catent(o.get('asset'), snap) or {}
-    solid = o.get('collision', s.get('collision', True)) is not False and o.get('blocking') != 'no' and s.get('collision') is not False
+    solid = (o['collision'] if 'collision' in o else s.get('collision', True)) is not False and o.get('blocking') != 'no'
     return dict(id=oid, name=o.get('name'), asset=o.get('asset', ''), fp=m['fp'], rot=int(o.get('rotation', 0) or 0), solid=solid)
 for oid, o in B.items():
     if o.get('type') in SKIP or FLATRE.search((o.get('asset') or '')+' '+(o.get('name') or '')): continue
@@ -128,7 +128,7 @@ for o in ADD: register(B[o['id']])
 LAYOUT = set()
 def placed_init():
     for oid, o in B.items():
-        if oid in masks.by and oid not in LAYOUT and not oid.startswith(('njh-kt-', 'njh-pt-', 'njh-se-')):
+        if oid in masks.by and oid not in LAYOUT and oid not in HOLD and not oid.startswith(('njh-kt-', 'njh-pt-', 'njh-se-')):
             e = entry(oid); W.placed.append(dict(e, x=o['x'], z=o['z'], kind=W.kind(e)))
 PL = {'plaza', 'grass'}; G = {'grass'}; GS = {'grass', 'sidewalk'}; PLS = {'plaza', 'grass', 'sidewalk'}
 def it(oid, target, rect, ground=G, **kw):
@@ -159,30 +159,27 @@ REGIONS.append(('pasar-barat', [
  it('njh-scavenge-botol-pasar-1', (-18.25, 21.75), PBR, PL, grid=0.25),
  it('njh-scavenge-kardus-pasar-1', (-28.25, 33.5), PBR, PL, grid=0.25),
 ]))
-# ---------------------------------------------------------------- NW kampung (grass x -50..-37)
-NW = (-50, -37, 21, 41)
+# ---------------------------------------------------------------- helpers for "keep near the base spot"
+def gsnap(v, g=0.5): return round(v/g)*g
+def keep(oid, ground=G, r=2.0, dx=0.0, dz=0.0, grid=0.5, **kw):
+    o = B[oid]; x, z = gsnap(o["x"]+dx, grid), gsnap(o["z"]+dz, grid)
+    return it(oid, (x, z), (x-r, x+r, z-r, z+r), ground, grid=grid, **kw)
+# ---------------------------------------------------------------- NW kampung: houses stay (grid snap), plaza props come in
+NW = (-51, -36, 21, 41)
 REGIONS.append(('nw-kampung', [
- it('jakarta-v3-13634', (-48.5, 38.0), NW, G, reserve=front('jakarta-v3-13634')),
- it('ref-north-row-b', (-42.0, 39.5), NW, G, reserve=front('ref-north-row-b')),
- it('jakarta-v3-18446', (-38.5, 37.5), NW, G, reserve=front('jakarta-v3-18446')),
- it('njh-nw1-h1', (-48.5, 23.0), NW, G, reserve=front('njh-nw1-h1')),
- it('njh-nw1-h4', (-39.0, 23.0), NW, G, reserve=front('njh-nw1-h4')),
- it('njh-nw1-h2', (-48.0, 29.5), NW, G, reserve=front('njh-nw1-h2')),
- it('njh-nw2-h4', (-39.0, 30.0), NW, G, reserve=front('njh-nw2-h4')),
- it('njh-nw1-h3', (-43.5, 23.0), NW, G, reserve=front('njh-nw1-h3')),
- it('njh-nw2-h1', (-43.5, 29.5), NW, G, reserve=front('njh-nw2-h1')),
- it('njh-nw2-h3', (-45.0, 35.5), NW, G, reserve=front('njh-nw2-h3')),
- it('njh-scavenge-tong-nw-1', (-44.5, 24.0), (-51, -36, 21, 41), GS, grid=0.25),
- it('njh-atm-13', (-41.0, 25.5), (-51, -36, 21, 41), GS, grid=0.25),
- it('njh-scavenge-botol-nw-1', (-41.5, 25.5), (-51, -36, 21, 41), GS, grid=0.25),
- it('njh-scavenge-kardus-nw-1', (-37.5, 25.5), (-51, -36, 21, 41), GS, grid=0.25),
- it('njh-atm-03', (-50.25, 25.5), (-51, -36, 21, 41), GS, grid=0.25),
- it('njh-atm-02', (-49.0, 32.0), (-51, -36, 21, 41), GS, grid=0.25),
- it('njh-atm-07', (-50.25, 41.5), (-51, -36, 21, 42), GS, grid=0.25),
- it('njh-scavenge-tong-kali-1', (-45.0, 28.0), (-51, -36, 21, 41), GS, grid=0.25),
- it('jakarta-v3-8252', (-43.5, 32.5), (-51, -36, 21, 41), GS, grid=0.25),
- it('jakarta-green-v5-22787', (-46.0, 25.0), (-51, -36, 21, 41), GS, grid=0.25),
- it('njh-atm-18', (-41.0, 33.0), (-51, -36, 21, 41), GS, grid=0.25),
+ keep('jakarta-v3-13634', reserve=front('jakarta-v3-13634')),
+ keep('ref-north-row-b', reserve=front('ref-north-row-b')),
+ keep('jakarta-v3-18446', reserve=front('jakarta-v3-18446')),
+ keep('njh-nw1-h1', reserve=front('njh-nw1-h1')),
+ keep('njh-nw1-h4', reserve=front('njh-nw1-h4')),
+ keep('njh-nw1-h2', reserve=front('njh-nw1-h2')),
+ keep('njh-nw2-h4', reserve=front('njh-nw2-h4')),
+ keep('njh-scavenge-tong-nw-1', GS, grid=0.25), keep('njh-atm-13', GS, grid=0.25),
+ keep('njh-scavenge-botol-nw-1', GS, grid=0.25), keep('njh-scavenge-kardus-nw-1', GS, grid=0.25),
+ keep('njh-atm-03', GS, grid=0.25), keep('njh-atm-02', GS, grid=0.25), keep('njh-atm-07', GS, grid=0.25),
+ keep('njh-scavenge-tong-kali-1', GS, grid=0.25),
+ it('jakarta-v3-8252', (-44.5, 26.0), NW, GS, grid=0.25),
+ it('jakarta-green-v5-22787', (-45.0, 33.0), NW, GS, grid=0.25),
 ]))
 # ---------------------------------------------------------------- Pasar Timur (plaza x -5..13)
 PTR = (-5, 13.5, 21, 40.5)
@@ -212,105 +209,83 @@ REGIONS.append(('pasar-timur', [
  it('njh-pt-styrofoam', (12.0, 30.5), PTR, PL),
  it('njh-pt-timbangan', (9.5, 31.0), PTR, PL),
 ]))
-# ---------------------------------------------------------------- Kampung Timur (grass x 20..38, gang x 29-30)
+# ---------------------------------------------------------------- Kampung Timur: N-S gang x29-30, houses rot90 face the gang / the
+# x40 road (west column x~24-27, east column x~36), back yards with fruit trees, konter on the z41 corner
 KT = (20, 39, 21, 41)
+def ktw(oid, z): fx = B_fp(oid)/2; x0 = math.ceil((26.5-fx)*2)/2; return it(oid, (math.floor((28.9-fx)*2)/2, z), (x0, 29-fx, 21, 40), G, reserve=front(oid))
+def kte(oid, z): fx = B_fp(oid)/2; x0 = math.ceil((37.5-fx)*2)/2; return it(oid, (math.floor((38.9-fx)*2)/2, z), (x0, 38.9-fx, 21, 40), G, reserve=front(oid))
+def B_fp(oid): return masks.by[oid]['m']['fp'][0]
 REGIONS.append(('kampung-timur', [
- it('njh-sw3-h4', (24.0, 24.5), KT, G, reserve=front('njh-sw3-h4')),
- it('ref-infill-extra-168', (35.0, 24.5), KT, G, reserve=front('ref-infill-extra-168')),
- it('njh-nw2-h2', (24.0, 34.5), KT, G, reserve=front('njh-nw2-h2')),
- it('njh-sw1-h3', (35.0, 33.5), KT, G, reserve=front('njh-sw1-h3')),
- it('njh-sw1-h2', (22.5, 39.0), KT, G, reserve=front('njh-sw1-h2')),
- it('njh-sw2-h1', (33.5, 39.0), KT, G, reserve=front('njh-sw2-h1')),
- it('njh-kt-gazebo', (26.0, 29.5), KT, G),
- it('njh-kt-ojek', (37.5, 39.5), KT, GS),
- it('njh-kt-pohon-1', (21.0, 29.0), KT, G),
- it('njh-kt-pohon-2', (32.0, 29.0), KT, G),
- it('njh-kt-pohon-3', (21.5, 22.0), KT, G),
- it('njh-kt-pohon-4', (38.0, 29.5), KT, G),
- it('njh-kt-pohon-5', (31.5, 37.0), KT, G),
- it('njh-kt-pohon-6', (37.0, 22.0), KT, G),
- it('njh-kt-pohon-7', (21.5, 36.0), KT, G),
- it('njh-kt-bambu', (20.5, 25.5), KT, G),
- it('njh-kt-pagar-1', (27.5, 23.0), KT, G, grid=0.25),
- it('njh-kt-pagar-2', (27.5, 36.0), KT, G, grid=0.25),
- it('njh-kt-pagar-3', (38.25, 25.0), KT, G, grid=0.25),
- it('njh-kt-carport', (38.0, 33.0), KT, G, grid=0.25),
- it('njh-kt-kanopi', (28.0, 32.0), KT, G, grid=0.25),
- it('njh-kt-parabola', (32.0, 22.5), KT, G, grid=0.25),
- it('njh-kt-sumur', (21.5, 32.5), KT, G, grid=0.25),
- it('njh-kt-sangkar', (28.0, 27.5), KT, G, grid=0.25),
- it('njh-kt-meteran', (31.5, 26.0), KT, G, grid=0.25),
- it('njh-kt-bougenville-1', (28.25, 38.5), KT, G, grid=0.25),
- it('njh-kt-bougenville-2', (38.25, 37.0), KT, G, grid=0.25),
- it('njh-kt-pucuk-1', (31.5, 32.5), KT, G, grid=0.25),
+ ktw('njh-sw3-h4', 24.0), kte('ref-infill-extra-168', 24.0), ktw('njh-nw2-h2', 31.0),
+ kte('njh-sw1-h3', 31.0), kte('njh-nw2-h1', 36.5),
+ it('njh-sw1-h2', (22.0, 37.5), (20, 28, 37, 39.5), G, reserve=front('njh-sw1-h2')),
+ it('njh-kt-ojek', (31.5, 39.5), KT, GS),
+ it('njh-kt-pohon-1', (21.5, 23.0), KT, G), it('njh-kt-pohon-2', (32.0, 22.5), KT, G),
+ it('njh-kt-pohon-3', (21.0, 30.0), KT, G), it('njh-kt-pohon-4', (32.0, 35.0), KT, G),
+ it('njh-kt-pohon-5', (26.0, 36.0), KT, G), it('njh-kt-pohon-6', (32.5, 26.0), KT, G),
+ it('njh-kt-pohon-7', (21.0, 34.5), KT, G), it('njh-kt-bambu', (20.5, 26.5), KT, G),
+ it('njh-kt-pagar-1', (28.25, 28.0), KT, G, grid=0.25), it('njh-kt-pagar-2', (28.25, 35.0), KT, G, grid=0.25),
+ it('njh-kt-pagar-3', (38.25, 28.0), KT, G, grid=0.25), it('njh-kt-carport', (38.0, 34.0), KT, G, grid=0.25),
+ it('njh-kt-kanopi', (28.0, 21.75), KT, G, grid=0.25), it('njh-kt-parabola', (33.5, 33.0), KT, G, grid=0.25),
+ it('njh-kt-sumur', (22.0, 27.5), KT, G, grid=0.25), it('njh-kt-sangkar', (31.5, 38.0), KT, G, grid=0.25),
+ it('njh-kt-meteran', (34.0, 27.0), KT, G, grid=0.25), it('njh-kt-bougenville-1', (27.5, 38.5), KT, G, grid=0.25),
+ it('njh-kt-bougenville-2', (38.25, 39.5), KT, G, grid=0.25), it('njh-kt-pucuk-1', (20.75, 38.0), KT, G, grid=0.25),
 ]))
-# ---------------------------------------------------------------- South-east pertokoan (x 21..35 strips)
+# ---------------------------------------------------------------- South-east pertokoan: shops on strips A, C, D; strip B = green
 SE = (21, 38.5, 47, 71)
 REGIONS.append(('se-pertokoan', [
- it('jakarta-v3-13525', (32.0, 62.0), SE, G, reserve=front('jakarta-v3-13525')),
- it('njh-sw3-h3', (23.5, 49.5), SE, G, reserve=front('njh-sw3-h3')),
- it('njh-se3-h2', (32.5, 49.5), SE, G, reserve=front('njh-se3-h2')),
- it('njh-se3-h1', (28.0, 55.5), SE, G, reserve=front('njh-se3-h1')),
- it('njh-se3-h4', (23.5, 61.5), SE, G, reserve=front('njh-se3-h4')),
- it('ref-infill-extra-135', (27.5, 68.0), SE, G, reserve=front('ref-infill-extra-135')),
- it('njh-se-pohon-1', (35.0, 55.5), SE, G),
- it('njh-se-pohon-2', (21.5, 55.5), SE, G),
- it('njh-se-pohon-3', (35.0, 67.5), SE, G),
- it('njh-se-pohon-4', (21.5, 67.0), SE, G),
- it('njh-se-pucuk-1', (27.5, 61.5), SE, G, grid=0.25),
- it('njh-se-bougenville-1', (31.5, 67.0), SE, G, grid=0.25),
+ it('jakarta-v3-13525', (23.0, 50.0), SE, G, reserve=front('jakarta-v3-13525')),
+ it('njh-sw3-h3', (29.5, 50.0), SE, G, reserve=front('njh-sw3-h3')),
+ it('njh-se3-h2', (23.0, 62.0), SE, G, reserve=front('njh-se3-h2')),
+ it('ref-infill-extra-135', (30.0, 62.0), SE, G, reserve=front('ref-infill-extra-135')),
+ it('njh-se3-h4', (23.0, 68.5), SE, G, reserve=front('njh-se3-h4')),
+ it('njh-se3-h1', (30.5, 68.5), SE, G, reserve=front('njh-se3-h1')),
+ it('jakarta-green-v5-22258', (24.0, 55.5), SE, G),
+ it('jakarta-green-v5-22452', (31.5, 55.5), SE, G),
+ it('njh-se-pohon-1', (35.0, 56.0), SE, G), it('njh-se-pohon-2', (21.5, 56.0), SE, G),
+ it('njh-se-pohon-3', (35.0, 68.0), SE, G), it('njh-se-pohon-4', (35.0, 62.0), SE, G),
+ it('njh-kt-gazebo', (28.0, 56.0), SE, G),
+ it('njh-se-pucuk-1', (27.75, 56.0), SE, G, grid=0.25), it('njh-se-bougenville-1', (35.0, 50.0), SE, G, grid=0.25),
 ]))
-# ---------------------------------------------------------------- SW + south-centre + SC2 (snap, fixes)
-SWR = (-51, -36, 43, 77); SC1 = (-30, -12, 47, 71); SC2 = (-5, 13, 47, 71)
+# ---------------------------------------------------------------- SW + south-centre + SC2: keep (grid snap) + targeted fixes
 REGIONS.append(('south', [
- it('ref-north-row-a', (-48.0, 48.0), SWR, G),
- it('ref-west-center-a', (-38.5, 49.5), SWR, G, reserve=front('ref-west-center-a')),
- it('ref-gas-station', (-48.0, 55.5), SWR, G, reserve=front('ref-gas-station')),
- it('njh-sw2-h3', (-39.5, 55.0), SWR, G, reserve=front('njh-sw2-h3')),
- it('njh-bengkel', (-48.0, 68.5), SWR, G, reserve=front('njh-bengkel')),
- it('njh-wc-umum', (-40.0, 69.0), SWR, G, reserve=front('njh-wc-umum')),
- it('njh-sw3-h2', (-44.0, 61.0), SWR, G, reserve=front('njh-sw3-h2')),
- it('njh-tenda-hobo', (-50.0, 61.5), SWR, G),
- it('njh-atm-04', (-43.0, 48.0), SWR, GS, grid=0.25),
- it('njh-atm-05', (-39.5, 61.0), SWR, GS, grid=0.25),
- it('njh-atm-06', (-42.5, 62.0), SWR, GS, grid=0.25),
- it('njh-atm-08', (-36.75, 66.5), SWR, GS, grid=0.25),
- it('njh-atm-14', (-43.75, 55.0), SWR, GS, grid=0.25),
- it('njh-atm-09', (-38.0, 63.0), SWR, GS, grid=0.25),
- it('njh-atm-10', (-48.0, 63.5), SWR, GS, grid=0.25),
- it('njh-se1-h2', (-21.5, 50.0), SC1, G, reserve=front('njh-se1-h2')),
- it('ref-infill-extra-137', (-16.0, 50.0), SC1, G, reserve=front('ref-infill-extra-137')),
- it('njh-minimarket', (-26.5, 56.0), SC1, G, reserve=front('njh-minimarket')),
- it('ref-infill-extra-136', (-20.5, 56.0), SC1, G),
- it('njh-atm-16', (-23.0, 56.5), SC1, G, grid=0.25),
- it('njh-atm-15', (-21.5, 58.5), SC1, GS, grid=0.25),
- it('njh-se1-h3', (-24.5, 62.5), SC1, G, reserve=front('njh-se1-h3')),
- it('njh-atm-17', (-13.75, 63.0), SC1, GS, grid=0.25),
- it('jakarta-v3-13541', (-16.0, 68.0), SC1, G, reserve=front('jakarta-v3-13541')),
- it('njh-kos-noor', (-26.25, 68.75), SC1, G, grid=0.25),
- it('njh-atm-11', (-22.5, 52.5), SC1, GS, grid=0.25),
- it('njh-sw2-h4', (-1.0, 50.0), SC2, G, reserve=front('njh-sw2-h4')),
- it('njh-sw3-h1', (6.0, 50.0), SC2, G, reserve=front('njh-sw3-h1')),
- it('njh-se3-h3', (-1.0, 56.0), SC2, G, reserve=front('njh-se3-h3')),
- it('njh-se3-h5', (0.0, 62.0), SC2, G, reserve=front('njh-se3-h5')),
- it('ref-infill-extra-169', (8.5, 62.0), SC2, G, reserve=front('ref-infill-extra-169')),
- it('njh-se1-h4', (2.0, 68.5), SC2, G, reserve=front('njh-se1-h4')),
+ keep('ref-north-row-a'), keep('ref-west-center-a', reserve=front('ref-west-center-a')),
+ keep('ref-gas-station', reserve=front('ref-gas-station')), keep('njh-sw2-h3', reserve=front('njh-sw2-h3')),
+ keep('njh-bengkel', reserve=front('njh-bengkel')), keep('njh-wc-umum', reserve=front('njh-wc-umum')),
+ it('njh-sw3-h2', (-44.0, 68.5), (-51, -36, 46, 71), G, reserve=front('njh-sw3-h2')),
+ it('njh-tenda-hobo', (-49.5, 60.0), (-51, -36, 58, 64), G),
+ keep('njh-atm-04', GS, grid=0.25), keep('njh-atm-05', GS, r=4, grid=0.25), keep('njh-atm-06', GS, grid=0.25),
+ keep('njh-atm-08', GS, grid=0.25), keep('njh-atm-14', GS, grid=0.25), keep('njh-atm-09', GS, grid=0.25),
+ keep('njh-atm-10', GS, grid=0.25),
+ it('njh-atm-18', (-37.0, 66.0), (-51, -36, 46, 71), GS, grid=0.25),
+ keep('njh-se1-h2', reserve=front('njh-se1-h2')), keep('ref-infill-extra-137', reserve=front('ref-infill-extra-137')),
+ keep('njh-minimarket', reserve=front('njh-minimarket')), keep('ref-infill-extra-136'),
+ keep('njh-atm-16', grid=0.25), keep('njh-atm-15', GS, grid=0.25), keep('njh-se1-h3', reserve=front('njh-se1-h3')),
+ keep('njh-atm-17', GS, grid=0.25), keep('jakarta-v3-13541', reserve=front('jakarta-v3-13541')),
+ keep('njh-kos-noor', grid=0.25), keep('njh-atm-11', GS, grid=0.25),
+ keep('njh-sw2-h4', reserve=front('njh-sw2-h4')), keep('njh-sw3-h1', reserve=front('njh-sw3-h1')),
+ keep('njh-se3-h3', reserve=front('njh-se3-h3')), keep('njh-se3-h5', reserve=front('njh-se3-h5')),
+ keep('ref-infill-extra-169', reserve=front('ref-infill-extra-169')), keep('njh-se1-h4', reserve=front('njh-se1-h4')),
 ]))
 # ---------------------------------------------------------------- trees last (yards / open grass, never on roofs)
-TR = (-51, 44, 21, 76)
+TR = (-51, 39, 21, 71)
 REGIONS.append(('trees', [
- it('jakarta-green-v5-22589', (-46.0, 65.5), SWR, G),
- it('jakarta-green-v5-22413', (-45.5, 49.0), SWR, G),
- it('jakarta-green-v5-22445', (-28.0, 49.5), SC1, G),
- it('jakarta-green-v5-22255', (2.5, 49.5), SC2, G),
- it('jakarta-green-v5-22586', (-3.0, 67.5), SC2, G),
- it('jakarta-green-v5-22585', (6.5, 56.5), SC2, G),
- it('jakarta-green-v5-22588', (9.5, 68.5), SC2, G),
- it('jakarta-green-v5-22249', (26.0, 22.0), KT, G),
- it('jakarta-green-v5-22452', (35.0, 61.5), SE, G),
- it('jakarta-green-v5-22258', (30.0, 55.5), SE, G),
- it('jakarta-green-v5-22447', (-44.0, 35.0), NW, G),
+ it('jakarta-green-v5-22589', (-46.0, 62.0), TR, G),
+ it('jakarta-green-v5-22413', (-45.5, 48.0), TR, G),
+ it('jakarta-green-v5-22445', (-26.0, 49.5), TR, G),
+ it('jakarta-green-v5-22255', (1.5, 49.0), TR, G),
+ it('jakarta-green-v5-22586', (-3.0, 67.0), TR, G),
+ it('jakarta-green-v5-22585', (-2.5, 70.0), TR, G),
+ it('jakarta-green-v5-22588', (10.0, 70.0), TR, G),
+ it('jakarta-green-v5-22249', (21.5, 22.5), TR, G),
+ it('jakarta-green-v5-22447', (-37.5, 34.0), TR, G),
 ]))
+# north edge props off the 0.25 grid (sidewalk pots / jemuran at z~15)
+REGIONS.append(('north-edge', [keep(i, GS, r=1.0, grid=0.25) for i in ('njh-atm-01', 'jakarta-green-v5-22715', 'jakarta-green-v5-22716', 'jakarta-green-v5-22720', 'jakarta-green-v5-22721', 'jakarta-green-v5-22722')]))
+# objects that no longer fit anywhere after the visual-bounds spacing: held off the preview map (backup in
+# plan['hold']), NOT deleted; they go back only with Ichsan's OK
+HOLD = ['njh-nw1-h3', 'njh-nw2-h3', 'njh-sw2-h1']
+plan['hold'] = HOLD
 # ---------------------------------------------------------------- run
 placed_init()
 for s in [(-14.5, 30.5), (-12.5, 30.5), (-14.5, 32.5), (-12.5, 32.5)]:
@@ -318,6 +293,7 @@ for s in [(-14.5, 30.5), (-12.5, 30.5), (-14.5, 32.5), (-12.5, 32.5)]:
 # home spawn + door use points stay clear
 for d in meta['doors']:
     x, z = d['usePoint']; W.reserved.append(('door '+d['doorId'], (x-.4, x+.4, z-.4, z+.4)))
+STUCK = []
 only = sys.argv[2].split(',') if len(sys.argv) > 2 else None
 for name, items in REGIONS:
     print('==', name)
@@ -331,7 +307,10 @@ for name, items in REGIONS:
         continue
     res = W.solve(items)
     for oid, p in res.items():
-        if p is None: continue
+        if p is None:
+            if not oid.startswith(('njh-kt-', 'njh-pt-', 'njh-se-')):
+                it0 = next(i for i in items if i['id'] == oid); W.place(it0, B[oid]['x'], B[oid]['z']); STUCK.append(oid)
+            continue
         if oid.startswith(('njh-kt-', 'njh-pt-', 'njh-se-')):
             for a in ADD:
                 if a['id'] == oid: a['x'], a['z'] = p
@@ -344,6 +323,7 @@ plan['add'] = [a for a in ADD if (a['x'], a['z']) != (0.0, 0.0)]
 missing = [a['id'] for a in ADD if (a['x'], a['z']) == (0.0, 0.0)]
 if missing: print('NOT PLACED (left out):', missing)
 plan['npcs'] = W.npcs
+if STUCK: print('STUCK at base spot:', STUCK)
 json.dump(plan, open(sys.argv[1], 'w'), indent=1)
 print('plan:', {k: len(v) for k, v in plan.items()})
 print('mask sources:', {k: sum(1 for v in src.values() if v == k) for k in ('fixture', 'png')})

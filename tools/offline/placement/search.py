@@ -38,6 +38,7 @@ class World:
                 if inter(ra, rb): self.why='fp/apron '+p['id']; return False
             elif inter(rect(x, z, fp), rect(p['x'], p['z'], p['fp'])): self.why='fp '+p['id']; return False
             if abs((x-z)-(p['x']-p['z'])) > 16 or abs((x+z)-(p['x']+p['z'])) > 30: continue
+            if 'ground/' in (o.get('asset') or '') or 'ground/' in (p.get('asset') or ''): continue  # flat litter (guard skips it too)
             B = self.masks.by[p['id']]
             ar = overlap(A, (x, z), B, (p['x'], p['z']))
             if ar < 0.02: continue
@@ -58,18 +59,35 @@ class World:
             f, _ = body_cover(n, [cand], self.masks)
             if f > 0.0 and body_cover(n, objs, self.masks)[0] > 0.12: self.why='covers npc %s'%(n,); return False
         if o.get('npc'):
-            n = (x+o['npc'][0]+0.7, z+o['npc'][1]+0.7)
+            L = self.landing(o, x, z, k)
+            if L is None: self.why='no landing'; return False
+            n = (L[0]+0.7, L[1]+0.7); o['_npc'] = n
             if body_cover(n, self.placed, self.masks)[0] > 0.12: self.why='own npc covered'; return False
             for p in self.placed:
                 if p.get('solid', True) and inter(rect(n[0], n[1], (0.7, 0.7)), rect(p['x'], p['z'], p['fp'])): self.why='npc in '+p['id']; return False
         return True
+    def can_stand(self, lx, lz, extra):
+        if self.tile(math.floor(lx), math.floor(lz)) in ('road', 'water', 'river', 'drain'): return False
+        for p in self.placed + extra:
+            if not p.get('solid', True): continue
+            pad = 0.2 if p.get('kind') == 'building' else 0.12
+            if inter(rect(lx, lz, (1.25, 1.0), pad), rect(p['x'], p['z'], p['fp'])): return False
+        return True
+    def landing(self, o, x, z, k):
+        """semesta-life-play.js findLanding(site + landing offset) with the runtime canStand"""
+        bx, bz = x+o['npc'][0], z+o['npc'][1]; me = [dict(o, x=x, z=z, kind=k)]
+        for rad in range(4):
+            for st in range(8):
+                a = st*math.pi/4; nx = round((bx+math.cos(a)*rad)*2)/2; nz = round((bz+math.sin(a)*rad)*2)/2
+                if self.can_stand(nx, nz, me): return (nx, nz)
+        return None
     def place(self, o, x, z):
         o = dict(o, x=x, z=z, kind=self.kind(o)); self.placed.append(o)
         if o.get('npc'):
-            n = (x+o['npc'][0]+0.7, z+o['npc'][1]+0.7); self.npcs.append(n)
+            L = self.landing(o, x, z, o['kind']); n = (L[0]+0.7, L[1]+0.7); self.npcs.append(n)
             self.reserved.append(('npc:'+o['id'], rect(n[0], n[1], (1.0, 1.0))))
-            s = (round((x+o['npc'][0])*2)/2, round((z+o['npc'][1])*2)/2)
-            self.reserved.append(('land:'+o['id'], rect(s[0], s[1], (1.25+0.3, 1.0+0.3))))
+            # keep every tile findLanding visits before the chosen one unchanged: reserve the chosen landing
+            self.reserved.append(('land:'+o['id'], rect(L[0], L[1], (1.25+0.3, 1.0+0.3))))
         for r in o.get('reserve', []): self.reserved.append(('r:'+o['id'], (x+r[0], x+r[1], z+r[2], z+r[3])))
         return o
     def solve(self, items, step=0.5, log=print):
