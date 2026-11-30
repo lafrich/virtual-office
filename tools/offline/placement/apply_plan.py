@@ -23,7 +23,7 @@ def catent(asset): return snap.get(asset) or veg_catalog().get(asset) or pack_ca
 # swaps
 for oid, f in plan.get('set', {}).items():
     o = by[oid]; o.update(f)
-    if 'asset' in f:
+    if 'asset' in f and 'subtype' in o or 'asset' in f:
         s = catent(f['asset'])
         if s: o['width'] = s.get('width', o.get('width')); o['height'] = s.get('height', o.get('height'))
         o['subtype'] = f['asset'].split(':', 1)[1]

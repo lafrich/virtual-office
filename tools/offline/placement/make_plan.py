@@ -38,6 +38,8 @@ swap('njh-se3-h2', 'pipeline:id200_warung_fotokopi_dan_atk', 'Fotokopi & ATK')
 swap('njh-se3-h4', 'pipeline:id200_warung_tambal_ban_motor', 'Tambal ban motor')
 swap('ref-infill-extra-135', 'pipeline:id200_warung_pangkas_rambut', 'Pangkas rambut')
 # Pasar Timur: the second bumbu-dapur copy becomes a martabak booth (keeps interactable njh_pasar_2_2)
+# Rumah 29 (tall rumah_kampung_c) hid the gojek on the x-8.5 lane behind its roof -> lower variant e
+swap('njh-se3-h5', 'pipeline:rumah_kampung_e')
 swap('jakarta-v3-20125', 'pipeline:id200_warung_booth_martabak', 'Booth martabak · Pasar Timur')
 # Trees: narrower canopies, scale toward the 2x-LGR minimum (catalog minVisualScale)
 def vmin(sp):
@@ -327,6 +329,10 @@ for name, items in REGIONS:
         if d['objectId'] in ids and d['objectId'] in res and res[d['objectId']]:
             o = B[d['objectId']]; p = res[d['objectId']]; x, z = d['usePoint'][0]+p[0]-o['x'], d['usePoint'][1]+p[1]-o['z']
             W.reserved.append(('door '+d['doorId'], (x-.4, x+.4, z-.4, z+.4)))
+# ---------------------------------------------------------------- traffic lanes (traffic-clip check T4/T6)
+EAST = {"mode": "road", "direction": "east", "speed": 4, "enabled": True, "count": 5, "idleAction": "idle"}
+for vid, x, z in [('sedan', -20.5, 42.5), ('vehicle-luy67o', -13.5, 74.5), ('vehicle-jff4pv', -12.5, 75.5), ('vehicle-east-taxi', 30.5, 16.5)]:
+    plan['move'][vid] = [x, z]; plan['set'][vid] = {'motion': EAST}
 plan['add'] = [a for a in ADD if (a['x'], a['z']) != (0.0, 0.0)]
 missing = [a['id'] for a in ADD if (a['x'], a['z']) == (0.0, 0.0)]
 if missing: print('NOT PLACED (left out):', missing)
