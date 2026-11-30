@@ -17,7 +17,7 @@ const STORAGE='semesta-life-play-v1:';
 const DATA_DB='jiwa-mechanics-v1',DATA_STORE='projects';
 const SITES=[
  {id:'fish',label:'Mancing',icon:'🎣',pattern:/sungai|river|danau|kolam|fishing|mancing/i,action:'fish',offset:[5,-5]},
- {id:'siomay_batagor',label:'Bang Siomay / Batagor',icon:'🥟',pattern:/siomay|batagor/i,action:'sell_fish',offset:[7,0]},
+ {id:'siomay_batagor',label:'Bang Siomay / Batagor',icon:'🥟',pattern:/siomay|batagor/i,action:'sell_fish',offset:[7,0],landing:[0,1]},
  {id:'pasar_ikan',label:'Pasar Ikan',icon:'🐟',pattern:/pasar.?ikan|fish.?market/i,action:'sell_fish',offset:[-7,3]},
  {id:'job_silver',jobId:'manusia_silver',label:'Kerja Manusia Silver',icon:'🪙',pattern:/manusia.?silver|street.performer/i,action:'work',offset:[-5,4]},
  {id:'job_pak_ogah',jobId:'pak_ogah',label:'Kerja Pak Ogah',icon:'🚦',pattern:/pak.?ogah/i,action:'work',offset:[-3,6]},
@@ -422,7 +422,9 @@ function buildSites(){
   const prayerIndex=d.id==='prayer_islam_b'?1:d.id==='prayer_islam_c'?2:0;
   const found=matches[prayerIndex]||(!d.id.startsWith('prayer_')?matches[0]:null);
   const points=matches.map(o=>{const q=findLanding(Number(o.x)||0,Number(o.z)||0);return {id:String(o.id||''),x:q.x,z:q.z};});
-  let p=found?findLanding(Number(found.x)||0,Number(found.z)||0):null;
+  // landing: start the stand-point search on the object's serving side (the
+  // published cart blocks its own tile, so a plain search lands behind it).
+  let p=found?findLanding((Number(found.x)||0)+(d.landing?.[0]||0),(Number(found.z)||0)+(d.landing?.[1]||0)):null;
   if(!p&&d.id==='fish'){
    const cells=world.map?.terrain?.cells||[];
    const nearWater=cells.filter(t=>['river','water'].includes(t.type))
@@ -1399,8 +1401,32 @@ function lgrAvailable(id){
 function disposeNpcGroup(){
  if(!npcGroup)return;
  npcGroup.parent?.remove(npcGroup);
+ for(const n of lifeNpcs){if(n.rig){try{n.rig.dispose();}catch(_e){}n.rig=null;}}
  npcGroup.traverse(n=>{if(n.geometry)n.geometry.dispose();if(n.material){const m=Array.isArray(n.material)?n.material:[n.material];for(const x of m){x.map?.dispose();x.dispose();}}});
  npcGroup=null;
+}
+// Real art for life NPCs. A map job NPC (quest_npc) that already stands at the
+// site is the visible body; the rest use a stock Mahluk Hidup rig. The capsule
+// and its PH plate are a dev placeholder only, never shown in the offline build.
+const LIFE_NPC_RIGS={npc_loak:'legacy_babeh_pemilik',npc_pasar:'native_bu_warteg',npc_siomay:'native_war_m1',
+ npc_hansip:'native_war_m2',npc_help:'native_war_m3',npc_premium:'native_mhs_m1'};
+const devPlates=()=>root.NJH_OFFLINE!==true;
+function mapJobNpcFor(def,site){
+ if(!def.lgr)return null;
+ const objects=(bridge?.getWorld?.()?.objects)||[];
+ let best=null,bestD=8;
+ for(const o of objects){
+  if(o?.type!=='quest_npc'||o.questId!==def.lgr)continue;
+  const d=Math.hypot((Number(o.x)||0)-site.x,(Number(o.z)||0)-site.z);
+  if(d<bestD){best=o;bestD=d;}
+ }
+ return best;
+}
+function lifeRig(THREE,def){
+ const factory=root.VLCharacterRig,profile=LIFE_NPC_RIGS[def.id];
+ if(!factory||!profile)return null;
+ try{if(root.VLMahlukHidup&&!root.VLMahlukHidup.has(profile))return null;}catch(_e){}
+ try{return factory.createRig(THREE,{profile,direction:'sw',pose:'idle'});}catch(_e){return null;}
 }
 function placeLifeNpcs(){
  lifeNpcs=[];disposeNpcGroup();
@@ -1410,13 +1436,25 @@ function placeLifeNpcs(){
  for(const def of LIFE_NPC_DEFS){
   const site=sites.find(s=>s.id===def.siteId);
   if(!site)continue;
-  const placeholder=!!site.placeholder||!lgrAvailable(def.lgr);
+  const jobNpc=mapJobNpcFor(def,site);
+  const placeholder=!!site.placeholder||(!lgrAvailable(def.lgr)&&!jobNpc&&!LIFE_NPC_RIGS[def.id]);
   const npc={id:def.id,label:def.label,siteId:def.siteId,role:def.role,behavior:def.behavior,
    questId:def.questId||null,x:site.x+0.7,z:site.z+0.7,placeholder,lgr:lgrAvailable(def.lgr)?def.lgr:null,
-   emote:null,type:'life_npc',npc:true,homeX:site.x+0.7,homeZ:site.z+0.7,patrolT:Math.random()*Math.PI*2};
+   emote:null,type:'life_npc',npc:true,homeX:site.x+0.7,homeZ:site.z+0.7,patrolT:Math.random()*Math.PI*2,
+   bodyId:jobNpc?.id||null};
   site.npc=true;site.npcId=npc.id;
   lifeNpcs.push(npc);
   if(!npcGroup||!THREE)continue;
+  // The map job NPC is the body: no second figure, no plate on top of it.
+  if(jobNpc&&!devPlates())continue;
+  const rig=jobNpc?null:lifeRig(THREE,def);
+  if(rig){
+   const holder=new THREE.Group();holder.position.set(npc.x,0,npc.z);holder.userData.npcId=npc.id;
+   holder.add(rig.mesh);npcGroup.add(holder);npc.mesh=holder;npc.rig=rig;npc.yOffset=0;
+   if(devPlates()){const label=makeLabel(THREE,npc.label);label.position.set(0,2.1,0);holder.add(label);}
+   continue;
+  }
+  if(!devPlates())continue;
   const color=PLACEHOLDER_COLORS[def.siteId]||0x88aacc;
   const mat=new THREE.MeshBasicMaterial({color,transparent:true,opacity:placeholder?0.85:1});
   const geom=(THREE.CapsuleGeometry?new THREE.CapsuleGeometry(0.18,0.7,4,8):new THREE.CylinderGeometry(0.18,0.18,1.1,8));
@@ -1424,19 +1462,23 @@ function placeLifeNpcs(){
   mesh.position.set(npc.x,0.55,npc.z);mesh.userData.npcId=npc.id;
   const label=makeLabel(THREE,npc.label+(placeholder?' · PH':''));
   label.position.set(0,0.85,0);mesh.add(label);
-  npcGroup.add(mesh);npc.mesh=mesh;
+  npcGroup.add(mesh);npc.mesh=mesh;npc.yOffset=0.55;
  }
 }
 function tickLifeNpcs(dt){
  if(!lifeNpcs.length)return;
  const now=(typeof performance!=='undefined'?performance.now():Date.now());
+ let cam=null;try{cam=bridge?.getCamera?.()||null;}catch(_e){}
  for(const n of lifeNpcs){
   if(n.emote&&npcReactUntil&&now>npcReactUntil){n.emote=null;}
-  if(n.behavior!=='patrol')continue;
-  n.patrolT=(n.patrolT||0)+((dt||0.016)*0.6);
-  n.x=n.homeX+Math.cos(n.patrolT)*1.4;
-  n.z=n.homeZ+Math.sin(n.patrolT)*1.4;
-  if(n.mesh)n.mesh.position.set(n.x,0.55,n.z);
+  if(n.behavior==='patrol'){
+   n.patrolT=(n.patrolT||0)+((dt||0.016)*0.6);
+   const nx=n.homeX+Math.cos(n.patrolT)*1.4,nz=n.homeZ+Math.sin(n.patrolT)*1.4;
+   if(n.rig){try{n.rig.setMoving(nx-n.x,nz-n.z,true);}catch(_e){}}
+   n.x=nx;n.z=nz;
+   if(n.mesh)n.mesh.position.set(n.x,n.yOffset||0,n.z);
+  }
+  if(n.rig){try{n.rig.step(dt||0.016,cam||{position:{x:n.x+10,z:n.z+10}},n.mesh.position);}catch(_e){}}
  }
 }
 function reactNpcsToFart(){

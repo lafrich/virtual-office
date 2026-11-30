@@ -1112,6 +1112,181 @@
    "path": "vlap-raw/game/assets/chars/raka_v6b_sheet.png",
    "bytes": 87461,
    "sha256": "d92cbcc3f606a629f02443fa4df9eac18c45f8cf0138dbda2d548d4984bbb9d0"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_siomay_cart_sw.png",
+   "bytes": 1123,
+   "sha256": "b45236fdf06a8bd4494f4b8e1b8c0a5cd81edb5d23b8b033a47577bc5a9e9f20"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_siomay_cart_sw__depth.png",
+   "bytes": 964,
+   "sha256": "2c2a489bc4d4e127702fc16058d907007c3ac953c279e38889e0a81f553d48a2"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_siomay_cart_se.png",
+   "bytes": 977,
+   "sha256": "1d4f95480939271c613c0efb2769ab4852d88e02c667750ba545a4e7510397bf"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_siomay_cart_se__depth.png",
+   "bytes": 878,
+   "sha256": "e184749c2e21f5fcda1d11ef615e3cb87cace04043324e7f9942843446ad0700"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_siomay_cart_ne.png",
+   "bytes": 1078,
+   "sha256": "6b46e9d808679afad548e716430678ff8d1a440235d743f4fb5be8b9bd49c80f"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_siomay_cart_ne__depth.png",
+   "bytes": 940,
+   "sha256": "357849da4868707b97ea2214ee37bc814039e118033c0de251683f81b4ab3965"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_siomay_cart_nw.png",
+   "bytes": 1001,
+   "sha256": "e2bdff4ec5ff5337d57bc4fba87407c04eaaf8e92f700ae8b941f372d06834cb"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_siomay_cart_nw__depth.png",
+   "bytes": 899,
+   "sha256": "1b23c38adb57c60969651a170922f628838954f87c5bd2165c7cdbf567dec2b5"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_prayer_mat_sw.png",
+   "bytes": 638,
+   "sha256": "62167079b1349348d70cf6e357616f7c9203e4be9ad7f152eadf37c318c39538"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_prayer_mat_sw__depth.png",
+   "bytes": 518,
+   "sha256": "c5ecde98993bde098ded264ea82202d640c796ac0ce8619e93067f736fdc254d"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_prayer_mat_se.png",
+   "bytes": 597,
+   "sha256": "07460a7067d6459276f8a1f8b9158b716c66c4c9678721675b673695bfa5a0fb"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_prayer_mat_se__depth.png",
+   "bytes": 432,
+   "sha256": "ba5123c9524489704f77f3359b3395fc17188518b3eb92f47b185196a74084aa"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_prayer_mat_ne.png",
+   "bytes": 593,
+   "sha256": "7219c03642c269f6c479291fcec775dd6e4b05f741755f4ebbdd6e43428a9686"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_prayer_mat_ne__depth.png",
+   "bytes": 483,
+   "sha256": "7f10219a63919dcd53c66a90bd2595c05bba91fd889b6813efb14d88dd4dad5b"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_prayer_mat_nw.png",
+   "bytes": 574,
+   "sha256": "b6354f88c6a92fa7fd1e738f4a7d8db7ef18064b15b731359f172f8a21a44704"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id_mainkan_prayer_mat_nw__depth.png",
+   "bytes": 474,
+   "sha256": "2c2e3ba4460a8a541ef36e188635ae615c9c613b0ab4c2b0e3760f47698e415c"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_jam-action-count.png",
+   "bytes": 8375,
+   "sha256": "10768c9ef0474d044980dd7cf7d03fe71b215b3b60b53e6a74bb6b5a01de7e48"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_jam-action-haggle.png",
+   "bytes": 9139,
+   "sha256": "5a9c43cd1ecd7d6ab4cbe78a5816b8f8e702451c7bb9257658e56fb39c92a9c4"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_jam-action-offer.png",
+   "bytes": 8948,
+   "sha256": "357fc8f788cb884a5e11ffad43ec356d021b562469d0d489ccf81aeb94817afc"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_jam-action-sit.png",
+   "bytes": 8765,
+   "sha256": "8631a663beb5539ef637743fba585caaff461d56c0900b36f767be331ce0bce7"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_pemilik-action-count.png",
+   "bytes": 9387,
+   "sha256": "f170979c9c6c7638145be25455b49faa5dd0cc2193648d52cc91e58c37e8b945"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_pemilik-action-counter.png",
+   "bytes": 12943,
+   "sha256": "942e1a1b8b93f3a6a0e03225ece40fba5dff6aa684ea7087087da6b8875130cc"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_pemilik-action-haggle.png",
+   "bytes": 9931,
+   "sha256": "d3ce87c2c6cfe0f99243118a66b599fab14df26200571cb0365ca25420480d20"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_pemilik-action-offer.png",
+   "bytes": 9683,
+   "sha256": "657c9f53983cc390cd419c0f0aad66898ebad434c2f67a050835c530326ef6ce"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_pemilik-action-sit.png",
+   "bytes": 9360,
+   "sha256": "8a34502142a16030652a13304ee765143db01b1c1eb33cb26222c60ae6c441c9"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_tas-action-count.png",
+   "bytes": 10636,
+   "sha256": "1d38c846e3d034fd351695bd2f6f37952c93d38de17a4ce320b06f996fb52463"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_tas-action-haggle.png",
+   "bytes": 10237,
+   "sha256": "3cb568a87ae67fbbaa2023d378e4a08460410b71f3f46413f406f493308242b7"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_tas-action-offer.png",
+   "bytes": 10149,
+   "sha256": "8c16051b75367405bf651802c6ee626edb0c430b5904675d46e2e27cc294c7c9"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_babeh_tas-action-sit.png",
+   "bytes": 10472,
+   "sha256": "de7d58bf16f9f3a169731b6bea9f30ad3612a5d2424e45717d06e978e826e91f"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_kang_parkir-action-direct.png",
+   "bytes": 10286,
+   "sha256": "4a849950f42759217187ee6219df99aece94c3d7fc80c0ea8a7984026304e92a"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_kang_parkir-action-money.png",
+   "bytes": 8503,
+   "sha256": "562557098084718fa9c71361b26e5146edb51338d96d9c50ee8f1814f316292e"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_kang_parkir-action-whistle.png",
+   "bytes": 8465,
+   "sha256": "3c974344df23c8b8c551c1a88db6bc9dd4222086f0761e6ef559e0c0f79ca100"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_manusia_silver-action-bow.png",
+   "bytes": 13819,
+   "sha256": "fa4120017ee6700e8b38057ae5752cf376eb727c166d2ab3b277c13cfd0e61ba"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_pak_ogah-action-stop_car.png",
+   "bytes": 9894,
+   "sha256": "dc500eed9e461d04b4392aa7b3fcf3c6888c1d64536b68239891187621eb1cf4"
+  },
+  {
+   "path": "virtual-life-asset-pipeline/media/legacy_pak_ogah-action-wave_flag.png",
+   "bytes": 14268,
+   "sha256": "157275c107f4d26368624df162438bd72d293047d70a75cad5f753bad2e01f3f"
   }
  ]
 }

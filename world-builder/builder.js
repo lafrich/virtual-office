@@ -1094,12 +1094,22 @@ function makeAutomated(root,obj){
   const profile=mahluk?.has(obj.profile)?obj.profile:mahluk?.questProfile(obj.questId);
   const factory=window.VLCharacterRig;
   if(profile&&factory){
+   // Job NPC actions (whistle, statue…) are only shown when this profile has
+   // authored them; otherwise use its own idle instead of the NO RIG plate.
+   const poseOk=new Map();
+   const pose=a=>{
+    if(!a||a==='idle')return 'idle';
+    if(poseOk.has(a))return poseOk.get(a)?a:'idle';
+    let spec=null;try{spec=factory.resolve(factory.canonical(profile),a,false);}catch{}
+    if(!spec)return 'idle';
+    poseOk.set(a,!spec.unavailable);return spec.unavailable?'idle':a;
+   };
    const rig=factory.createRig(THREE,{profile,direction:obj.facing||'sw',
-    pose:settings.idleAction||'idle'});
+    pose:pose(settings.idleAction||'idle')});
    root.add(rig.mesh);
    agent.graphic={step(dt,cam,pos,action){
     if(rig.state.direction!==(obj.facing||'sw'))rig.setDirection(obj.facing||'sw');
-    rig.setPose(action||'idle');
+    rig.setPose(pose(action||'idle'));
     rig.step(dt,cam,pos?.position||pos);
    },dispose(){rig.dispose();}};
   }else{
@@ -2829,6 +2839,7 @@ function setMode(m){
        THREE,
        getWorld:()=>documentMap,
        getScene:()=>scene,
+       getCamera:()=>camera,
        getCityId:activeGameCityId,
        getPlayerId:()=>playerMode?mainkanPlayerId:'',
        currentPose:()=>((rigs.get(LIFE_TEST_ACTOR_ID)||rigs.get(walkActorId))?.rig?.state?.pose)||null,
@@ -3502,6 +3513,7 @@ if(window.SemestaLifePlay){
   THREE,
   getWorld:()=>documentMap,
   getScene:()=>scene,
+  getCamera:()=>camera,
   getCityId:activeGameCityId,
   getPlayerId:()=>playerMode?mainkanPlayerId:'',
   currentPose:()=>((rigs.get(LIFE_TEST_ACTOR_ID)||rigs.get(walkActorId))?.rig?.state?.pose)||null,

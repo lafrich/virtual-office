@@ -848,11 +848,30 @@ function create(ctx){
   };
   const sites=getSites();
   const known=id=>sites.some(s=>s.id===id||s.npcId===id||s.sourceId===id)||objects.some(o=>o.id===id||o.questId===id);
+  // A map job NPC standing at a life site IS that site's quest giver: one
+  // marker, on the visible body, following the life quest state (locked = none).
+  const JOB_SITE={pak_ogah:'job_pak_ogah',kang_parkir:'job_kang_parkir',manusia_silver:'job_silver',
+   babeh_pemilik:'loak',babeh_jam:'loak',babeh_tas:'loak'};
+  const bodyFor=siteId=>{
+   const site=sites.find(s=>s.id===siteId);if(!site)return null;
+   let best=null,bestD=8;
+   for(const o of objects){
+    if(o.type!=='quest_npc'||JOB_SITE[o.questId]!==siteId)continue;
+    const d=Math.hypot(num(o.x,0)-num(site.x,0),num(o.z,0)-num(site.z,0));
+    if(d<bestD){best=o;bestD=d;}
+   }
+   return best;
+  };
+  const linked=new Set();
+  for(const s of sites){const b=bodyFor(s.id);if(b)linked.add(String(b.id));}
   for(const rec of quests()){
    if(rec.state==='done'||rec.state==='active'||rec.state==='locked')continue;
+   const body=bodyFor(rec.npcId);
+   if(body){push(body.id,rec.state);continue;}
    if(known(rec.npcId))push(rec.npcId,rec.state);
   }
   for(const o of objects){
+   if(linked.has(String(o.id)))continue;
    if(o.type==='quest_npc'||o.questId||o.npcQuest){
     const rec=quests().find(q=>q.npcId===o.id||q.id===o.questId);
     push(o.id,rec?rec.state:(o.questState||o.quest||'available'));

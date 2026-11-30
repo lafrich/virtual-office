@@ -10,7 +10,7 @@ const catalog=[{"id":"id_mainkan_siomay_cart","file":"pipeline:id_mainkan_siomay
 // Only use verified published samples; all others stay visible as 3D proxies.
 // These native pixel outputs were built and committed by the official upstream
 // street_buildings generator, with sw/se (and ne/nw where authored) views.
-const publishedIds=["kantor_a","kantor_b","indomaret","ruko_a","ruko_b","ruko_c","bank_bca","hotel","mall","masjid","kafe_blue_doors","warung_madura","rumah_kampung_a","rumah_kampung_b","rumah_kampung_c","rumah_kampung_d","rumah_kampung_e","pos_ronda","gapura_gang","tiang_listrik","tiang_listrik_polos","tiang_trafo","lampu_taman","lampu_pejalan_merah","lampu_lalin_merah","bangku_taman","tong_sampah","meja_taman","gazebo","toko_loak","lapak_tas","lapak_aksesori","lapak_barang_bekas","pot_tanaman"];
+const publishedIds=["id_mainkan_siomay_cart","id_mainkan_prayer_mat","kantor_a","kantor_b","indomaret","ruko_a","ruko_b","ruko_c","bank_bca","hotel","mall","masjid","kafe_blue_doors","warung_madura","rumah_kampung_a","rumah_kampung_b","rumah_kampung_c","rumah_kampung_d","rumah_kampung_e","pos_ronda","gapura_gang","tiang_listrik","tiang_listrik_polos","tiang_trafo","lampu_taman","lampu_pejalan_merah","lampu_lalin_merah","bangku_taman","tong_sampah","meja_taman","gazebo","toko_loak","lapak_tas","lapak_aksesori","lapak_barang_bekas","pot_tanaman"];
 const published=new Map(publishedIds.map(id=>[id,null]));
 for(const e of catalog){
  e.published=published.has(e.id);

@@ -16,7 +16,7 @@ export function startServer(root,port,{capacitorLike=false}={}){
   });
   return new Promise(r=>srv.listen(port,'127.0.0.1',()=>r(srv)));
 }
-export const SIZES={desk:{viewport:{width:1280,height:800}},land:{viewport:{width:844,height:390},isMobile:true,hasTouch:true,deviceScaleFactor:2,userAgent:'Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36'}};
+export const SIZES={phone:{viewport:{width:1024,height:400},isMobile:true,hasTouch:true,deviceScaleFactor:2.625,userAgent:'Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36'},desk:{viewport:{width:1280,height:800}},land:{viewport:{width:844,height:390},isMobile:true,hasTouch:true,deviceScaleFactor:2,userAgent:'Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36'}};
 // Map a live URL to a mirror-relative key.
 export function mirrorKey(u){
   const url=new URL(u);
@@ -31,11 +31,13 @@ export async function launch({mode,size='desk',root,port,mirror,live='https://la
   const log={reqs:[],external:[],bad:[],errs:[],fetched:[],bytes:0};
   await ctx.route('**/*',async route=>{
     const u=route.request().url();const url=new URL(u);
+    if(mode==='live'&&url.hostname==='lafrich.github.io')return route.continue();
     if(url.hostname==='127.0.0.1'||url.protocol==='data:'||url.protocol==='blob:'){
       if(mode==='crawl'&&url.pathname.startsWith('/virtual-life-asset-pipeline/'))return proxy(route,live+url.pathname+url.search);
       return route.continue();
     }
     log.external.push(u);
+    if(mode==='live')return route.continue();
     if(mode==='offline')return route.abort('internetdisconnected');
     const key=mirrorKey(u);
     if(key)return proxy(route,u);

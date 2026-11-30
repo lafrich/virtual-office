@@ -633,20 +633,20 @@
    "pending": false,
    "facing": "sw",
    "doorPoint": [
-    -25.0,
+    -26.0,
     38.0
    ],
    "useTile": [
-    -25,
+    -26,
     38
    ],
    "usePoint": [
-    -25.0,
+    -26.0,
     38.5
    ],
    "footprintRect": [
-    -25.625,
-    -24.375,
+    -26.625,
+    -25.375,
     37.0,
     38.0
    ],
@@ -665,20 +665,20 @@
    "pending": false,
    "facing": "sw",
    "doorPoint": [
-    -20.0,
+    -19.0,
     38.0
    ],
    "useTile": [
-    -20,
+    -19,
     38
    ],
    "usePoint": [
-    -20.0,
+    -19.0,
     38.5
    ],
    "footprintRect": [
-    -20.625,
-    -19.375,
+    -19.625,
+    -18.375,
     37.0,
     38.0
    ],
@@ -1821,7 +1821,7 @@
    "asset": "studio:br-warung-pecel-lele",
    "source": "/workspace/lfb-quality-guide/demo/bangunan-tenda/br-warung-pecel-lele.json",
    "minCorner": {
-    "c": -27,
+    "c": -28,
     "r": 36
    },
    "footprintRotated": [
@@ -1838,7 +1838,7 @@
    "asset": "studio:br-lapak-sate-madura",
    "source": "/workspace/lfb-quality-guide/demo/bangunan-tenda/br-lapak-sate-madura.json",
    "minCorner": {
-    "c": -22,
+    "c": -21,
     "r": 36
    },
    "footprintRotated": [
