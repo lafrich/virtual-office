@@ -96,7 +96,7 @@ try{
   await goSite('minimarket');const mm=await act('shop_minimarket');await sleep(1200);await shot('minimarket');
   const shop=await L(()=>{try{const l=window.SemestaLifePlay.shopList?.();return JSON.parse(JSON.stringify(l));}catch(e){return {err:e.message};}});
   log('minimarket enter',mm?.ok?'ok':'FAIL '+(mm?.reason||''),'shopList',JSON.stringify(shop).slice(0,300));
-  try{const items=(shop?.items||shop||[]);const cheap=[...items].filter(i=>i&&i.price!=null).sort((a,b)=>a.price-b.price)[0];
+  try{const items=(shop?.items||shop||[]);const cheap=[...items].filter(i=>i&&i.price!=null).sort((a,b)=>a.price-b.price)[0];if(cheap)cheap.id=cheap.itemId;
     if(cheap){const b=await L(id=>{try{return JSON.parse(JSON.stringify(window.SemestaLifePlay.buy(id)));}catch(e){return {ok:false,reason:e.message};}},cheap.id);log('buy',cheap.id,cheap.price,b?.ok?'ok':'FAIL '+(b?.reason||''));}}catch(e){bad('shop parse',String(e));}
   await act('exit_interior');
   // doors: enter + exit every enterable
