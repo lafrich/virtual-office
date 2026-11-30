@@ -95,9 +95,12 @@ export async function scenario(p,{shots,tag,R}){
     return out;});
   // 6) work: hold E at Kang Parkir spot
   await step('work',async()=>{
-    await tp(-16.5,40.5);await focusGame();
+    // job site from the game (0.1.3 placement moved it); E opens the AKSI menu, the player picks Kerja
+    const js=await L(()=>{const s=(window.SemestaLifePlay.sites?.()||[]).find(v=>v.id==='job_kang_parkir');return s?{x:s.x,z:s.z}:null;});
+    await tp(js?.x??-16.5,js?.z??40.5);await focusGame();
     const near=await L(()=>(window.SemestaLifePlay.nearbyActions()||[]).map(a=>a.id));
-    const m0=await money();await p.keyboard.down('e');await sleep(9500);await p.keyboard.up('e');await sleep(1000);
+    const m0=await money();await p.keyboard.press('e');await sleep(700);const picked=await clickBtn(/work|Kerja/);
+    if(!picked){await p.keyboard.down('e');await sleep(9500);await p.keyboard.up('e');}else await sleep(10500);await sleep(1000);
     await shot('5-kerja');
     return {near,money:{before:m0,after:await money()}};});
   // 7) sleep until morning from the tent (clock set to 04:00 like New Bot's harness)
