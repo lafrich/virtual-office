@@ -102,7 +102,9 @@ export async function scenario(p,{shots,tag,R}){
     return {near,money:{before:m0,after:await money()}};});
   // 7) sleep until morning from the tent (clock set to 04:00 like New Bot's harness)
   await step('sleep',async()=>{
-    const sp={x:-51.5,z:64.5}; // Tenda Hobo (sleep site)
+    // Tenda Hobo sleep site, read from the game (0.1.2 moved the tent off the house/tree overlap)
+    const ts=await L(()=>{const s=(window.SemestaLifePlay.sites?.()||[]).find(v=>v.id==='tent');return s?{x:s.x,z:s.z}:null;});
+    const sp=ts||{x:-51.5,z:64.5};
     await tp(sp.x,sp.z);
     await p.evaluate(()=>{const W=document.getElementById('semestaFrame').contentWindow;const st=W.SemestaLifePlay.state();const target=4*60;st.clockOrigin=target-(Number(st.elapsedMinutes)||0);
       try{const s=W.document.getElementById('timeScrub');if(s){s.value=String(target);s.dispatchEvent(new Event('input',{bubbles:true}));}}catch{}try{W.visualClock?.(target);}catch{}try{window.NJH98?.paintHud?.();}catch{}});
