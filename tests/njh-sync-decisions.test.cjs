@@ -36,7 +36,8 @@ test('approved swaps: prayer mat and siomay cart replace placeholders',()=>{
  assert.deepEqual(pray.usePoint,[-11.5,24.5]);
  const siomay=meta.interactables.find(x=>x.objectId==='njh-lapak-siomay-batagor');
  assert.equal(siomay.asset,'pipeline:id_mainkan_siomay_cart');
- assert.deepEqual(siomay.usePoint,[-22.5,38.5]);
+ // offline 0.1.2: cart moved to the market's south edge (-25.5,40.5) so it no longer stacks on the tents
+ assert.deepEqual(siomay.usePoint,[-25.5,41.5]);
 });
 
 test('vehicle catalog uses real PNG sizes and play art does not clamp to footprint',()=>{
@@ -91,13 +92,14 @@ test('dailyWageCap is 150000 with a raised validator clamp',()=>{
 test('Kang Parkir and Manusia Silver sit on r=41.5, trees left door/use/spawn tiles',()=>{
  assert.equal(byId['ref-ambient-9'].z,41.5);
  assert.equal(byId['ref-ambient-11'].z,41.5);
+ // offline 0.1.2: trees re-placed by tools/offline/layout (their canopies covered Toko Loak, stalls and houses)
  const moved={
-  'jakarta-green-v5-22249':[-29,22],
-  'jakarta-green-v5-22258':[-12.0,22.0],
-  'jakarta-green-v5-22445':[-12.0,27.5],
-  'jakarta-green-v5-22447':[-12.0,34.5],
-  'jakarta-green-v5-22452':[-12.0,37.0],
-  'jakarta-green-v5-22589':[-46.0,70.0]
+  'jakarta-green-v5-22249':[37.5,22.0],
+  'jakarta-green-v5-22258':[10.0,50.0],
+  'jakarta-green-v5-22445':[37.5,37.5],
+  'jakarta-green-v5-22447':[10.0,57.0],
+  'jakarta-green-v5-22452':[25.0,57.0],
+  'jakarta-green-v5-22589':[-47.0,62.0]
  };
  for(const [id,pos] of Object.entries(moved)){
   assert.equal(byId[id].x,pos[0],id+' x');

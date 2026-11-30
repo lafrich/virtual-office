@@ -7,10 +7,11 @@ const t=raw.record.document.map.terrain;
 const w={};
 vm.runInNewContext(fs.readFileSync(path.join(root,'world-builder/map-terrain.js'),'utf8'),{window:w,Map,Set,Math});
 const map=w.VLMapTerrain;
-test('all nine NJH road crossings are continuous under-road culverts, not painted road replacements',()=>{
+test('all NJH road crossings (9 + 8 in the offline east expansion) are continuous under-road culverts, not painted road replacements',()=>{
  const before=JSON.stringify(t);
  const dict=map.dict(t),bridges=map.culverts(t,dict);
- assert.equal(bridges.length,9,'must detect every documented road-only gap between drain endpoints');
+ // offline 0.1.2: the two east blocks add 8 road-only culvert crossings (17 total)
+ assert.equal(bridges.length,17,'must detect every documented road-only gap between drain endpoints');
  const keys=new Set();
  for(const b of bridges){
   const key=b.axis+':'+b.from.c+','+b.from.r+'-'+b.to.c+','+b.to.r;

@@ -104,7 +104,7 @@ def valid(o,x,z):
         if comp.get((cc,rr))!=blk and not o.get('_anyblock'): return False
         if o.get('_anyblock') and comp.get((cc,rr)) is None: return False
         if (cc,rr) in reserved: return False
-        if t=='sidewalk' and c=='building': return False
+        if t=='sidewalk' and c in ('building','tree'): return False
     for (ux,uz) in use_pts:
         if abs(ux-x)<fp[0]/2+0.25 and abs(uz-z)<fp[1]/2+0.25: return False
     own=door_points(o,x-o['_x0'],z-o['_z0'])
@@ -179,7 +179,7 @@ def tiles_ok(o,x,z):
             if b is None: return False
         elif b!=blk: return False
         if (cc,rr) in reserved: return False
-        if t=='sidewalk' and cat_of(oo)=='building': return False
+        if t=='sidewalk' and cat_of(oo) in ('building','tree'): return False
     for (ux,uz) in o['use']:
         tt=ttype(math.floor(x+ux),math.floor(z+uz))
         if tt in FORBID and tt not in oo['_allow']: return False

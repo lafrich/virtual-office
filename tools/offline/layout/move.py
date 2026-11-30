@@ -30,6 +30,7 @@ for k in range(0,len(a),3):
     if am in byid: byid[am]['x']=round(byid[am]['x']+dx,3); byid[am]['z']=round(byid[am]['z']+dz,3)
     for h in meta.get('homes',[]):
         if h.get('objectId')==oid and isinstance(h.get('homeSpawn'),dict): h['homeSpawn']['x']+=dx; h['homeSpawn']['z']+=dz
+        elif h.get('objectId')==oid and isinstance(h.get('homeSpawn'),list): h['homeSpawn']=sh(h['homeSpawn'],dx,dz)
     print('moved',oid,'by',dx,dz)
 open(CITY,'w').write(json.dumps(city,indent=2,ensure_ascii=False)+'\n')
 open(META,'w').write(json.dumps(meta,indent=1,ensure_ascii=False)+'\n')

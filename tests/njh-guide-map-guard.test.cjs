@@ -67,7 +67,8 @@ test('terrain drains select a 90-degree in-plane rotation only along c',()=>{
  assert.ok(count.along_c>0&&count.along_r>0,'both drainage axes are represented');
  assert.ok(count.junction>=1,'corner/junction needs its own approved art review');
  assert.equal(count.isolated,0,'all previously isolated road-end drains must resolve via underground culvert');
- assert.equal(window.VLMapTerrain.culverts(t,idx).length,9,'nine documented road crossings get under-road continuity');
+ // offline 0.1.2: +8 crossings in the two east expansion blocks
+ assert.equal(window.VLMapTerrain.culverts(t,idx).length,17,'9 documented + 8 east-expansion road crossings get under-road continuity');
  const renderer=read('world-builder/builder.js');
  assert.match(renderer,/terrain\.drainAxis\?\.\(t,cell\.c,cell\.r,drainCells\)/);
  assert.match(renderer,/tmp\.rotateZ\(Math\.PI\/2\)/);

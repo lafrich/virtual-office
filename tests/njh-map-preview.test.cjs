@@ -86,7 +86,8 @@ test('city file uses real keys and is bounded; core + r7 interiors exist',()=>{
  assert.ok(assets.includes('studio:br-warung-pecel-lele'));
  assert.ok(assets.includes('object:njh_kost_cove'));
  assert.equal(doc.map.unbounded,false);
- assert.deepEqual(doc.map.worldBounds,{minX:-57,maxX:-5,minZ:14,maxZ:77});
+ // offline 0.1.2: map extended east by two blocks (Pasar Timur + Kampung Timur), see tools/offline/layout
+ assert.deepEqual(doc.map.worldBounds,{minX:-57,maxX:45,minZ:14,maxZ:77});
  const scenes=['njh_kos','njh_warteg_kharisma','njh_warung_makan','njh_wc_mandi_umum','njh_rumah_biasa','njh_laundry','njh_bengkel','njh_mushola','njh_koperasi','njh_toko_loak','njh_warung_madura','njh_nasi_sunda','njh_pecel_lele_tenda','njh_sate_madura_tenda'];
  for(const id of scenes){
   const scene=JSON.parse(fs.readFileSync(path.join(root,'njh-map-preview/interiors',id+'.interior-scene.json'),'utf8'));
@@ -161,7 +162,8 @@ test('wires core + 7 r7 READY interiors; only Warung Kopi stays pending / Belum 
  const oldIchsanStreet=api.nearestEnterable(document.objects,-28.25,71.5,1.25);
  assert.equal(oldIchsanStreet,null);
  assert.equal(api.resolveTemplate('njh_kos'),'njh_kos_noor');
- const tent=api.nearestEnterable(document.objects,-25.0,38.5,1.25);
+ // offline 0.1.2: the Pecel Lele tent moved from (-26,37.5) to (-28,35.5) so it stops stacking on the stalls/Sate tent
+ const tent=api.nearestEnterable(document.objects,-27.0,36.5,1.25);
  assert.equal(tent.o.id,'njh-tenda-pecel-lele');
  assert.equal(tent.o.njhInteriorPending,false);
  assert.equal(tent.o.njhInteriorTemplate,'njh_pecel_lele_tenda');
@@ -519,18 +521,21 @@ test('places NJH Mart on a free 5x4 main-road lot with a sidewalk use tile',()=>
  assert.equal(pathCheck.ok,true,'N–S sidewalk path stays clear, got '+pathCheck.reason+' '+pathCheck.id);
 
  const bench=document.objects.find(o=>o.id==='njh-atm-16');
- assert.equal(bench.x,-22.5);
- assert.equal(bench.z,55.9);
- const sit={id:'bench-sit',type:'avatar',x:-22.5,z:56.9,scale:1,collision:true};
- assert.equal(typ(-23,56),'grass');
- const sitCheck=physics.check(sit,{x:-22.5,z:56.9},document.objects,document.map,catalog,style,new Map());
+ // offline 0.1.2: the bench moved from (-22.5,55.9) so it no longer sits side by side with Pos Ronda (overlap guard)
+ assert.equal(bench.x,-23.0);
+ assert.equal(bench.z,56.4);
+ const sit={id:'bench-sit',type:'avatar',x:-23.0,z:57.4,scale:1,collision:true};
+ assert.equal(typ(-23,57),'grass');
+ const sitCheck=physics.check(sit,{x:-23.0,z:57.4},document.objects,document.map,catalog,style,new Map());
  assert.equal(sitCheck.ok,true,'nudged bench still has a free sit tile, got '+sitCheck.reason+' '+sitCheck.id);
  const pole=document.objects.find(o=>o.id==='njh-atm-15');
- assert.equal(pole.x,-22);
+ // offline 0.1.2: half a tile east so the pole no longer covers the NJH Mart sprite base (overlap guard)
+ assert.equal(pole.x,-21.5);
  assert.equal(pole.z,58.5);
  const papan=document.objects.find(o=>o.id==='njh-atm-17');
- assert.equal(papan.x,-21.2);
- assert.equal(papan.z,54.5);
+ // offline 0.1.2: moved off Pos Ronda Lapangan / the sidewalk pot (they shared a footprint at -21.2,54.5)
+ assert.equal(papan.x,-13.7);
+ assert.equal(papan.z,63.0);
 
  const kost=document.objects.find(o=>o.id==='njh-kos-noor');
  const dock=document.objects.find(o=>o.id==='njh-dermaga-mancing');

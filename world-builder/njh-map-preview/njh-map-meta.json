@@ -54,7 +54,7 @@
    "objectId": "njh-kos-noor",
    "interiorTemplate": "njh_kos_ichsan",
    "homeSpawn": [
-    -27.25,
+    -26.25,
     71.5
    ],
    "partnerPlayer": "t_noor",
@@ -68,7 +68,7 @@
    "objectId": "njh-kos-noor",
    "interiorTemplate": "njh_kos_noor",
    "homeSpawn": [
-    -27.25,
+    -26.25,
     71.5
    ],
    "partnerPlayer": "t_ichsan",
@@ -422,21 +422,21 @@
    "facing": "sw",
    "doorPoint": [
     -48.0,
-    71.0
+    70.5
    ],
    "useTile": [
-    -48,
-    71
+    -48.0,
+    70.5
    ],
    "usePoint": [
     -48.0,
-    71.5
+    71.0
    ],
    "footprintRect": [
     -50.0,
     -46.0,
-    67.0,
-    71.0
+    66.5,
+    70.5
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null
@@ -479,20 +479,20 @@
    "label": "Kost Cove (lobi)",
    "facing": "sw",
    "doorPoint": [
-    -27.25,
+    -26.25,
     71.0
    ],
    "useTile": [
-    -28.0,
+    -27.0,
     71.0
    ],
    "usePoint": [
-    -27.25,
+    -26.25,
     71.5
    ],
    "footprintRect": [
-    -30.0,
-    -24.5,
+    -29.0,
+    -23.5,
     66.4,
     71.0
    ],
@@ -508,22 +508,22 @@
    "label": "Warung nasi Sunda · Jakarta",
    "facing": "sw",
    "doorPoint": [
-    -21.65,
-    71.0
+    32.0,
+    63.7
    ],
    "useTile": [
-    -22.5,
-    71.0
+    31.15,
+    63.7
    ],
    "usePoint": [
-    -21.65,
-    71.5
+    32.0,
+    64.2
    ],
    "footprintRect": [
-    -23.5,
-    -19.8,
-    67.6,
-    71.0
+    30.15,
+    33.85,
+    60.3,
+    63.7
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -696,22 +696,22 @@
    "label": "NJH Mart (Minimarket)",
    "facing": "sw",
    "doorPoint": [
-    -27.5,
-    59.0
+    -26.5,
+    58.0
    ],
    "useTile": [
-    -28.0,
-    59.0
+    -27.0,
+    58.0
    ],
    "usePoint": [
-    -27.5,
-    59.5
+    -26.5,
+    58.5
    ],
    "footprintRect": [
-    -30.0,
-    -25.0,
-    55.0,
-    59.0
+    -29.0,
+    -24.0,
+    54.0,
+    58.0
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -765,8 +765,8 @@
    "kind": "buy",
    "side": "front",
    "usePoint": [
-    -26.5,
-    32.3
+    -27.5,
+    31.3
    ],
    "asset": "pipeline:id200_pasar_lapak_sayur_segar",
    "baymaxInteractionId": null,
@@ -869,8 +869,8 @@
    "kind": "sit",
    "side": "front",
    "usePoint": [
-    -12.5,
-    40.0
+    -13.0,
+    38.5
    ],
    "asset": "pipeline:pos_ronda",
    "baymaxInteractionId": null,
@@ -884,7 +884,7 @@
    "pending": true,
    "usePoint": [
     -50.375,
-    46.0
+    44.0
    ],
    "asset": "object:njh_dermaga_mancing",
    "baymaxInteractionId": null,
@@ -911,7 +911,7 @@
    "side": "front",
    "usePoint": [
     -50.5,
-    68.0
+    67.5
    ],
    "useTile": [
     -51,
@@ -954,7 +954,7 @@
    "side": "front",
    "pending": true,
    "usePoint": [
-    -17.0,
+    -27.5,
     40.5
    ],
    "asset": "object:njh_lapak_silver",
@@ -997,7 +997,7 @@
    "pending": false,
    "usePoint": [
     -11.5,
-    27.5
+    24.5
    ],
    "asset": "pipeline:id_mainkan_prayer_mat",
    "baymaxInteractionId": null,
@@ -1060,8 +1060,8 @@
    "kind": "sell_fish",
    "side": "front",
    "usePoint": [
-    -5.0,
-    23.5
+    -25.5,
+    41.5
    ],
    "asset": "pipeline:id_mainkan_siomay_cart"
   },
@@ -1203,8 +1203,8 @@
    "kind": "scavenge",
    "side": "any",
    "usePoint": [
-    -26.0,
-    54.75
+    -25.5,
+    53.25
    ],
    "asset": "pipeline:tong_sampah"
   },
@@ -1754,7 +1754,7 @@
    "source": "/workspace/lfb-placeholders-v2 (njh_dermaga_mancing)",
    "minCorner": {
     "c": -52.0,
-    "r": 45
+    "r": 43.0
    },
    "footprintRotated": [
     1,
@@ -1770,7 +1770,7 @@
    "asset": "object:njh_lapak_silver",
    "source": "/workspace/lfb-placeholders-v2 (njh_lapak_silver)",
    "minCorner": {
-    "c": -17.5,
+    "c": -28.0,
     "r": 39.0
    },
    "footprintRotated": [
@@ -1935,27 +1935,27 @@
    "spotId": "njh-fishing-spot-kali-selatan",
    "label": "Tempat Mancing Kali Selatan",
    "x": -51.5,
-   "z": 68.5,
+   "z": 68.0,
    "source": "world",
    "objectId": "njh-fishing-spot-kali-selatan",
    "action": "fish",
    "rangeOk": 2.5,
    "useTile": [
     -51.0,
-    67.5
+    67.0
    ],
    "usePoint": [
     -50.5,
-    68.0
+    67.5
    ],
    "waterTiles": [
     [
      -53.0,
-     67.5
+     67.0
     ],
     [
      -53.0,
-     68.5
+     68.0
     ]
    ],
    "zone": "zone_kali",
