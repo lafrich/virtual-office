@@ -18,3 +18,50 @@ body.njh-offline.njh-play #desktop{background:#000!important}
  body.njh-offline .njh-joy{width:min(40%,250px)!important;height:min(62%,230px)!important}
  body.njh-offline .njh-doortip{font-size:10px;padding:1px 4px;opacity:.92}
 }
+/* B5 character creator on a landscape phone (0.1.2.1). njh98.css forces #classicCreator to
+ * height:100% / min-height:0 and #characterScreen to overflow:hidden, which cancels
+ * classic-creator.css's scrolling phone layout: at 1024x400 and 844x390 the .cc-workspace
+ * (toolbox + character preview) collapsed to 4 px, so the player saw no character, no hair /
+ * clothes tools, and only half the swatches. Short landscape layout that fits without scrolling:
+ *   [ tools + choices | preview | colours + name/birthday + buttons ]                          */
+@media (max-height:500px) and (orientation:landscape){
+ body.njh-offline:has(#characterScreen:not([hidden])) #njhSteps{display:none!important}
+ body.njh-offline #classicCreator.cc-paint{display:grid!important;height:100%!important;min-height:0!important;max-height:100%!important;
+  grid-template-columns:minmax(190px,30%) minmax(110px,1fr) minmax(270px,36%);
+  grid-template-rows:auto minmax(0,1fr) minmax(0,auto) auto;
+  grid-template-areas:"menu menu menu" "tools canvas palette" "tools canvas form" "status status status";gap:2px 4px;overflow:hidden}
+ body.njh-offline #classicCreator .cc-titlebar{display:none}
+ body.njh-offline #classicCreator .cc-menu{grid-area:menu;min-height:22px;padding:0 2px}
+ body.njh-offline #classicCreator .cc-menu>button{padding:1px 8px}
+ body.njh-offline #classicCreator .cc-workspace{display:contents!important}
+ body.njh-offline #classicCreator .cc-toolbox{grid-area:tools;width:auto!important;min-height:0;min-width:0;display:flex;flex-direction:column;gap:3px;overflow:hidden}
+ body.njh-offline #classicCreator .cc-tools-grid{display:grid!important;grid-template-columns:repeat(auto-fill,34px);grid-auto-rows:32px;gap:2px;overflow:visible;min-height:0;flex:none}
+ body.njh-offline #classicCreator .cc-tool-btn{width:34px;height:32px}
+ body.njh-offline #classicCreator .cc-choices-list{flex:1 1 0!important;min-height:0!important;max-height:none!important;overflow:auto}
+ body.njh-offline #classicCreator .cc-choice-buttons{flex-direction:row;flex-wrap:wrap;gap:3px}
+ body.njh-offline #classicCreator .cc-choice-btn{padding:5px 8px;min-height:30px}
+ body.njh-offline #classicCreator .cc-canvas-frame{grid-area:canvas;min-height:0!important;min-width:0;height:auto}
+ body.njh-offline #classicCreator #charPreview{height:94%!important;max-height:100%}
+ body.njh-offline #classicCreator .cc-palette{grid-area:palette;min-height:0!important;max-height:none!important;overflow:auto;align-items:flex-start}
+ body.njh-offline #classicCreator .cc-swatch{width:24px;height:24px}
+ body.njh-offline #classicCreator .cc-bottom-form{grid-area:form;position:static!important;min-height:0!important;flex-wrap:wrap;align-items:flex-end;gap:3px 6px;padding:0}
+ body.njh-offline #classicCreator .cc-nick input{width:150px}
+ body.njh-offline #classicCreator .cc-zodiac{display:none}
+ body.njh-offline #classicCreator .cc-form-message{flex-basis:100%;order:3;min-height:0}
+ body.njh-offline #classicCreator .cc-form-actions{order:4;margin-left:auto;display:flex;gap:6px}
+ body.njh-offline #classicCreator .cc-win-button{min-width:84px;min-height:36px}
+ body.njh-offline #classicCreator .cc-statusbar{grid-area:status;position:static!important}
+}
+/* B6 soft keyboard up (landscape, the WebView shrinks to ~150-200 px): only the name/birthday
+ * form and the buttons stay, so the field being typed in is never under the taskbar/status bar. */
+@media (max-height:300px) and (orientation:landscape){
+ body.njh-offline:has(#characterScreen:not([hidden])) footer.taskbar,
+ body.njh-offline:has(#characterScreen:not([hidden])) .window>.titlebar,
+ body.njh-offline:has(#characterScreen:not([hidden])) .window>.menubar,
+ body.njh-offline:has(#characterScreen:not([hidden])) .window>.statusbar{display:none!important}
+ body.njh-offline:has(#characterScreen:not([hidden])) .window{top:0!important;margin:0!important;height:100dvh!important;max-height:100dvh!important}
+ body.njh-offline #classicCreator.cc-paint{grid-template-columns:1fr!important;grid-template-rows:1fr!important;grid-template-areas:"form"!important}
+ body.njh-offline #classicCreator .cc-menu,body.njh-offline #classicCreator .cc-toolbox,body.njh-offline #classicCreator .cc-canvas-frame,
+ body.njh-offline #classicCreator .cc-palette,body.njh-offline #classicCreator .cc-statusbar{display:none!important}
+ body.njh-offline #classicCreator .cc-bottom-form{align-content:flex-start;align-items:flex-start;padding:4px 6px;overflow:auto}
+}
