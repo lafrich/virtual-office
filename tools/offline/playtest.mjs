@@ -70,16 +70,18 @@ try{
   let minMoney=1e9;const bagItems=()=>L(()=>{const s=window.SemestaLifePlay.state()||{};return (s.inventory||[]).map(id=>({id,species:s.itemMeta?.[id]?.species||null}));});
   for(let d=0;d<DAYS;d++){
     const day={start:await need(),log:[]};log('=== DAY',day.start.day,'start',day.start);
-    for(let guard=0;guard<40;guard++){
+    const waitSleep=async(max=420)=>{let i=0;for(;i<max;i++){const info=await L(()=>window.SemestaLifePlay.sleepInfo?.()||null);if(!info)break;await sleep(1000);}await closeUi();await sleep(600);return i;};
+    for(let guard=0;guard<220;guard++){
       const n=await need();minMoney=Math.min(minMoney,n.wallet);
       if(n.day!==day.start.day)break;
       // night: go to sleep in the tent if the menu allows it
       if(n.minute>=20*60||n.minute<5*60){const r=await menu('tent','sleep_until_morning');
-        if(r?.ok){for(let k=0;k<60;k++){const info=await L(()=>window.SemestaLifePlay.sleepInfo?.()||null);if(!info)break;await sleep(1000);}await closeUi();await sleep(800);continue;}
-        if(r?.reason==='disabled'){await menu('tent','sleep');continue;}}
-      if((n.hunger??0)>=60&&n.wallet>=12000){await menu('warung','eat');continue;}
+        if(r?.ok){const secs=await waitSleep();const w=await need();log('  slept until morning, real s',secs,'->',w);day.log.push({sleptUntilMorning:secs,after:w});continue;}
+        if(r?.reason==='disabled'){const r2=await menu('tent','sleep');if(r2?.ok)await waitSleep();continue;}}
+      if(n.energy<45&&n.wallet>=15000&&guard%2===0){const r=await menu('warung','eat');if(r?.ok)continue;}
+      if((n.hygiene??100)<20&&n.wallet>=5000&&guard%2===0){const r=await menu('public_bath','public_shower');if(r?.ok)continue;}
       if((n.bladder??0)>=70){await menu('public_wc','public_toilet');continue;}
-      if(n.energy<15){const r=await menu('tent','sleep');if(!r?.ok)bad('cannot rest when exhausted',r?.reason);continue;}
+      if(n.energy<15){const r=await menu('tent','sleep');if(!r?.ok)bad('cannot rest when exhausted',r?.reason);else{const secs=await waitSleep();log('  nap real s',secs,'->',await need());}continue;}
       if(n.inv<3&&guard%3===0){await menu('scavenge','scavenge');continue;}
       const items=(await bagItems()).filter(x=>x.species==='barang_bekas');
       if(items.length){await menu('loak','sell_loak',{itemId:items[0].id});continue;}
