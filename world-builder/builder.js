@@ -586,6 +586,9 @@ const tilePalette={
 const baseGround=new THREE.Mesh(new THREE.PlaneGeometry(1,1),texMat('grass',1,1));
 baseGround.rotation.x=-Math.PI/2;baseGround.position.y=0;
 baseGround.name='Unbounded ground';scene.add(baseGround);
+// Flat ground always draws first: iso billboards use renderOrder 20+depth*200 (negative when x+z<0) and
+// depthWrite=false, so ground drawn after them erased every sprite north-west of the origin (NJH 0.1.2 audit).
+baseGround.renderOrder=-1e6;
 const nativeGrass=cityTexture('grass');
 if(nativeGrass){baseGround.material.map=nativeGrass;baseGround.material.needsUpdate=true;}
 
@@ -687,6 +690,7 @@ function rebuildTerrain(force=true){
   mesh.instanceMatrix.needsUpdate=true;
   if(mesh.instanceColor)mesh.instanceColor.needsUpdate=true;
   mesh.frustumCulled=false;
+  mesh.renderOrder=-1e6+1; // flat terrain before every iso billboard (see baseGround)
   tileGround.add(mesh);
  }
  rebuildGrid(b);
@@ -1016,6 +1020,7 @@ function resetAutoRoute(agent,obj){
  }
  const point=traffic.spawnPosition(documentMap.map,origin.x,origin.z,mode,8,sidewalkOpen);
  agent.route=point?traffic.makeRoute(documentMap.map,point.x,point.z,mode,agent.settings.direction,sidewalkOpen):null;
+ if(agent.route&&mode==='vehicle')insetVehicleRouteFromEdge(agent.route,obj);
  // A single isolated sidewalk square is a valid standing place even if
  // it has no traversable path; do not make the NPC vanish from the map.
  agent.root.visible=!!agent.route||(mode==='pedestrian'&&!!point);
@@ -1032,6 +1037,24 @@ function resetAutoRoute(agent,obj){
    if(p)part.child.position.set(p.x-agent.root.position.x,0,p.z-agent.root.position.z);
   }
  }
+}
+// Spawn and recycle happen at the ends of a car's straight road. When the road runs to the map
+// edge, the end tile centre left half the car hanging past the edge (cut off by the world bound):
+// pull each end in so the whole car body stays inside (offline 0.1.3, traffic clip).
+function insetVehicleRouteFromEdge(route,obj){
+ const b=documentMap.map?.worldBounds;if(!b||!route?.points||route.points.length<2)return;
+ const half=(Number(trafficFlow.lengthOf(obj))||2.9)/2;
+ const pts=route.points,first=pts[0],last=pts[pts.length-1];
+ const ux=Math.sign(last.x-first.x),uz=Math.sign(last.z-first.z);
+ const room=(p,sx,sz)=>Math.min(sx>0?b.maxX-p.x:sx<0?p.x-b.minX:1e9,sz>0?b.maxZ-p.z:sz<0?p.z-b.minZ:1e9);
+ const endIn=Math.max(0,half-room(last,ux,uz)),startIn=Math.max(0,half-room(first,-ux,-uz));
+ const span=Math.hypot(last.x-first.x,last.z-first.z);
+ if(!(endIn||startIn)||endIn+startIn>=span-.5)return;
+ pts[0]={x:first.x+ux*startIn,z:first.z+uz*startIn};
+ pts[pts.length-1]={x:last.x-ux*endIn,z:last.z-uz*endIn};
+ let length=0;const edges=[];
+ for(let i=0;i<pts.length-1;i++){const a=pts[i],c=pts[i+1],len=Math.hypot(a.x-c.x,a.z-c.z);if(len>0){edges.push({a,b:c,length:len,from:length});length+=len;}}
+ route.edges=edges;route.length=length;route.edgeInset={start:startIn,end:endIn};
 }
 function loadVehicleImage(gfx,obj){
  // Vehicles have their own canonical Mahluk Hidup sprite loader. The
