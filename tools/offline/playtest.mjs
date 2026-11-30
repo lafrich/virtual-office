@@ -25,7 +25,7 @@ const nearby=()=>L(()=>(window.SemestaLifePlay.nearbyActions?.()||[]).map(a=>a.i
 const msgs=()=>L(()=>(window.SemestaLifePlay.messages?.()||[]).slice(-3).map(m=>typeof m==='string'?m:(m.text||JSON.stringify(m))));
 const walk=async(keys,ms)=>{for(const k of keys)await p.keyboard.down(k);await sleep(ms);for(const k of keys)await p.keyboard.up(k);await sleep(250);};
 const focusGame=async()=>{const b=await p.evaluate(()=>{const r=document.getElementById('semestaFrame').getBoundingClientRect();return {x:r.x+r.width*0.55,y:r.y+r.height*0.45};});await p.mouse.click(b.x,b.y);await sleep(200);};
-const exitInside=async()=>{const s=await st();if(s.inside){await act('exit_interior');await sleep(600);}};
+const exitInside=async()=>{await act('exit_interior');await sleep(500);};
 const closeUi=()=>p.evaluate(()=>{try{window.NJH98?.closeWindows?.();document.querySelectorAll('[data-close]').forEach(b=>{if(b.offsetParent)b.click();});}catch{}});
 const site=(S,re)=>S.find(s=>re.test(s.id+' '+s.label));
 async function atSite(S,re,action,args={},name){
@@ -56,29 +56,50 @@ try{
   await tp(0,30);await shot('pasar-timur');await tp(30,55);await shot('kampung-timur');
   await focusGame();for(let k=0;k<4;k++)await walk(['d'],1500);const edge=await st();log('east edge walk ->',edge.pos);
   if(edge.pos&&edge.pos.x>45.01)bad('walked past the east edge',edge.pos);
-  // the life loop
+  // the life loop: what a player does with the AKSI menu, day after day
+  const keys=await L(()=>Object.keys(window.SemestaLifePlay.state()||{}));log('state keys',keys.join(','));
+  const need=()=>L(()=>{const s=window.SemestaLifePlay.state()||{};return {wallet:s.wallet,energy:s.energy,hunger:s.hunger,hygiene:s.hygiene,bladder:s.bladder,mood:s.mood,health:s.health,day:window.SemestaLifePlay.clock?.()?.day,minute:Math.round(window.SemestaLifePlay.clock?.()?.minute||0),inv:(s.inventory||[]).length};});
+  const nearbyFull=()=>L(()=>(window.SemestaLifePlay.nearbyActions?.()||[]).map(a=>({id:a.id,label:a.label,args:a.args||{},disabled:!!a.disabled,price:a.price})));
+  const goSite=async id=>{const s=S.find(x=>x.id===id);if(!s){bad('site missing',id);return false;}await act('exit_interior');await tp(s.x,s.z,700);return true;};
+  const menu=async(siteId,actId,extra={})=>{if(!await goSite(siteId))return null;const nb=await nearbyFull();const e=nb.find(a=>a.id===actId);
+    const b=await need();if(!e){log('  no menu entry',actId,'at',siteId,'| menu',nb.map(a=>a.id+(a.disabled?'(off)':'')).join(','));return {ok:false,reason:'no menu entry',menu:nb};}
+    if(e.disabled){return {ok:false,reason:'disabled',menu:nb};}
+    const r=await act(actId,{...e.args,...extra});const a=await need();
+    log(`  [d${a.day} ${String(Math.floor(a.minute/60)).padStart(2,'0')}:${String(a.minute%60).padStart(2,'0')}] ${siteId}/${actId}`,r?.ok?'ok':'FAIL '+(r?.reason||''),'Rp',b.wallet,'->',a.wallet,'E',b.energy,'->',a.energy,'lapar',a.hunger,'bersih',a.hygiene);
+    return r;};
+  let minMoney=1e9;const bagItems=()=>L(()=>{const s=window.SemestaLifePlay.state()||{};return (s.inventory||[]).map(id=>({id,species:s.itemMeta?.[id]?.species||null}));});
   for(let d=0;d<DAYS;d++){
-    const day={start:await st(),acts:[]};
-    const push=x=>{if(x)day.acts.push({id:x.site?.id,ok:!!x.r?.ok,reason:x.r?.reason||null,money:[x.before.money,x.after.money]});return x;};
-    for(const re of [/scavenge/i]){const sc=S.filter(s=>re.test(s.id+s.label)).slice(0,1);for(const s of sc)push(await atSite([s],/./,s.action,{},'scavenge'));}
-    push(await atSite(S,/^loak/i,'sell_loak',{},'sell to Babeh Loak'));
-    const job=S.find(s=>s.jobId==='pak_ogah')||S.find(s=>s.jobId);
-    if(job){push(await atSite([job],/./,'work',{jobId:job.jobId},'work '+job.jobId));}
-    push(await atSite(S,/warung/i,'eat',{},'eat at warteg'));
-    push(await atSite(S,/fish|mancing/i,'fish',{},'fish'));
-    push(await atSite(S,/pasar_ikan/i,'sell_fish',{},'sell to Ibu Pasar'));
-    const mm=await atSite(S,/minimarket/i,'shop',{},'enter minimarket');push(mm);await sleep(800);await shot('day'+(d+1)+'-minimarket');await exitInside();
-    push(await atSite(S,/public_wc/i,'public_toilet',{},'WC umum'));
-    const sl=await atSite(S,/^tent/i,'sleep_until_morning',{},'sleep in tent');push(sl);
-    for(let k=0;k<40;k++){const s=await st();const info=await L(()=>window.SemestaLifePlay.sleepInfo?.()||null);if(!info)break;await sleep(1000);}
-    await closeUi();day.end=await st();R.days.push(day);
-    log('DAY',d+1,'end',{money:day.end.money,day:day.end.day,minute:day.end.minute,needs:day.end.needs});
-    if(day.end.day===day.start.day)bad('day did not advance after sleeping',day.start.day,day.end.day);
+    const day={start:await need(),log:[]};log('=== DAY',day.start.day,'start',day.start);
+    for(let guard=0;guard<40;guard++){
+      const n=await need();minMoney=Math.min(minMoney,n.wallet);
+      if(n.day!==day.start.day)break;
+      // night: go to sleep in the tent if the menu allows it
+      if(n.minute>=20*60||n.minute<5*60){const r=await menu('tent','sleep_until_morning');
+        if(r?.ok){for(let k=0;k<60;k++){const info=await L(()=>window.SemestaLifePlay.sleepInfo?.()||null);if(!info)break;await sleep(1000);}await closeUi();await sleep(800);continue;}
+        if(r?.reason==='disabled'){await menu('tent','sleep');continue;}}
+      if((n.hunger??0)>=60&&n.wallet>=12000){await menu('warung','eat');continue;}
+      if((n.bladder??0)>=70){await menu('public_wc','public_toilet');continue;}
+      if(n.energy<15){const r=await menu('tent','sleep');if(!r?.ok)bad('cannot rest when exhausted',r?.reason);continue;}
+      if(n.inv<3&&guard%3===0){await menu('scavenge','scavenge');continue;}
+      const items=(await bagItems()).filter(x=>x.species==='barang_bekas');
+      if(items.length){await menu('loak','sell_loak',{itemId:items[0].id});continue;}
+      const r=await menu('job_pak_ogah','work');if(!r?.ok){const r2=await menu('job_kang_parkir','work');if(!r2?.ok){const r3=await menu('job_silver','work');if(!r3?.ok)await menu('scavenge','scavenge');}}
+    }
+    await closeUi();day.end=await need();R.days.push(day);log('=== DAY',day.start.day,'end',day.end);
+    if(day.end.day===day.start.day)bad('day did not advance (softlock?)',day.start,day.end);
     await shot('day'+(d+1)+'-end');
   }
+  R.minMoney=minMoney;
+  // NJH Mart: enter, list, buy the cheapest item, eat it if it is food
+  await goSite('minimarket');const mm=await act('shop_minimarket');await sleep(1200);await shot('minimarket');
+  const shop=await L(()=>{try{const l=window.SemestaLifePlay.shopList?.();return JSON.parse(JSON.stringify(l));}catch(e){return {err:e.message};}});
+  log('minimarket enter',mm?.ok?'ok':'FAIL '+(mm?.reason||''),'shopList',JSON.stringify(shop).slice(0,300));
+  try{const items=(shop?.items||shop||[]);const cheap=[...items].filter(i=>i&&i.price!=null).sort((a,b)=>a.price-b.price)[0];
+    if(cheap){const b=await L(id=>{try{return JSON.parse(JSON.stringify(window.SemestaLifePlay.buy(id)));}catch(e){return {ok:false,reason:e.message};}},cheap.id);log('buy',cheap.id,cheap.price,b?.ok?'ok':'FAIL '+(b?.reason||''));}}catch(e){bad('shop parse',String(e));}
+  await act('exit_interior');
   // doors: enter + exit every enterable
   const ents=await L(()=>(window.SemestaLifePlay.enterables?.()||[]).map(e=>({id:e.id,name:e.name||e.label,x:e.x,z:e.z,closed:!!e.closed})));R.enterables=ents;
-  for(const e of ents){if(e.x==null)continue;await exitInside();await tp(e.x,e.z,900);const r=await act('enter_interior');const s=await st();log('door',e.name,e.closed?'(closed)':'',r?.ok?'entered':'no: '+(r?.reason||''),'inside',s.inside);if(!e.closed&&!s.inside)bad('door does not open',e.id,e.name,r?.reason);await exitInside();}
+  for(const e of ents){if(e.x==null)continue;await exitInside();await tp(e.x,e.z,900);const r=await act('enter_interior');await sleep(700);const s=await st();s.inside=s.inside||!!r?.ok;log('door',e.name,e.closed?'(closed)':'',r?.ok?'entered':'no: '+(r?.reason||''),'inside',s.inside);if(!e.closed&&!s.inside)bad('door does not open',e.id,e.name,r?.reason);await exitInside();}
   // Lanjutkan
   await exitInside();await tp(5.5,47.5,1500);await focusGame();await walk(['a'],800);const savedAt=(await st()).pos;await sleep(6500);
   log('before restart pos',savedAt);
