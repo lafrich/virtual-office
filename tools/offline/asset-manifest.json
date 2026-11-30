@@ -1287,6 +1287,871 @@
    "path": "virtual-life-asset-pipeline/media/legacy_pak_ogah-action-wave_flag.png",
    "bytes": 14268,
    "sha256": "157275c107f4d26368624df162438bd72d293047d70a75cad5f753bad2e01f3f"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_bangunan_rumah_kampung_tembok_se.png",
+   "bytes": 6125,
+   "sha256": "e5ba5df8b1ca6129e751b196842549b4eab75bc0236dd74d420c075b8a500633"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_bangunan_rumah_kampung_tembok_se__depth.png",
+   "bytes": 12238,
+   "sha256": "6c0a02342e2a91babd35350af9070c5be8e2b828afc59bf8da14c8dfa3ff9a44"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_bangunan_rumah_kampung_tembok_sw.png",
+   "bytes": 6255,
+   "sha256": "bda430320f3ca30bf2866aefb267b9db08100b20c14c1d2f55780f2b8a249bc3"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_bangunan_rumah_kampung_tembok_sw__depth.png",
+   "bytes": 12332,
+   "sha256": "b37d091ae45713d55385c9a26640dd4e9ef6cc1461baa127a60fc5fc421859f6"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_bangunan_rumah_kontrakan_petak_se.png",
+   "bytes": 6377,
+   "sha256": "28c968886d5c8b5f67f910e12fc24b4f3bd9b611aab92979c8a23906f26a59d9"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_bangunan_rumah_kontrakan_petak_se__depth.png",
+   "bytes": 12819,
+   "sha256": "547057e56ad78bbba758521f7c70ceb948b5db98115bb93b4f62b616710069aa"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_bangunan_rumah_kontrakan_petak_sw.png",
+   "bytes": 6509,
+   "sha256": "afec39e01d131be8ec10a06fc05decf12beace640ec18c0c6e3140a715a3c6a8"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_bangunan_rumah_kontrakan_petak_sw__depth.png",
+   "bytes": 12823,
+   "sha256": "831f2485ed5cee2bbdd6ec4f4834428bbba55e11f9651670e48d874c19da3a44"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_bangunan_rumah_subsidi_sederhana_se.png",
+   "bytes": 6164,
+   "sha256": "8045f7a857b4e1ab2c574c1a8403f7f5c8c8f270be3d9e28ef497444a38696c1"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_bangunan_rumah_subsidi_sederhana_se__depth.png",
+   "bytes": 12238,
+   "sha256": "6c0a02342e2a91babd35350af9070c5be8e2b828afc59bf8da14c8dfa3ff9a44"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_bangunan_rumah_subsidi_sederhana_sw.png",
+   "bytes": 6235,
+   "sha256": "bf33ede8918d3fa05fbdd46610a692bcee64201ad420e49913692f339c057f06"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_bangunan_rumah_subsidi_sederhana_sw__depth.png",
+   "bytes": 12332,
+   "sha256": "b37d091ae45713d55385c9a26640dd4e9ef6cc1461baa127a60fc5fc421859f6"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_booth_es_teh_dan_jus_se.png",
+   "bytes": 3243,
+   "sha256": "6bbb3ec3382968b1b193a88f38d293e69e50664b88a4f2fb79978074fc285fb9"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_booth_es_teh_dan_jus_se__depth.png",
+   "bytes": 6627,
+   "sha256": "8af6239e516ec3028e48474be3474109e633372d4d25c97e902821e68d48e4a7"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_booth_es_teh_dan_jus_sw.png",
+   "bytes": 3511,
+   "sha256": "0b7921c7064b405b8419d39bcce1cca0381a538a5516087433e39bc1dddc3d53"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_booth_es_teh_dan_jus_sw__depth.png",
+   "bytes": 6845,
+   "sha256": "b65540e80901be97748504240b6b569cd12e13627a8f36bc142d730ba1f98fcf"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_booth_martabak_se.png",
+   "bytes": 3413,
+   "sha256": "aecad971f4d1a2ae019ce940d57ea12a693d00affbe3d7497b1e986fed4aae0b"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_booth_martabak_se__depth.png",
+   "bytes": 6818,
+   "sha256": "c1089329fe1b408d0c59b9a44c4ff7af0d8276fdbfa247783fc38ba8f8f5923c"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_booth_martabak_sw.png",
+   "bytes": 4027,
+   "sha256": "5a5c84dfc873ba461e7ced7d9f4c8490dac8c456499c1fe141327ab7c05e7e33"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_booth_martabak_sw__depth.png",
+   "bytes": 7553,
+   "sha256": "5640704d06e5573dc76cadbc76a76d74a6092cbd1f2f00ae6762e5e00b1799b9"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_depot_air_isi_ulang_se.png",
+   "bytes": 4013,
+   "sha256": "bc13e2fc4cda0073a2c14fa5531fdfe7ed35627724817e558b4ec3cbac0d4421"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_depot_air_isi_ulang_se__depth.png",
+   "bytes": 6332,
+   "sha256": "0039fa4ff6760cd519066767bca35d5c71681eeccdb95c6745472d2cd6f705e0"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_depot_air_isi_ulang_sw.png",
+   "bytes": 4292,
+   "sha256": "07e8d801f1f81ab81261c472e506e978b4ed520756f6152f902461f8129799fc"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_depot_air_isi_ulang_sw__depth.png",
+   "bytes": 6519,
+   "sha256": "bbe33832ffac34d0a4ba119edea80729d0fcb3675910e0927a6b488a7e9999ef"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_fotokopi_dan_atk_se.png",
+   "bytes": 2611,
+   "sha256": "eef1b2144e7913df4ca569ce52b64503521ebeb7dacb7c8e6eccf219479669f1"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_fotokopi_dan_atk_se__depth.png",
+   "bytes": 5737,
+   "sha256": "f1623817afd808a43319d1be05ac49f25fb1e53ccf2f3e6a94cb9c9d72feda95"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_fotokopi_dan_atk_sw.png",
+   "bytes": 2901,
+   "sha256": "60c5b2cb7090f15ba1150a53bddff56cfbea947fe30f41ff6366ec2ca0d2ed30"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_fotokopi_dan_atk_sw__depth.png",
+   "bytes": 6004,
+   "sha256": "b1e4ac780890e29e20437710a26cede3353ce8d6f1c4ae06e7e3d01c4a7a0f58"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_konter_pulsa_dan_hp_se.png",
+   "bytes": 2795,
+   "sha256": "f9e078a36a3b86b75ef133a33b74002edd72e2145da77f79c91424f17c88d88c"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_konter_pulsa_dan_hp_se__depth.png",
+   "bytes": 5249,
+   "sha256": "1ba9fbdba4ced567390ecc39f590f66ea64c65fc058d6e0c56f1ec774557d7ad"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_konter_pulsa_dan_hp_sw.png",
+   "bytes": 3363,
+   "sha256": "836f15b34ec93e4b14af4576b5ca1c507885bf15656e1fc66dd3abd9a8b30d41"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_konter_pulsa_dan_hp_sw__depth.png",
+   "bytes": 6336,
+   "sha256": "f4892d369ecb80380e307d588f4577c27e375a7bb8e50946a219f6366bfe6e2f"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_pangkas_rambut_se.png",
+   "bytes": 2976,
+   "sha256": "c67c39ab9e6f582bca60bf3726223765da7c89b4d95d93c114e1add0061a2ef0"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_pangkas_rambut_se__depth.png",
+   "bytes": 6669,
+   "sha256": "ab701054fdd1e3ead5f9bb555d3bc65b41cd9fe91280046e5ff744c8e9ffe40e"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_pangkas_rambut_sw.png",
+   "bytes": 3550,
+   "sha256": "61dcb5100ba59f1570bd083138af265fd01b21dd0334f6d683146c0b3de3fcf8"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_pangkas_rambut_sw__depth.png",
+   "bytes": 6724,
+   "sha256": "f80ca087ce94e602610ba83fdd35af985e09a7fb27fea454cd8688e679e90507"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_tambal_ban_motor_se.png",
+   "bytes": 4027,
+   "sha256": "5d408c5760f975d7f940787c3cf8f1fae6e55987f88b59bc8048a70d401af3cf"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_tambal_ban_motor_se__depth.png",
+   "bytes": 7842,
+   "sha256": "92a28366ec4a2ddc1f0606875fe9d14f9f9bb07876ad739edfb3ef855aa4fe5a"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_tambal_ban_motor_sw.png",
+   "bytes": 3954,
+   "sha256": "dd1897bfab56908e5c1133d422b16d23119ba7f338991daad7b24ad8accea963"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_tambal_ban_motor_sw__depth.png",
+   "bytes": 8248,
+   "sha256": "ac843eb827c77a5c432e37c2449fc3e0e81b0d819b60871431b0bc02cf18e01a"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_toko_sembako_se.png",
+   "bytes": 3657,
+   "sha256": "77c831792edcad4dcef8f4cee75379cae87789ff2e28d592dea807ba41c54f01"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_toko_sembako_se__depth.png",
+   "bytes": 5421,
+   "sha256": "178a496cb1bc2ba6b69cc85a4e6076c3c00bc62081b6dda87560b2e9a9f818cd"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_toko_sembako_sw.png",
+   "bytes": 4001,
+   "sha256": "18fd5dbc695323026bf10e820c87bbc02924d40d30121c2b33779867bd7beec8"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/id200_warung_toko_sembako_sw__depth.png",
+   "bytes": 5502,
+   "sha256": "eb42cb72bd428c0f37793d930c88f03e0c7515c781079a07f27fc51d8413e937"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/rumah_kampung_a_se.png",
+   "bytes": 6076,
+   "sha256": "265a4bd95607882fc5ba5e7eea78e93609c5d960fe318cb15d7632fb63d4dd1d"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/rumah_kampung_a_se__depth.png",
+   "bytes": 7075,
+   "sha256": "16de1dc7ac9d539a93f1c6db3cce0ab2972ab5e5255255b6096ee870a3ba7c4b"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/rumah_kampung_b_se.png",
+   "bytes": 6600,
+   "sha256": "98393377dd82340134631a2fddb3bddf60b9adcec03c332c028d8c71b3957490"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/rumah_kampung_b_se__depth.png",
+   "bytes": 6250,
+   "sha256": "5bd5c809bccc67163fd478832dec8b3ae11ff1a7d048bf9b74e08a3ddce35f22"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/rumah_kampung_c_se.png",
+   "bytes": 5681,
+   "sha256": "1669284c05e32f436fb2dd1fbad2b17a2c2fbc4b24b5cde1f1d3b6c34346d905"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/rumah_kampung_c_se__depth.png",
+   "bytes": 8004,
+   "sha256": "ad069470a3a0dbca330d7e96481b1ce2fa19603d4ba6b5d4659468b5969b1a55"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/rumah_kampung_d_se.png",
+   "bytes": 7199,
+   "sha256": "0be7fd66d89132799b3cfe7454be3ed8e9fb3f286d81d7df7da5177e6cd3e90b"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/rumah_kampung_d_se__depth.png",
+   "bytes": 8259,
+   "sha256": "75737581a7a260154c1fcf50c3d195b4182b84d526e72c90467ad655f98c9632"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/rumah_kampung_e_se.png",
+   "bytes": 6935,
+   "sha256": "91b8c7125c99e929b2a51046509e9c0faad2177343cd1264bd0d46739cb35959"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/kampung/rumah_kampung_e_se__depth.png",
+   "bytes": 5651,
+   "sha256": "a072086adbdd905f6801242acf28a912e3a3de622de0e8414ee631289be533ed"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/pasar_loak/lapak_aksesori_se.png",
+   "bytes": 4859,
+   "sha256": "1ec4e22f930428389fade0ed128066ca98963ceb3da2f61e2ca5ae4bd303c554"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/pasar_loak/lapak_aksesori_se__depth.png",
+   "bytes": 3615,
+   "sha256": "450382cf380ffbe7122e0c5047bc2446191646a6eb9618a9c2d2eda1281767d7"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/pasar_loak/lapak_aksesori_sw.png",
+   "bytes": 4767,
+   "sha256": "135ba701ce69919d4eccb0408013bddcd8d2caefae22ec08fd579dd82301d24b"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/pasar_loak/lapak_aksesori_sw__depth.png",
+   "bytes": 3698,
+   "sha256": "78ec5cc7bc97d77632411112adc4d84fcefc3ca9cdd71d09cc12fc0c9f590338"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bakmi_ayam_ne.png",
+   "bytes": 3282,
+   "sha256": "1689e234630d2241b7678d3f00077d97e6a4e4c6ac124995479a5ad238aee5ae"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bakmi_ayam_ne__depth.png",
+   "bytes": 5993,
+   "sha256": "e3027a651e5c841b01083fac2a77890f5b9efe4a17dc199faaf45470fd26332a"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bakmi_ayam_nw.png",
+   "bytes": 2885,
+   "sha256": "b5493b91f74db0dc10dd06db27293550b517a428db03a75c96791d23cb8db0d9"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bakmi_ayam_nw__depth.png",
+   "bytes": 5332,
+   "sha256": "f999170925df9f79ca2062952f29c8533af6110a94bd884f4bcc32ea7d27e2c6"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bakmi_ayam_se.png",
+   "bytes": 3624,
+   "sha256": "229f34019b3da469f076b01608d54f3973e01bb504bb9233662d4de0af98dc2d"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bakmi_ayam_se__depth.png",
+   "bytes": 6033,
+   "sha256": "ce3d1145f7758420fd6b26cfb7f6da295af905c79d0e4cd1da01151fd8a0c73c"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bakmi_ayam_sw.png",
+   "bytes": 4160,
+   "sha256": "6c2db514e8483638a696241d26b425edd21b3bdae92b995d23ae11fba2d82e79"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bakmi_ayam_sw__depth.png",
+   "bytes": 7231,
+   "sha256": "b05064067362c2eaea0457cbccf3b24563cb7f414206f6c634bd919ef17386c1"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bubur_ayam_ne.png",
+   "bytes": 3221,
+   "sha256": "07d55109255c66790cbe168076ace6605a8dbaadc7730a7b05b3f6ad3c2b1166"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bubur_ayam_ne__depth.png",
+   "bytes": 5993,
+   "sha256": "e3027a651e5c841b01083fac2a77890f5b9efe4a17dc199faaf45470fd26332a"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bubur_ayam_nw.png",
+   "bytes": 2834,
+   "sha256": "b65e32695dbaa8b7e56de1575fed887123842a813a44825cd1fd714fe272e11b"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bubur_ayam_nw__depth.png",
+   "bytes": 5332,
+   "sha256": "f999170925df9f79ca2062952f29c8533af6110a94bd884f4bcc32ea7d27e2c6"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bubur_ayam_se.png",
+   "bytes": 3441,
+   "sha256": "15bf5a0ae8624cbaebbe040aaefab69cb611683b5fa5fbed6f25a19381216bd2"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bubur_ayam_se__depth.png",
+   "bytes": 6033,
+   "sha256": "ce3d1145f7758420fd6b26cfb7f6da295af905c79d0e4cd1da01151fd8a0c73c"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bubur_ayam_sw.png",
+   "bytes": 3962,
+   "sha256": "1ed04e4e0e3ec5399626d43261d378fda8c06f23751adb7b69dd4633432d3c69"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_bubur_ayam_sw__depth.png",
+   "bytes": 7231,
+   "sha256": "b05064067362c2eaea0457cbccf3b24563cb7f414206f6c634bd919ef17386c1"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_es_cendol_ne.png",
+   "bytes": 3030,
+   "sha256": "83dd69aead9f89c996733a1283b5cc8878305b1eeaf4d0d960ce8d5c313639e4"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_es_cendol_ne__depth.png",
+   "bytes": 5425,
+   "sha256": "c9ff89aca597b6658a9e8dc5090d805c172b8ea3d4fb3e525018483837a82c4a"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_es_cendol_nw.png",
+   "bytes": 2521,
+   "sha256": "6be5d7e44b3da86d75ce00c0f7aeab378ccad2118b58b90e2fb07eb6553a97dc"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_es_cendol_nw__depth.png",
+   "bytes": 4657,
+   "sha256": "decb09ee094933df509cdef94e4af2b13877ae5c5ef2efc5c01cd577e5e292dd"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_es_cendol_se.png",
+   "bytes": 3678,
+   "sha256": "332d80ab9f8dc9291ff40c18e242398325b53fbf921244e2c5c7767b21c5f578"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_es_cendol_se__depth.png",
+   "bytes": 5975,
+   "sha256": "816cd8c908a1a131d659dc1589789c7589a5addcd1e482277755bb6b5c15272f"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_es_cendol_sw.png",
+   "bytes": 4095,
+   "sha256": "364f279b6ff482eeb5b93c780927c821123beb9b23b8fa466a51d48fe37c01fd"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_es_cendol_sw__depth.png",
+   "bytes": 6777,
+   "sha256": "b41d92b086064acad1e8be74e699b8e8b920c708cddb6a2bb4d721587b6932c2"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_ketoprak_ne.png",
+   "bytes": 3150,
+   "sha256": "02791e914bdaeb766fe51e7aa3f126ef9e74c22a8416416e39e1eab83e332e3d"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_ketoprak_ne__depth.png",
+   "bytes": 5948,
+   "sha256": "62aaccc35fe49e812e3f7fb6d38c991f84252b8bd1a384a39f8a29a0e06df061"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_ketoprak_nw.png",
+   "bytes": 2882,
+   "sha256": "30eee4794924e11f2ee93c31971f1e4a47c6372fb7a3a8ab64e573a780680982"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_ketoprak_nw__depth.png",
+   "bytes": 5335,
+   "sha256": "9a000a0ec5e01632fb375290cfdc6792c6faa7a23a21be1f94d5acc5b9cb6d07"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_ketoprak_se.png",
+   "bytes": 3602,
+   "sha256": "3dbfb2a514ff1cdc9c000419bc4b0a173f0ba351513431cdea1ddd554c70b32c"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_ketoprak_se__depth.png",
+   "bytes": 6111,
+   "sha256": "b3a65f06361513403423e4deb2f077591ea9ba997e63f6b00603827af5d1ab91"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_ketoprak_sw.png",
+   "bytes": 4113,
+   "sha256": "8300314c2970c95f3b8a9eba197a2e1a1a4fa80670c288b4cb554914d5062e63"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_gerobak_gerobak_ketoprak_sw__depth.png",
+   "bytes": 7292,
+   "sha256": "974bfc7e855938e3d0c1c791f5c67b649b678d7fc1e83cde6ec82dc8474e4e1c"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_galon_air_bertumpuk_se.png",
+   "bytes": 1903,
+   "sha256": "5a3462f7f0c98b3b21cbfe3b2dc08580445523fd520663cbfcb37cd1a054f301"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_galon_air_bertumpuk_se__depth.png",
+   "bytes": 3814,
+   "sha256": "0fb0837b791f5333f5d07cb7dc2f1056cf382bc034e34cfdbffe221e9026b735"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_galon_air_bertumpuk_sw.png",
+   "bytes": 1950,
+   "sha256": "1f672390180dfe2ab8474e36d022934d8c51de90bc075526b219888cc947c54d"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_galon_air_bertumpuk_sw__depth.png",
+   "bytes": 3708,
+   "sha256": "cdb335cdc8d22f823eddab1454d9fc2afee6190bf20ea1db6d76d25d856511df"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_karung_beras_bertumpuk_se.png",
+   "bytes": 1295,
+   "sha256": "cdeb8700487a0183d15f9e0a4c8f42935b7c9d873700821920c3fc0da42a819c"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_karung_beras_bertumpuk_se__depth.png",
+   "bytes": 2125,
+   "sha256": "7d269c4b086d3c419e860779872f5cbe53b11dcdd1543f887b24b4841d91090b"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_karung_beras_bertumpuk_sw.png",
+   "bytes": 1436,
+   "sha256": "c4095920abfd684898fb1a2fcccceaf356bbe75195eae88f2b75d39a746d3c37"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_karung_beras_bertumpuk_sw__depth.png",
+   "bytes": 2105,
+   "sha256": "f4e106731bdc4daa805d4f3621902f4f3b28f2c5ced7ec5fa707c4c831074956"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_kursi_plastik_warung_se.png",
+   "bytes": 1366,
+   "sha256": "cddb7904b54d87e2c37c4e0ee58889ed2405b221d35b76d93dce0da870b2839a"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_kursi_plastik_warung_se__depth.png",
+   "bytes": 2509,
+   "sha256": "bcfff20796a0e7cd179770cd61f0197769f4d4611defdaf57b7298d52f5f4d63"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_kursi_plastik_warung_sw.png",
+   "bytes": 1526,
+   "sha256": "c62a7002d8e8e50752ce3872168f5ad1e5da95cabc65f1c337ed6f607eee6aaa"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_kursi_plastik_warung_sw__depth.png",
+   "bytes": 2550,
+   "sha256": "b8962efd1a1ff2cdc8a4a699f08ce9470ac964cee3904f44be31478665c40b3f"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_meja_makan_warung_se.png",
+   "bytes": 1519,
+   "sha256": "aac3010325fd5a88f8dc6c2745344a008dd6e1297fb1ccf5f10e13270b428e59"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_meja_makan_warung_se__depth.png",
+   "bytes": 2644,
+   "sha256": "5b6af2d687a9bf822f8994fe33dcf8dc3a1dca7c1a26f7cfa05f3a9e1dff3f3f"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_meja_makan_warung_sw.png",
+   "bytes": 1599,
+   "sha256": "ac04aab71f8cd898eaec387d48c368065c3baca9777b56ef054a1ca46b210ff5"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_meja_makan_warung_sw__depth.png",
+   "bytes": 2603,
+   "sha256": "208c4dd22e585eb6bb72081e3d7dff2f866e35176be19fa4046a4d40bd9ad492"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_payung_pedagang_pasar_se.png",
+   "bytes": 3043,
+   "sha256": "ab4eeae5e62a7024db27183653ea83b7e8a400b1105858cee09da2e832aa5465"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_payung_pedagang_pasar_se__depth.png",
+   "bytes": 5762,
+   "sha256": "019200e371508dc4df53fe0a96e3ced65c8151fff7f5fdb20912a09384f15eb6"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_payung_pedagang_pasar_sw.png",
+   "bytes": 3085,
+   "sha256": "8530ee3c48f380d82d39e123f0763cdcdb5681a02c362b22dbf29f4107e0c123"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_payung_pedagang_pasar_sw__depth.png",
+   "bytes": 5769,
+   "sha256": "9629b817ec8c1a399f751d043c734a4c55c288697f8bcaa95e726e9c8adbd415"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_peti_buah_plastik_se.png",
+   "bytes": 3319,
+   "sha256": "f0a01ad121c82e67623fb73b23db8e2acd8cb6cc3076c58642f64f4a76a67881"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_peti_buah_plastik_se__depth.png",
+   "bytes": 4239,
+   "sha256": "1e3ea67b92bc96af5dda108966765b91f4db6c94a4da411bf2f5e5010dbd5338"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_peti_buah_plastik_sw.png",
+   "bytes": 3265,
+   "sha256": "7f5b39b8f60a834d4084ead6eb30f71a1f11f034bf26389a71a8fa0ddb7a360e"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_peti_buah_plastik_sw__depth.png",
+   "bytes": 3958,
+   "sha256": "fd053b3709ea7afc3c0b9f78b228649f8a2b6d498e7beaf07f1af422791358c2"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_tabung_lpg_bertumpuk_se.png",
+   "bytes": 1864,
+   "sha256": "5ee69c4b56f7c350aa9b584af0b8eff158c4b17f4b8fc0b473176b4cf027da88"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_tabung_lpg_bertumpuk_se__depth.png",
+   "bytes": 3323,
+   "sha256": "9e138d9e6cfbc38c40f822708b28037cb34010cb3242ace003dbfdecb4733462"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_tabung_lpg_bertumpuk_sw.png",
+   "bytes": 2031,
+   "sha256": "707cf9037de8b918195d59758991a95e75fa58e952d6d86b3449e7b2aca4aacd"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_pasar_tabung_lpg_bertumpuk_sw__depth.png",
+   "bytes": 3327,
+   "sha256": "016d64f95ca23a4897ee0dbd7bd415ea600d7538365b1409b14e25ca38cb7681"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_publik_pangkalan_ojek_se.png",
+   "bytes": 2193,
+   "sha256": "f420f38f79c029b316665dc1ad57c0557bf970248dff080ccb2f1df9c860935c"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_publik_pangkalan_ojek_se__depth.png",
+   "bytes": 4255,
+   "sha256": "a04e19ef79e6fe4ee9e31e41b2ea7351732f45e2f8c5a938c45d82960965aa31"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_publik_pangkalan_ojek_sw.png",
+   "bytes": 2401,
+   "sha256": "0f42c6fb545ab47234dae386389798429ee228224b6afa93cac4ae42c35caa92"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_publik_pangkalan_ojek_sw__depth.png",
+   "bytes": 4483,
+   "sha256": "c15e66163f65acaf41235d145700795b758542e6f0bf1206154554a196bf1c97"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_rumah_pagar_besi_rumah_se.png",
+   "bytes": 1268,
+   "sha256": "46be098e0663989dd357d25d3694c43dec9b10f68cd3e22e1db4c203a2d16890"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_rumah_pagar_besi_rumah_se__depth.png",
+   "bytes": 2587,
+   "sha256": "a7877906aed3094a2c79c5d1994fdab234a3190ec2bb58707fdbb70847c76d15"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_rumah_pagar_besi_rumah_sw.png",
+   "bytes": 1309,
+   "sha256": "2f63a8e82bba81692ba8563d619b09629e1ca1680210bfc1d4f95575bb369efa"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_rumah_pagar_besi_rumah_sw__depth.png",
+   "bytes": 2661,
+   "sha256": "ad406877cc6c654cd153951e58c2b98f0ae05c53b9a603774dcebd2b325feb97"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_rumah_parabola_rumah_se.png",
+   "bytes": 1496,
+   "sha256": "1661db4f57a613588328b050c69654db34a96b031e50136360f20132e4bfd895"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_rumah_parabola_rumah_se__depth.png",
+   "bytes": 2352,
+   "sha256": "9ebb96fde946fc2f9518195a79c7b5519f81fcc4a054fdc8b3285edc42aef99c"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_rumah_parabola_rumah_sw.png",
+   "bytes": 1523,
+   "sha256": "37cab602b4a8f05d7f49e454839a414bd967da0ad032db78ec18a40d2874f4f4"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_rumah_parabola_rumah_sw__depth.png",
+   "bytes": 2363,
+   "sha256": "5fda05a4bf34894d5d65c970e1c4888534907cb7fbacc26078353bbf16fa4870"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_rumah_sumur_pompa_air_se.png",
+   "bytes": 1681,
+   "sha256": "25326e31e8a7a2b53e004290e2b09a4bda023c30c4f86bbbc88c19685784f554"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_rumah_sumur_pompa_air_se__depth.png",
+   "bytes": 2717,
+   "sha256": "341fbbe76bdfd74cb0a8007023e548a049516b948fc6ee033dc1e4e38fa6e3a7"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_rumah_sumur_pompa_air_sw.png",
+   "bytes": 1869,
+   "sha256": "3b883b37e3cc32e75a3c524c650a8c8318027f09d1dda776b599ff35a7736e24"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_rumah_sumur_pompa_air_sw__depth.png",
+   "bytes": 2907,
+   "sha256": "d3c862190896c3ab12e590feb6764ffa0222974823c45539d218299edf747849"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_bougenville_berbunga_se.png",
+   "bytes": 3851,
+   "sha256": "67aed72cccf7fce77797d89ef87b14acd6e54d1f83b60c450c60a72c1c62b0eb"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_bougenville_berbunga_se__depth.png",
+   "bytes": 6180,
+   "sha256": "e8d2c9c41b31c9d688a4ad6ad71e6991455bc2117b398b39aeb79760d27d4c63"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_bougenville_berbunga_sw.png",
+   "bytes": 3957,
+   "sha256": "2cc7bc2d3571ab19ccfd7e4a80e14d97664c73d70f9453eca1867153167def42"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_bougenville_berbunga_sw__depth.png",
+   "bytes": 6239,
+   "sha256": "674db827e2a353511840a321c316ece7e4ac6464d18c97871c9a2b709354d345"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_kamboja_bunga_se.png",
+   "bytes": 5437,
+   "sha256": "8a58067bca15012e5082a11dd26d0ff2260693c8b4fca16765458be568f23d65"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_kamboja_bunga_se__depth.png",
+   "bytes": 8504,
+   "sha256": "0542c0b2f1ed2bb49d2c1d8d3a33c5948e52cee9dcb6fae77fd431fe1e50515e"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_kamboja_bunga_sw.png",
+   "bytes": 5320,
+   "sha256": "a159f05ff5184b24095a9fea019592ca08d1171347bda2c7398b6ca7baac2c32"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_kamboja_bunga_sw__depth.png",
+   "bytes": 7992,
+   "sha256": "f6c0db761d0d8b6f89c2bf09896038ea305bf3fbc84d6c8aa4d79b2916c5d217"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_kelapa_pesisir_se.png",
+   "bytes": 6606,
+   "sha256": "65dc8b72934f63fc329fc74e220c976a7ce5277281667401d079f5439664a274"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_kelapa_pesisir_se__depth.png",
+   "bytes": 9624,
+   "sha256": "a65b325dfa694d1a58d3ac79ce3146b6d1e09e6e33a250c43899e1d975e19605"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_kelapa_pesisir_sw.png",
+   "bytes": 6317,
+   "sha256": "a81072eb16c78cff0667930fb30bb20208792d9137ea15893dea23924bbc2633"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_kelapa_pesisir_sw__depth.png",
+   "bytes": 9454,
+   "sha256": "aa02241e94bc70e6bc6d2fbf5f5ea879402f7737c84513773e4afb4fc7960ac8"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_mangga_rindang_se.png",
+   "bytes": 6890,
+   "sha256": "3969270bbfe011b4f1a02ca47f0ce44ba532279ecf0bdd7a86e0cbaa3a708ecc"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_mangga_rindang_se__depth.png",
+   "bytes": 13348,
+   "sha256": "abfe1df207c75682b89ce8146c411af157c5d21f646e9f44c05d1a55dc2806f8"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_mangga_rindang_sw.png",
+   "bytes": 6783,
+   "sha256": "52bf866266d70f84382c18916ad3fe9f203a2787df45e03e075dedbef0ca8a6a"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_mangga_rindang_sw__depth.png",
+   "bytes": 12623,
+   "sha256": "1bfbe1cb4a51e99024fe7ee4c6d1064aef690b1e6bcd0b243398f08eb26b998a"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_pepaya_berbuah_se.png",
+   "bytes": 3999,
+   "sha256": "ef984ea490592b9c6faddee40177f7815656e162745dc359c54011eb08adbf6b"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_pepaya_berbuah_se__depth.png",
+   "bytes": 5801,
+   "sha256": "1e8de957066583a70a0bf27722f450222ebe991380bae25f2ecd4ce27e86f5f4"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_pepaya_berbuah_sw.png",
+   "bytes": 4073,
+   "sha256": "a01bd5f6d4e765bb5bb2ef85101e5b19973a3baef866c82097f532b272512e6a"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_pepaya_berbuah_sw__depth.png",
+   "bytes": 5800,
+   "sha256": "1f85d6f6950272c99a2d37925b0ebdf424f575c87f1211d91a65adba5e712f14"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_rambutan_se.png",
+   "bytes": 7724,
+   "sha256": "8e7f4fe38c3ad5635179c8b0144100c164e16288df2d77182ba13030b3eba12a"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_rambutan_se__depth.png",
+   "bytes": 14869,
+   "sha256": "e66156330d0184e5276e6fafec2621b069a97d29f87cc8e2552824c8ccf28d2e"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_rambutan_sw.png",
+   "bytes": 7560,
+   "sha256": "b5b7ee87d4a1ad36b9fc6462089ce52743e9f5daa12e2d1536133e85dc0ea524"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_rambutan_sw__depth.png",
+   "bytes": 14290,
+   "sha256": "8aa6ee6fbf497d534e83e692e521d7a907d201c105913a47df81c75f5de7e940"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_sawo_se.png",
+   "bytes": 6563,
+   "sha256": "0148fe1e8539404014cd4eea060bb9a552106d73c0ed0d188eaef3d19526004e"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_sawo_se__depth.png",
+   "bytes": 11716,
+   "sha256": "0e4d999b206b75dfd1a129cc6a078827a81e1bd10a681f8032108a404cc2e850"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_sawo_sw.png",
+   "bytes": 6898,
+   "sha256": "4bf96af630b51b345484c914ce377f790cde5e4022269b59b254cd8f68b2d399"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pohon_sawo_sw__depth.png",
+   "bytes": 11996,
+   "sha256": "d284c2369f9b4512f9ac00c84117794f6c8cef6483f142bacba92c4fb16070db"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pucuk_merah_pekarangan_se.png",
+   "bytes": 5216,
+   "sha256": "548d9515fabcd5d338057aef22c66b62f06f930f369cc8322ead316f33bdb97e"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pucuk_merah_pekarangan_se__depth.png",
+   "bytes": 8124,
+   "sha256": "1ea6de2d056ee2bc4e1a1e661cea682773f67e4ed0837b4d485cee8cf6c744f1"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pucuk_merah_pekarangan_sw.png",
+   "bytes": 5155,
+   "sha256": "53056a427722fca91a91e654e799485b1d66aedc43501a9bd39190aad1e76db3"
+  },
+  {
+   "path": "vlap-raw/assets/street_buildings/props/id200_tanaman_pucuk_merah_pekarangan_sw__depth.png",
+   "bytes": 8117,
+   "sha256": "d4f2ce9b57269126f0766a5260034a1c13c0aa44c1da9e177d1b884811f9a263"
+  },
+  {
+   "path": "vlap-raw/assets/vegetation_kebonsirih/trees/pohon_asam_S.png",
+   "bytes": 3559,
+   "sha256": "a076b632995ea9396688c750b13e7c8fc70c84fbd170cd7b9393828e46f56364"
+  },
+  {
+   "path": "vlap-raw/assets/vegetation_kebonsirih/trees/pohon_bungur.png",
+   "bytes": 5280,
+   "sha256": "82a3fbd96e9f902fe5a4323bc04b2d137e6c1be35516775465d86496c750f220"
+  },
+  {
+   "path": "vlap-raw/assets/vegetation_kebonsirih/trees/pohon_cendana.png",
+   "bytes": 6400,
+   "sha256": "0d473be4d700c666aeea6395ba6e19135a9857f821d15e42cf18c81f849f2842"
+  },
+  {
+   "path": "vlap-raw/assets/vegetation_kebonsirih/trees/pohon_glodokan_tiang.png",
+   "bytes": 3484,
+   "sha256": "a56c19df031f35ec2519ea0ee8be02fbcfed8bba0083159a7d0638a518d26948"
+  },
+  {
+   "path": "vlap-raw/assets/vegetation_kebonsirih/trees/pohon_mahoni_M.png",
+   "bytes": 3319,
+   "sha256": "83777b0e00f7c60e0681e254f8d440265bf2026d0d2cec697b08eea88950db89"
+  },
+  {
+   "path": "vlap-raw/assets/vegetation_kebonsirih/trees/pohon_palem_raja.png",
+   "bytes": 2712,
+   "sha256": "8fc0fdc8e94733ede5de7e6cdd38fa687bb8d54acbcd2dbe11a89384bf478793"
+  },
+  {
+   "path": "vlap-raw/assets/vegetation_kebonsirih/trees/pohon_tabebuya_kuning.png",
+   "bytes": 5255,
+   "sha256": "cb8c7c8f709bfe0ff4d65717572f5f45b52a8b330c816dad2ffbb36f8eda9d75"
   }
  ]
 }

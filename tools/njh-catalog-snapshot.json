@@ -2101,6 +2101,51 @@
    }
   },
   {
+   "file": "pipeline:id200_rumah_pagar_besi_rumah",
+   "id": "id200_rumah_pagar_besi_rumah",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "street",
+   "footprint": [
+    2.3,
+    1.7
+   ],
+   "width": 2.84,
+   "height": 2.4,
+   "pivot": [
+    62,
+    88
+   ],
+   "size": [
+    142,
+    120
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      142,
+      120
+     ],
+     "pivot": [
+      62,
+      88
+     ]
+    },
+    "se": {
+     "size": [
+      142,
+      122
+     ],
+     "pivot": [
+      61,
+      89
+     ]
+    }
+   }
+  },
+  {
    "file": "pipeline:id200_rumah_pagar_roster",
    "id": "id200_rumah_pagar_roster",
    "source": "pipeline-street",
@@ -4243,6 +4288,29 @@
    "size": [
     102,
     143
+   ],
+   "published": true,
+   "collision": true,
+   "variants": {}
+  },
+  {
+   "file": "vegetation:pohon_cendana",
+   "id": "pohon_cendana",
+   "source": "pipeline-vegetation",
+   "group": "Vegetation • trees",
+   "footprint": [
+    1.25,
+    1.25
+   ],
+   "width": 2.961,
+   "height": 5.051,
+   "pivot": [
+    67,
+    181
+   ],
+   "size": [
+    134,
+    198
    ],
    "published": true,
    "collision": true,

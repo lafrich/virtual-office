@@ -41,11 +41,12 @@ class World:
             if 'ground/' in (o.get('asset') or '') or 'ground/' in (p.get('asset') or ''): continue  # flat litter (guard skips it too)
             B = self.masks.by[p['id']]
             ar = overlap(A, (x, z), B, (p['x'], p['z']))
+            # margins: renderer masks re-rasterise by a few cells when an object moves (guard limits 0.02/0.05)
+            if ar > 0 and (self.in_market(x, z) or self.in_market(p['x'], p['z'])): self.why='market overlap %.2f %s'%(ar,p['id']); return False
             if ar < 0.02: continue
             ks = {k, pk}
-            if self.in_market(x, z) or self.in_market(p['x'], p['z']): self.why='market overlap %.2f %s'%(ar,p['id']); return False
-            if base_cover(A, (x, z), B, (p['x'], p['z'])) > 0.045: self.why='base '+p['id']; return False
-            if abs((x+z)-(p['x']+p['z']))/math.sqrt(2) < 1.5 and ar > 0.05: self.why='side '+p['id']; return False
+            if base_cover(A, (x, z), B, (p['x'], p['z'])) > 0.025: self.why='base '+p['id']; return False
+            if abs((x+z)-(p['x']+p['z']))/math.sqrt(2) < 1.5 and ar > 0.025: self.why='side '+p['id']; return False
             if 'tree' in ks:
                 other = pk if k == 'tree' else k
                 if ar > (0.10 if other in ('building', 'stall', 'yardtree') else 0.30): self.why='tree %.2f %s'%(ar,p['id']); return False

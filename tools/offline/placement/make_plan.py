@@ -48,8 +48,8 @@ def vmin(sp):
 TREES = {  # id: (species, scale, label)
  'jakarta-green-v5-22589': ('pohon_mahoni_L', 1.6, 'Mahoni (besar)'),
  'jakarta-green-v5-22413': ('pohon_tabebuya_kuning', 1.45, 'Tabebuya kuning'),
- 'jakarta-green-v5-22445': ('pohon_ketapang_kencana', 1.6, 'Ketapang kencana'),
- 'jakarta-green-v5-22255': ('pohon_asam_M', 1.6, 'Asam jawa (sedang)'),
+ 'jakarta-green-v5-22445': ('pohon_palem_raja', 1.3, 'Palem raja'),
+ 'jakarta-green-v5-22255': ('pohon_cendana', 1.4, 'Cendana'),
  'jakarta-green-v5-22586': ('pohon_angsana_M', 1.6, 'Angsana (sedang)'),
  'jakarta-green-v5-22585': ('pohon_palem_raja', 1.3, 'Palem raja'),
  'jakarta-green-v5-22588': ('pohon_kiara_payung', 1.6, 'Kiara payung'),
@@ -255,7 +255,6 @@ REGIONS.append(('south', [
  keep('ref-north-row-a'), keep('ref-west-center-a', reserve=front('ref-west-center-a')),
  keep('ref-gas-station', reserve=front('ref-gas-station')), keep('njh-sw2-h3', reserve=front('njh-sw2-h3')),
  keep('njh-bengkel', reserve=front('njh-bengkel')), keep('njh-wc-umum', reserve=front('njh-wc-umum')),
- it('njh-sw3-h2', (-44.0, 68.5), (-51, -36, 46, 71), G, reserve=front('njh-sw3-h2')),
  it('njh-tenda-hobo', (-49.5, 60.0), (-51, -36, 58, 64), G),
  keep('njh-atm-14', GS, grid=0.25), keep('njh-atm-04', GS, grid=0.25), keep('njh-atm-05', GS, r=4, grid=0.25),
  keep('njh-atm-08', GS, grid=0.25), keep('njh-atm-09', GS, grid=0.25),
@@ -270,16 +269,18 @@ REGIONS.append(('south', [
  keep('njh-sw2-h4', reserve=front('njh-sw2-h4')), keep('njh-sw3-h1', reserve=front('njh-sw3-h1')),
  keep('njh-se3-h3', reserve=front('njh-se3-h3')), keep('njh-se3-h5', reserve=front('njh-se3-h5')),
  keep('ref-infill-extra-169', reserve=front('ref-infill-extra-169')), keep('njh-se1-h4', reserve=front('njh-se1-h4')),
+ it('njh-sw3-h2', (-44.0, 68.5), (-51, 36, 46, 71), G, reserve=front('njh-sw3-h2')),
 ]))
 # ---------------------------------------------------------------- trees last (yards / open grass, never on roofs)
 TR = (-51, 39, 21, 71)
 # life NPCs bound to buildings outside the layout regions (positions from tools/njh-visual-bounds-check.cjs)
 W.npcs.append((-49.3, 48.7))  # npc_hansip at Pos Hansip Kali
+W.npcs += [(-25.8, 42.2), (-12.8, 41.2), (-15.8, 41.2), (-29.5, 41.5), (-13.5, 41.5), (-16.5, 41.5)]  # ogah/silver/parkir life + quest NPCs on the z41 sidewalk
 REGIONS.append(('trees', [
+ it('jakarta-green-v5-22255', (1.5, 49.0), TR, G),
  it('jakarta-green-v5-22589', (-46.0, 62.0), TR, G),
  it('jakarta-green-v5-22413', (-45.5, 48.0), TR, G),
  it('jakarta-green-v5-22445', (-26.0, 49.5), TR, G),
- it('jakarta-green-v5-22255', (1.5, 49.0), TR, G),
  it('jakarta-green-v5-22586', (-3.0, 67.0), TR, G),
  it('jakarta-green-v5-22585', (-2.5, 70.0), TR, G),
  it('jakarta-green-v5-22588', (10.0, 70.0), TR, G),
@@ -337,6 +338,7 @@ plan['add'] = [a for a in ADD if (a['x'], a['z']) != (0.0, 0.0)]
 missing = [a['id'] for a in ADD if (a['x'], a['z']) == (0.0, 0.0)]
 if missing: print('NOT PLACED (left out):', missing)
 plan['npcs'] = W.npcs
+plan['all_add'] = ADD
 if STUCK: print('STUCK at base spot:', STUCK)
 json.dump(plan, open(sys.argv[1], 'w'), indent=1)
 print('plan:', {k: len(v) for k, v in plan.items()})

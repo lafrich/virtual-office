@@ -55,7 +55,7 @@
    "interiorTemplate": "njh_kos_ichsan",
    "homeSpawn": [
     -26.25,
-    71.55
+    71.3
    ],
    "partnerPlayer": "t_noor",
    "lobbyDoorId": "njh_door_kos_cove_lobby",
@@ -69,7 +69,7 @@
    "interiorTemplate": "njh_kos_noor",
    "homeSpawn": [
     -26.25,
-    71.55
+    71.3
    ],
    "partnerPlayer": "t_ichsan",
    "lobbyDoorId": "njh_door_kos_cove_lobby",
@@ -480,21 +480,21 @@
    "facing": "sw",
    "doorPoint": [
     -26.25,
-    71.05
+    70.8
    ],
    "useTile": [
     -27.0,
-    71.05
+    70.8
    ],
    "usePoint": [
     -26.25,
-    71.55
+    71.3
    ],
    "footprintRect": [
     -29.0,
     -23.5,
-    66.45,
-    71.05
+    66.2,
+    70.8
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null
@@ -634,21 +634,21 @@
    "facing": "sw",
    "doorPoint": [
     -20.5,
-    38.0
+    37.5
    ],
    "useTile": [
     -20.5,
-    38.0
+    37.5
    ],
    "usePoint": [
     -20.5,
-    38.5
+    38.0
    ],
    "footprintRect": [
     -21.125,
     -19.875,
-    37.0,
-    38.0
+    36.5,
+    37.5
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -666,21 +666,21 @@
    "facing": "sw",
    "doorPoint": [
     -22.5,
-    31.0
+    30.5
    ],
    "useTile": [
     -22.5,
-    31.0
+    30.5
    ],
    "usePoint": [
     -22.5,
-    31.5
+    31.0
    ],
    "footprintRect": [
     -23.125,
     -21.875,
-    30.0,
-    31.0
+    29.5,
+    30.5
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null,
@@ -1822,7 +1822,7 @@
    "source": "/workspace/lfb-quality-guide/demo/bangunan-tenda/br-warung-pecel-lele.json",
    "minCorner": {
     "c": -22.5,
-    "r": 36.0
+    "r": 35.5
    },
    "footprintRotated": [
     4,
@@ -1839,7 +1839,7 @@
    "source": "/workspace/lfb-quality-guide/demo/bangunan-tenda/br-lapak-sate-madura.json",
    "minCorner": {
     "c": -24.5,
-    "r": 29.0
+    "r": 28.5
    },
    "footprintRotated": [
     4,

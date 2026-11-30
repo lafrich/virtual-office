@@ -17,6 +17,18 @@ def _fixture():
             k = (m['asset'], int(b.get('rotation', 0) or 0), round(float(b.get('scale', 1) or 1), 3))
             cells = set((i, j) for j, runs in m['rows'] for a, bb in runs for i in range(a, bb+1))
             if cells and (k not in _fx or len(cells) > len(_fx[k])): _fx[k] = cells
+        # renderer-exported masks of the current working map (all new assets drawn once) win over the fixture
+        import os
+        for rp, cp in ((os.environ.get('NJH_STAGE_MASKS'), os.environ.get('NJH_STAGE_CITY')), (os.environ.get('NJH_REAL_MASKS'), None)):
+          if rp and os.path.exists(rp):
+            os.environ['NJH_REAL_MASKS_CITY'] = cp or ''
+            cur = {o['id']: o for o in json.loads(open(os.environ.get('NJH_REAL_MASKS_CITY') or CITY).read())['record']['document']['objects']}
+            for m in json.loads(open(rp).read())['objects']:
+                b = cur.get(m['id'])
+                if not b or b.get('asset') != m['asset']: continue
+                k = (m['asset'], int(b.get('rotation', 0) or 0), round(float(b.get('scale', 1) or 1), 3))
+                cells = set((i, j) for j, runs in m['rows'] for a, bb in runs for i in range(a, bb+1))
+                if cells: _fx[k] = cells
     return _fx
 _png = {}
 def png_cells(asset, rot, scale):
