@@ -157,7 +157,7 @@
             {
               "c": -6,
               "r": 14,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -192,7 +192,7 @@
             {
               "c": 19,
               "r": 14,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -487,7 +487,7 @@
             {
               "c": -6,
               "r": 15,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -612,7 +612,7 @@
             {
               "c": 19,
               "r": 15,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -2997,7 +2997,7 @@
             {
               "c": -6,
               "r": 20,
-              "type": "road"
+              "type": "drain"
             },
             {
               "c": -5,
@@ -3122,7 +3122,7 @@
             {
               "c": 19,
               "r": 20,
-              "type": "road"
+              "type": "drain"
             },
             {
               "c": 20,
@@ -3442,7 +3442,7 @@
             {
               "c": -6,
               "r": 21,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -3567,7 +3567,7 @@
             {
               "c": 19,
               "r": 21,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -3792,7 +3792,7 @@
             {
               "c": -6,
               "r": 22,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -3917,7 +3917,7 @@
             {
               "c": 19,
               "r": 22,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -4142,7 +4142,7 @@
             {
               "c": -6,
               "r": 23,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -4267,7 +4267,7 @@
             {
               "c": 19,
               "r": 23,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -4492,7 +4492,7 @@
             {
               "c": -6,
               "r": 24,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -4617,7 +4617,7 @@
             {
               "c": 19,
               "r": 24,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -4907,7 +4907,7 @@
             {
               "c": -6,
               "r": 25,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -5032,7 +5032,7 @@
             {
               "c": 19,
               "r": 25,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -5322,7 +5322,7 @@
             {
               "c": -6,
               "r": 26,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -5447,7 +5447,7 @@
             {
               "c": 19,
               "r": 26,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -5672,7 +5672,7 @@
             {
               "c": -6,
               "r": 27,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -5797,7 +5797,7 @@
             {
               "c": 19,
               "r": 27,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -6022,7 +6022,7 @@
             {
               "c": -6,
               "r": 28,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -6147,7 +6147,7 @@
             {
               "c": 19,
               "r": 28,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -6372,7 +6372,7 @@
             {
               "c": -6,
               "r": 29,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -6497,7 +6497,7 @@
             {
               "c": 19,
               "r": 29,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -6722,7 +6722,7 @@
             {
               "c": -6,
               "r": 30,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -6847,7 +6847,7 @@
             {
               "c": 19,
               "r": 30,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -7072,7 +7072,7 @@
             {
               "c": -6,
               "r": 31,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -7197,7 +7197,7 @@
             {
               "c": 19,
               "r": 31,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -7487,7 +7487,7 @@
             {
               "c": -6,
               "r": 32,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -7612,7 +7612,7 @@
             {
               "c": 19,
               "r": 32,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -7902,7 +7902,7 @@
             {
               "c": -6,
               "r": 33,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -8027,7 +8027,7 @@
             {
               "c": 19,
               "r": 33,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -8252,7 +8252,7 @@
             {
               "c": -6,
               "r": 34,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -8377,7 +8377,7 @@
             {
               "c": 19,
               "r": 34,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -8602,7 +8602,7 @@
             {
               "c": -6,
               "r": 35,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -8727,7 +8727,7 @@
             {
               "c": 19,
               "r": 35,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -8952,7 +8952,7 @@
             {
               "c": -6,
               "r": 36,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -9077,7 +9077,7 @@
             {
               "c": 19,
               "r": 36,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -9302,7 +9302,7 @@
             {
               "c": -6,
               "r": 37,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -9427,7 +9427,7 @@
             {
               "c": 19,
               "r": 37,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -9652,7 +9652,7 @@
             {
               "c": -6,
               "r": 38,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -9777,7 +9777,7 @@
             {
               "c": 19,
               "r": 38,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -10002,7 +10002,7 @@
             {
               "c": -6,
               "r": 39,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -10127,7 +10127,7 @@
             {
               "c": 19,
               "r": 39,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 39,
@@ -10262,7 +10262,7 @@
             {
               "c": -6,
               "r": 40,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -10297,7 +10297,7 @@
             {
               "c": 19,
               "r": 40,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -10592,7 +10592,7 @@
             {
               "c": -6,
               "r": 41,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -10717,7 +10717,7 @@
             {
               "c": 19,
               "r": 41,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -13142,7 +13142,7 @@
             {
               "c": -6,
               "r": 46,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -13267,7 +13267,7 @@
             {
               "c": 19,
               "r": 46,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -13587,7 +13587,7 @@
             {
               "c": -6,
               "r": 47,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -13712,7 +13712,7 @@
             {
               "c": 19,
               "r": 47,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -13952,7 +13952,7 @@
             {
               "c": -6,
               "r": 48,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -13997,7 +13997,7 @@
             {
               "c": 19,
               "r": 48,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -14157,7 +14157,7 @@
             {
               "c": -6,
               "r": 49,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -14202,7 +14202,7 @@
             {
               "c": 19,
               "r": 49,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -14362,7 +14362,7 @@
             {
               "c": -6,
               "r": 50,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -14407,7 +14407,7 @@
             {
               "c": 19,
               "r": 50,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -14632,7 +14632,7 @@
             {
               "c": -6,
               "r": 51,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -14677,7 +14677,7 @@
             {
               "c": 19,
               "r": 51,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -14982,7 +14982,7 @@
             {
               "c": -6,
               "r": 52,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -15107,7 +15107,7 @@
             {
               "c": 19,
               "r": 52,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -15427,7 +15427,7 @@
             {
               "c": -6,
               "r": 53,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -15552,7 +15552,7 @@
             {
               "c": 19,
               "r": 53,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -15792,7 +15792,7 @@
             {
               "c": -6,
               "r": 54,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -15837,7 +15837,7 @@
             {
               "c": 19,
               "r": 54,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -15997,7 +15997,7 @@
             {
               "c": -6,
               "r": 55,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -16042,7 +16042,7 @@
             {
               "c": 19,
               "r": 55,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -16202,7 +16202,7 @@
             {
               "c": -6,
               "r": 56,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -16247,7 +16247,7 @@
             {
               "c": 19,
               "r": 56,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -16472,7 +16472,7 @@
             {
               "c": -6,
               "r": 57,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -16517,7 +16517,7 @@
             {
               "c": 19,
               "r": 57,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -16822,7 +16822,7 @@
             {
               "c": -6,
               "r": 58,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -16947,7 +16947,7 @@
             {
               "c": 19,
               "r": 58,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -17267,7 +17267,7 @@
             {
               "c": -6,
               "r": 59,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -17392,7 +17392,7 @@
             {
               "c": 19,
               "r": 59,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -17632,7 +17632,7 @@
             {
               "c": -6,
               "r": 60,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -17677,7 +17677,7 @@
             {
               "c": 19,
               "r": 60,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -17837,7 +17837,7 @@
             {
               "c": -6,
               "r": 61,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -17882,7 +17882,7 @@
             {
               "c": 19,
               "r": 61,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -18042,7 +18042,7 @@
             {
               "c": -6,
               "r": 62,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -18087,7 +18087,7 @@
             {
               "c": 19,
               "r": 62,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -18312,7 +18312,7 @@
             {
               "c": -6,
               "r": 63,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -18357,7 +18357,7 @@
             {
               "c": 19,
               "r": 63,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -18662,7 +18662,7 @@
             {
               "c": -6,
               "r": 64,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -18787,7 +18787,7 @@
             {
               "c": 19,
               "r": 64,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -19107,7 +19107,7 @@
             {
               "c": -6,
               "r": 65,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -19232,7 +19232,7 @@
             {
               "c": 19,
               "r": 65,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -19472,7 +19472,7 @@
             {
               "c": -6,
               "r": 66,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -19517,7 +19517,7 @@
             {
               "c": 19,
               "r": 66,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -19677,7 +19677,7 @@
             {
               "c": -6,
               "r": 67,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -19722,7 +19722,7 @@
             {
               "c": 19,
               "r": 67,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -19882,7 +19882,7 @@
             {
               "c": -6,
               "r": 68,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -19927,7 +19927,7 @@
             {
               "c": 19,
               "r": 68,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -20087,7 +20087,7 @@
             {
               "c": -6,
               "r": 69,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -20132,7 +20132,7 @@
             {
               "c": 19,
               "r": 69,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -20292,7 +20292,7 @@
             {
               "c": -6,
               "r": 70,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -20337,7 +20337,7 @@
             {
               "c": 19,
               "r": 70,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -20642,7 +20642,7 @@
             {
               "c": -6,
               "r": 71,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": -5,
@@ -20767,7 +20767,7 @@
             {
               "c": 19,
               "r": 71,
-              "type": "road"
+              "type": "sidewalk"
             },
             {
               "c": 20,
@@ -23117,7 +23117,7 @@
             {
               "c": -6,
               "r": 76,
-              "type": "road"
+              "type": "drain"
             },
             {
               "c": -5,
@@ -23242,7 +23242,7 @@
             {
               "c": 19,
               "r": 76,
-              "type": "road"
+              "type": "drain"
             },
             {
               "c": 20,
@@ -23372,7 +23372,7 @@
           ]
         },
         "unbounded": false,
-        "worldBoundsNote": "Offline APK 0.1.2: map extended east by two blocks (c -6..44: Pasar Timur + Kampung Timur, roads c 15..18 and 40..43). Players/NPCs stay inside minX=-57,maxX=45,minZ=14,maxZ=77.",
+        "worldBoundsNote": "Offline APK 0.1.2: map extended east by two blocks (c -5..44: Pasar Timur + Kampung Timur, roads c 15..18 and 40..43). Players/NPCs stay inside minX=-57,maxX=45,minZ=14,maxZ=77.",
         "preset": "jakarta-city-central-v5",
         "landmarks": {
           "njhSimpang": {
@@ -23431,7 +23431,7 @@
           "notes": "Function-first hobo tent for Semesta Life Play (pattern /tenda|hobo.?tent/). Reuses the existing pasar tenda asset as a stand-in; aesthetics later. Collision off so the Kali inspection path stays clear.",
           "asset": "pipeline:id200_pasar_tenda_biru_pasar",
           "x": -50.0,
-          "z": 60.0,
+          "z": 62.5,
           "rotation": 0,
           "width": 3.36,
           "height": 3.8,
@@ -23484,7 +23484,7 @@
           "notes": "",
           "asset": "pipeline:rumah_kampung_a",
           "x": -48.5,
-          "z": 23.4,
+          "z": 22.9,
           "rotation": 0,
           "width": 4.53,
           "height": 4.526,
@@ -23510,7 +23510,7 @@
           "notes": "",
           "asset": "pipeline:rumah_kampung_b",
           "x": -48.0,
-          "z": 30.4,
+          "z": 29.4,
           "rotation": 0,
           "width": 4.53,
           "height": 4.526,
@@ -23535,8 +23535,8 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_e",
-          "x": 30.0,
-          "z": 23.0,
+          "x": 28.0,
+          "z": 23.5,
           "rotation": 0,
           "width": 4.44,
           "height": 4.44,
@@ -23561,7 +23561,7 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_d",
-          "x": -43.0,
+          "x": -39.0,
           "z": 22.9,
           "rotation": 0,
           "width": 5.08,
@@ -23587,8 +23587,8 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_c",
-          "x": 35.5,
-          "z": 23.0,
+          "x": 33.5,
+          "z": 23.5,
           "rotation": 0,
           "width": 4.64,
           "height": 6.24,
@@ -23613,8 +23613,8 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_a",
-          "x": 21.5,
-          "z": 29.0,
+          "x": 22.0,
+          "z": 31.5,
           "rotation": 0,
           "width": 4.53,
           "height": 4.526,
@@ -23639,8 +23639,8 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_b",
-          "x": 29.5,
-          "z": 32.0,
+          "x": 28.5,
+          "z": 31.0,
           "rotation": 0,
           "width": 4.53,
           "height": 4.526,
@@ -23678,8 +23678,8 @@
           "id": "ref-north-row-a",
           "name": "Pos Hansip Kali",
           "type": "sprite",
-          "x": -42.5,
-          "z": 48.5,
+          "x": -48.0,
+          "z": 48.0,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -23712,7 +23712,7 @@
           "name": "Laundry Kiloan",
           "type": "sprite",
           "x": -48.5,
-          "z": 37.0,
+          "z": 38.0,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -23809,7 +23809,7 @@
           "name": "Rumah warga 09",
           "type": "sprite",
           "x": 37.5,
-          "z": 33.5,
+          "z": 33.0,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -23854,8 +23854,8 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_b",
-          "x": 22.0,
-          "z": 35.5,
+          "x": 21.5,
+          "z": 37.0,
           "rotation": 0,
           "width": 4.53,
           "height": 4.526,
@@ -23880,7 +23880,7 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_e",
-          "x": 29.5,
+          "x": 28.5,
           "z": 39.0,
           "rotation": 0,
           "width": 4.44,
@@ -23894,7 +23894,7 @@
           "name": "Warung Kopi Pojok Gang",
           "type": "sprite",
           "x": -38.5,
-          "z": 48.5,
+          "z": 49.5,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -23940,8 +23940,8 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_a",
-          "x": 36.5,
-          "z": 39.0,
+          "x": 33.5,
+          "z": 38.5,
           "rotation": 0,
           "width": 4.53,
           "height": 4.526,
@@ -23953,7 +23953,7 @@
           "id": "ref-gas-station",
           "name": "Rumah Ichsan",
           "type": "sprite",
-          "x": -45.0,
+          "x": -48.0,
           "z": 55.4,
           "y": 0,
           "rotation": 0,
@@ -24001,7 +24001,7 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_d",
-          "x": -39.0,
+          "x": -39.5,
           "z": 54.9,
           "rotation": 0,
           "width": 5.08,
@@ -24027,7 +24027,7 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_e",
-          "x": 4.0,
+          "x": -2.0,
           "z": 50.0,
           "rotation": 0,
           "width": 4.44,
@@ -24053,7 +24053,7 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_c",
-          "x": 9.5,
+          "x": 6.0,
           "z": 50.0,
           "rotation": 0,
           "width": 4.64,
@@ -24105,8 +24105,8 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_b",
-          "x": 30.5,
-          "z": 56.0,
+          "x": 22.5,
+          "z": 50.0,
           "rotation": 0,
           "width": 4.53,
           "height": 4.526,
@@ -24132,7 +24132,7 @@
           "notes": "",
           "asset": "pipeline:rumah_kampung_d",
           "x": 23.0,
-          "z": 23.5,
+          "z": 24.5,
           "rotation": 0,
           "width": 5.08,
           "height": 4.76,
@@ -24189,7 +24189,7 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:id200_publik_toilet_umum_kampung",
-          "x": -39.5,
+          "x": -40.0,
           "z": 69.15,
           "rotation": 0,
           "width": 5.2,
@@ -24235,7 +24235,7 @@
           "id": "ref-infill-extra-135",
           "name": "Rumah warga 20",
           "type": "sprite",
-          "x": -24.0,
+          "x": -27.5,
           "z": 49.9,
           "y": 0,
           "rotation": 0,
@@ -24281,8 +24281,8 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_b",
-          "x": -15.5,
-          "z": 50.4,
+          "x": -21.5,
+          "z": 49.9,
           "rotation": 0,
           "width": 4.53,
           "height": 4.526,
@@ -24307,7 +24307,7 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_a",
-          "x": -25.5,
+          "x": -25.0,
           "z": 62.4,
           "rotation": 0,
           "width": 4.53,
@@ -24333,7 +24333,7 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_e",
-          "x": -15.5,
+          "x": -16.0,
           "z": 56.4,
           "rotation": 0,
           "width": 4.44,
@@ -24346,8 +24346,8 @@
           "id": "ref-infill-extra-137",
           "name": "Rumah warga 24",
           "type": "sprite",
-          "x": -2.0,
-          "z": 50.0,
+          "x": -15.5,
+          "z": 49.9,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -24379,8 +24379,8 @@
           "id": "ref-infill-extra-136",
           "name": "Pos Ronda Lapangan",
           "type": "sprite",
-          "x": -22.0,
-          "z": 55.5,
+          "x": -20.5,
+          "z": 56.0,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -24425,8 +24425,8 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_e",
-          "x": 24.5,
-          "z": 56.0,
+          "x": 28.5,
+          "z": 50.0,
           "rotation": 0,
           "width": 4.44,
           "height": 4.44,
@@ -24451,7 +24451,7 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_c",
-          "x": 31.5,
+          "x": 34.0,
           "z": 50.0,
           "rotation": 0,
           "width": 4.64,
@@ -24477,7 +24477,7 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_a",
-          "x": -2.5,
+          "x": -2.0,
           "z": 56.0,
           "rotation": 0,
           "width": 4.53,
@@ -24503,8 +24503,8 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:rumah_kampung_b",
-          "x": -15.5,
-          "z": 62.4,
+          "x": 25.5,
+          "z": 62.0,
           "rotation": 0,
           "width": 4.53,
           "height": 4.526,
@@ -24530,7 +24530,7 @@
           "notes": "",
           "asset": "pipeline:rumah_kampung_c",
           "x": -2.0,
-          "z": 68.0,
+          "z": 62.0,
           "rotation": 0,
           "width": 4.64,
           "height": 6.24,
@@ -24604,7 +24604,7 @@
           "id": "jakarta-v3-13541",
           "name": "Koperasi simpan pinjam · Jakarta",
           "type": "sprite",
-          "x": -17.0,
+          "x": -16.0,
           "z": 68.15,
           "y": 0,
           "rotation": 0,
@@ -24638,7 +24638,7 @@
           "asset": "object:njh_minimarket",
           "name": "NJH Mart (Minimarket)",
           "label": "NJH Mart · Minimarket",
-          "x": -27.0,
+          "x": -27.5,
           "z": 57.0,
           "y": 0,
           "rotation": 0,
@@ -24690,8 +24690,8 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:toko_loak",
-          "x": -27,
-          "z": 23.75,
+          "x": -28.0,
+          "z": 23.25,
           "rotation": 0,
           "width": 5.47,
           "height": 4.936,
@@ -24716,7 +24716,7 @@
           "blocking": "auto",
           "notes": "",
           "asset": "pipeline:lapak_barang_bekas",
-          "x": -20.5,
+          "x": -19.5,
           "z": 26.75,
           "rotation": 0,
           "width": 2.55,
@@ -24758,8 +24758,8 @@
           "id": "jakarta-v3-5046",
           "name": "Lapak sayur segar · Jakarta",
           "type": "sprite",
-          "x": -28.0,
-          "z": 29.4,
+          "x": -26.5,
+          "z": 30.9,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -24789,8 +24789,8 @@
           "id": "jakarta-v3-13369",
           "name": "Lapak buah lokal · Jakarta",
           "type": "sprite",
-          "x": -20.5,
-          "z": 31.4,
+          "x": -21.5,
+          "z": 30.9,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -24882,8 +24882,8 @@
           "id": "jakarta-v3-20110",
           "name": "Lapak ikan basah · Jakarta",
           "type": "sprite",
-          "x": -1.5,
-          "z": 23.0,
+          "x": 12.5,
+          "z": 36.5,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -24913,8 +24913,8 @@
           "id": "jakarta-v3-20125",
           "name": "Lapak bumbu dapur · Jakarta",
           "type": "sprite",
-          "x": -3.5,
-          "z": 25.5,
+          "x": -2.0,
+          "z": 28.0,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -24944,8 +24944,8 @@
           "id": "jakarta-v3-18928",
           "name": "Lapak ayam potong · Jakarta",
           "type": "sprite",
-          "x": 2.5,
-          "z": 34.5,
+          "x": 6.5,
+          "z": 39.0,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -24990,8 +24990,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:id200_pasar_tenda_biru_pasar",
-          "x": -1.0,
-          "z": 36.0,
+          "x": -3.0,
+          "z": 37.0,
           "rotation": 0,
           "width": 3.36,
           "height": 3.8,
@@ -25003,8 +25003,8 @@
           "id": "ref-hospital",
           "name": "Pos Ronda Pasar",
           "type": "sprite",
-          "x": -12.0,
-          "z": 37.5,
+          "x": -12.5,
+          "z": 38.5,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -25336,7 +25336,7 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:id200_rumah_jemuran_pakaian_warga",
-          "x": -49.85,
+          "x": -50.35,
           "z": 14.899999999999999,
           "rotation": 0,
           "width": 2.84,
@@ -25362,8 +25362,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:id200_rumah_jemuran_pakaian_warga",
-          "x": -49.95,
-          "z": 18.9,
+          "x": -48.95,
+          "z": 31.9,
           "rotation": 0,
           "width": 2.84,
           "height": 3.2,
@@ -25388,8 +25388,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:id200_rumah_jemuran_pakaian_warga",
-          "x": -48.35,
-          "z": 48.95,
+          "x": -50.35,
+          "z": 25.450000000000003,
           "rotation": 0,
           "width": 2.84,
           "height": 3.2,
@@ -25414,8 +25414,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:id200_rumah_jemuran_pakaian_warga",
-          "x": -50.85,
-          "z": 40.95,
+          "x": -42.85,
+          "z": 47.95,
           "rotation": 0,
           "width": 2.84,
           "height": 3.2,
@@ -25441,7 +25441,7 @@
           "notes": "",
           "asset": "pipeline:id200_rumah_jemuran_pakaian_warga",
           "x": -39.45,
-          "z": 61.5,
+          "z": 61.0,
           "rotation": 0,
           "width": 2.84,
           "height": 3.2,
@@ -25466,8 +25466,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:id200_rumah_jemuran_pakaian_warga",
-          "x": -48.45,
-          "z": 63.5,
+          "x": -42.45,
+          "z": 62.0,
           "rotation": 0,
           "width": 2.84,
           "height": 3.2,
@@ -25492,8 +25492,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:id200_rumah_toren_air_rumah",
-          "x": -50.65,
-          "z": 26.15,
+          "x": -50.15,
+          "z": 41.65,
           "rotation": 0,
           "width": 2.84,
           "height": 3.04,
@@ -25518,7 +25518,7 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:id200_rumah_kandang_ayam_pekarangan",
-          "x": -36.35,
+          "x": -36.85,
           "z": 66.55,
           "rotation": 0,
           "width": 2.84,
@@ -25544,8 +25544,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:pot_tanaman",
-          "x": -41.5,
-          "z": 62.0,
+          "x": -38.0,
+          "z": 63.0,
           "rotation": 0,
           "width": 0.56,
           "height": 0.96,
@@ -25570,8 +25570,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:pot_tanaman",
-          "x": -40.5,
-          "z": 57.5,
+          "x": -48.0,
+          "z": 64.5,
           "rotation": 0,
           "width": 0.56,
           "height": 0.96,
@@ -25596,8 +25596,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:pot_tanaman",
-          "x": -19.5,
-          "z": 50.0,
+          "x": -22.5,
+          "z": 52.5,
           "rotation": 0,
           "width": 0.56,
           "height": 0.96,
@@ -25622,8 +25622,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:pot_tanaman",
-          "x": -37.5,
-          "z": 35.0,
+          "x": -42.0,
+          "z": 14.5,
           "rotation": 0,
           "width": 0.56,
           "height": 0.96,
@@ -25648,8 +25648,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:id200_jalan_tiang_kabel_listrik",
-          "x": -37.35,
-          "z": 24.45,
+          "x": -40.85,
+          "z": 25.45,
           "rotation": 0,
           "width": 2.84,
           "height": 3.28,
@@ -25674,8 +25674,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:id200_jalan_tiang_kabel_listrik",
-          "x": -40.85,
-          "z": 63.95,
+          "x": -43.85,
+          "z": 54.95,
           "rotation": 0,
           "width": 2.84,
           "height": 3.28,
@@ -25700,8 +25700,8 @@
           "blocking": "no",
           "notes": "Nudged off the NJH Mart lot (preview/njh-step2-minimarket) onto sidewalk r=58, east of the door use tile.",
           "asset": "pipeline:id200_jalan_tiang_kabel_listrik",
-          "x": -16.0,
-          "z": 65.0,
+          "x": -22,
+          "z": 58.5,
           "rotation": 0,
           "width": 2.84,
           "height": 3.28,
@@ -25728,8 +25728,8 @@
           "blocking": "yes",
           "notes": "Nudged east off the NJH Mart lot (preview/njh-step2-minimarket); keeps the live catalog scale/collision fix (blocking yes).",
           "asset": "pipeline:bangku_taman",
-          "x": -18.5,
-          "z": 57.4,
+          "x": -23.0,
+          "z": 56.4,
           "rotation": 0,
           "width": 1.591,
           "height": 1.888,
@@ -25754,8 +25754,8 @@
           "blocking": "no",
           "notes": "Nudged south-east off the NJH Mart lot (preview/njh-step2-minimarket) onto leftover grass / the south lot edge.",
           "asset": "pipeline:id200_rumah_papan_pengumuman_rt_rw",
-          "x": -20.7,
-          "z": 61.0,
+          "x": -13.7,
+          "z": 63.0,
           "rotation": 0,
           "width": 2.84,
           "height": 3.28,
@@ -25780,8 +25780,8 @@
           "blocking": "no",
           "notes": "",
           "asset": "pipeline:id200_budaya_rak_sandal_masjid",
-          "x": -22.35,
-          "z": 33.55,
+          "x": -21.85,
+          "z": 35.05,
           "rotation": 0,
           "width": 2.84,
           "height": 3.24,
@@ -26218,8 +26218,8 @@
         {
           "id": "njh-dermaga-mancing-anchor",
           "type": "marker",
-          "x": -51.0,
-          "z": 43.0,
+          "x": -51.5,
+          "z": 46,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -26245,8 +26245,8 @@
         {
           "id": "njh-lapak-silver-anchor",
           "type": "marker",
-          "x": -29.0,
-          "z": 38.5,
+          "x": -17.0,
+          "z": 39.5,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -26299,8 +26299,8 @@
         {
           "id": "njh-kotak-amal-anchor",
           "type": "marker",
-          "x": -21.5,
-          "z": 22.5,
+          "x": 6.0,
+          "z": 33.0,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -26327,7 +26327,7 @@
           "id": "njh-penanda-doa-anchor",
           "type": "marker",
           "x": -11.5,
-          "z": 23.5,
+          "z": 26.5,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -26354,7 +26354,7 @@
           "id": "njh-tenda-pecel-lele-anchor",
           "type": "marker",
           "x": -28.0,
-          "z": 34.5,
+          "z": 35.5,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -26381,7 +26381,7 @@
           "id": "njh-tenda-sate-madura-anchor",
           "type": "marker",
           "x": -20.5,
-          "z": 36.5,
+          "z": 38.0,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -26408,8 +26408,8 @@
           "id": "jakarta-v3-8252",
           "name": "Papan pengumuman RT RW · Jakarta",
           "type": "sprite",
-          "x": -16.010918111065433,
-          "z": 36.213671095804294,
+          "x": -16.510918111065433,
+          "z": 37.713671095804294,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -26440,7 +26440,7 @@
           "name": "Tong Sampah Jakarta · Jakarta",
           "type": "sprite",
           "x": -23.500000000000007,
-          "z": 22.8,
+          "z": 22.3,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -26467,8 +26467,8 @@
           "id": "jakarta-green-v5-22249",
           "name": "Trembesi / ki hujan (sedang) · Big Canopy",
           "type": "sprite",
-          "x": 39.0,
-          "z": 15.0,
+          "x": 37.5,
+          "z": 22.0,
           "y": 0,
           "rotation": 0,
           "scale": 2.44,
@@ -26496,7 +26496,7 @@
           "id": "jakarta-green-v5-22255",
           "name": "Asam jawa (sedang) · Big Canopy",
           "type": "sprite",
-          "x": 0.5,
+          "x": -5.0,
           "z": 15.0,
           "y": 0,
           "rotation": 0,
@@ -26525,7 +26525,7 @@
           "id": "jakarta-green-v5-22258",
           "name": "Asam jawa (besar, pohon utama) · Big Canopy",
           "type": "sprite",
-          "x": 8.0,
+          "x": -1.0,
           "z": 15.0,
           "y": 0,
           "rotation": 0,
@@ -26554,7 +26554,7 @@
           "id": "jakarta-green-v5-22413",
           "name": "Trembesi / ki hujan (sedang) · Big Canopy",
           "type": "sprite",
-          "x": -42.0,
+          "x": -36.5,
           "z": 15.0,
           "y": 0,
           "rotation": 0,
@@ -26583,8 +26583,8 @@
           "id": "jakarta-green-v5-22445",
           "name": "Ketapang kencana · Big Canopy",
           "type": "sprite",
-          "x": 22.0,
-          "z": 40.0,
+          "x": 37.5,
+          "z": 37.5,
           "y": 0,
           "rotation": 0,
           "scale": 1.5,
@@ -26612,8 +26612,8 @@
           "id": "jakarta-green-v5-22447",
           "name": "Trembesi / ki hujan (sedang) · Big Canopy",
           "type": "sprite",
-          "x": -1.0,
-          "z": 63.0,
+          "x": 11.0,
+          "z": 48.0,
           "y": 0,
           "rotation": 0,
           "scale": 1.5,
@@ -26641,8 +26641,8 @@
           "id": "jakarta-green-v5-22452",
           "name": "Beringin · Big Canopy",
           "type": "sprite",
-          "x": 37.0,
-          "z": 48.5,
+          "x": 38.0,
+          "z": 48.0,
           "y": 0,
           "rotation": 0,
           "scale": 1.2,
@@ -26670,8 +26670,8 @@
           "id": "jakarta-green-v5-22585",
           "name": "Beringin · Big Canopy",
           "type": "sprite",
-          "x": 21.0,
-          "z": 66.0,
+          "x": -2.0,
+          "z": 71.0,
           "y": 0,
           "rotation": 0,
           "scale": 2.21,
@@ -26699,8 +26699,8 @@
           "id": "jakarta-green-v5-22586",
           "name": "Angsana (sedang) · Big Canopy",
           "type": "sprite",
-          "x": -4.0,
-          "z": 71.0,
+          "x": -3.0,
+          "z": 66.5,
           "y": 0,
           "rotation": 0,
           "scale": 2.14,
@@ -26728,8 +26728,8 @@
           "id": "jakarta-green-v5-22588",
           "name": "Kiara payung · Big Canopy",
           "type": "sprite",
-          "x": 9.0,
-          "z": 69.0,
+          "x": 10.5,
+          "z": 71.0,
           "y": 0,
           "rotation": 0,
           "scale": 2.42,
@@ -26757,8 +26757,8 @@
           "id": "jakarta-green-v5-22589",
           "name": "Mahoni (besar) · Big Canopy",
           "type": "sprite",
-          "x": -46.0,
-          "z": 60.0,
+          "x": -46.5,
+          "z": 63.0,
           "y": 0,
           "rotation": 0,
           "scale": 2.34,
@@ -26786,8 +26786,8 @@
           "id": "jakarta-green-v5-22715",
           "name": "Pot Tanaman Trotoar · Dense Plant",
           "type": "sprite",
-          "x": -39.878566417121334,
-          "z": 15.352575107244776,
+          "x": -48.878566417121334,
+          "z": 16.352575107244775,
           "y": 0,
           "rotation": 0,
           "scale": 1.12,
@@ -26815,8 +26815,8 @@
           "id": "jakarta-green-v5-22716",
           "name": "Pot Tanaman Trotoar · Dense Plant",
           "type": "sprite",
-          "x": -37.10727960350924,
-          "z": 14.78600278135855,
+          "x": -44.10727960350924,
+          "z": 15.28600278135855,
           "y": 0,
           "rotation": 0,
           "scale": 0.97,
@@ -26844,7 +26844,7 @@
           "id": "jakarta-green-v5-22720",
           "name": "Pot Tanaman Trotoar · Dense Plant",
           "type": "sprite",
-          "x": -25.83547489885242,
+          "x": -15.835474898852421,
           "z": 15.012021682108754,
           "y": 0,
           "rotation": 0,
@@ -26873,7 +26873,7 @@
           "id": "jakarta-green-v5-22721",
           "name": "Pot Tanaman Trotoar · Dense Plant",
           "type": "sprite",
-          "x": -12.22395708039404,
+          "x": -28.22395708039404,
           "z": 14.708791114273483,
           "y": 0,
           "rotation": 0,
@@ -26902,8 +26902,8 @@
           "id": "jakarta-green-v5-22722",
           "name": "Pot Tanaman Trotoar · Dense Plant",
           "type": "sprite",
-          "x": -27.339975175308073,
-          "z": 15.189354331814686,
+          "x": -20.839975175308073,
+          "z": 14.689354331814686,
           "y": 0,
           "rotation": 0,
           "scale": 1.09,
@@ -26931,8 +26931,8 @@
           "id": "jakarta-green-v5-22740",
           "name": "Pot Tanaman Trotoar · Dense Plant",
           "type": "sprite",
-          "x": -3.895803903089849,
-          "z": 36.32624337675516,
+          "x": -23.39580390308985,
+          "z": 21.326243376755155,
           "y": 0,
           "rotation": 0,
           "scale": 0.96,
@@ -26960,8 +26960,8 @@
           "id": "jakarta-green-v5-22787",
           "name": "Pot tanaman depan rumah · Dense Plant",
           "type": "sprite",
-          "x": -16.693819379643546,
-          "z": 33.265132827823976,
+          "x": -18.193819379643546,
+          "z": 31.765132827823976,
           "y": 0,
           "rotation": 0,
           "scale": 0.94,
@@ -26989,8 +26989,8 @@
           "id": "jakarta-green-v5-22819",
           "name": "Pot Tanaman Trotoar · Dense Plant",
           "type": "sprite",
-          "x": -11.811660181498166,
-          "z": 39.904425769974466,
+          "x": -14.811660181498166,
+          "z": 40.404425769974466,
           "y": 0,
           "rotation": 0,
           "scale": 0.99,
@@ -27018,8 +27018,8 @@
           "id": "sprite-zhf6zq",
           "name": "Tong Sampah Jakarta",
           "type": "sprite",
-          "x": -24.6,
-          "z": 38.0,
+          "x": -23.6,
+          "z": 39.0,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -27044,8 +27044,8 @@
           "type": "sprite",
           "asset": "object:njh_dermaga_mancing",
           "name": "Dermaga mancing",
-          "x": -51.0,
-          "z": 43.0,
+          "x": -51.5,
+          "z": 46,
           "y": 0,
           "rotation": 270,
           "scale": 1,
@@ -27103,8 +27103,8 @@
           "type": "sprite",
           "asset": "object:njh_lapak_silver",
           "name": "Lapak Manusia Silver",
-          "x": -29.0,
-          "z": 38.5,
+          "x": -17.0,
+          "z": 39.5,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -27159,8 +27159,8 @@
           "type": "sprite",
           "asset": "object:njh_kotak_amal",
           "name": "Kotak amal",
-          "x": -21.5,
-          "z": 22.5,
+          "x": 6.0,
+          "z": 33.0,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -27188,7 +27188,7 @@
           "asset": "pipeline:id_mainkan_prayer_mat",
           "name": "Sajadah / tempat tenang",
           "x": -11.5,
-          "z": 23.5,
+          "z": 26.5,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -27218,7 +27218,7 @@
           "asset": "studio:br-warung-pecel-lele",
           "name": "Warung Pecel Lele (tenda)",
           "x": -28.0,
-          "z": 34.5,
+          "z": 35.5,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -27248,7 +27248,7 @@
           "asset": "studio:br-lapak-sate-madura",
           "name": "Lapak Sate Madura (tenda)",
           "x": -20.5,
-          "z": 36.5,
+          "z": 38.0,
           "y": 0,
           "rotation": 0,
           "scale": 1,
@@ -27291,8 +27291,8 @@
           "blocking": "auto",
           "notes": "Function-first siomay/batagor stall. Reuses pipeline:lapak_tas (no dedicated siomay asset in the catalog). Front/interaction side is +z (south), tile (-22.5, 38.5) left free.",
           "asset": "pipeline:id_mainkan_siomay_cart",
-          "x": -21.0,
-          "z": 40.0,
+          "x": -5.0,
+          "z": 22.5,
           "rotation": 0,
           "width": 2.232,
           "height": 3.674,
@@ -27319,7 +27319,7 @@
           "blocking": "no",
           "notes": "Mulung point (gang_utara). Function-first placement on sidewalk/plaza, paths left clear.",
           "asset": "pipeline:tong_sampah",
-          "x": -51.0,
+          "x": -44.5,
           "z": 24.0,
           "rotation": 0,
           "width": 2,
@@ -27403,8 +27403,8 @@
           "blocking": "no",
           "notes": "Mulung point (gang_selatan). Function-first placement on sidewalk/plaza, paths left clear.",
           "asset": "pipeline:tong_sampah",
-          "x": -48.0,
-          "z": 41.0,
+          "x": -41.5,
+          "z": 49.5,
           "rotation": 0,
           "width": 2,
           "height": 2.737,
@@ -27487,8 +27487,8 @@
           "blocking": "no",
           "notes": "Mulung point (gang_selatan). Function-first placement on sidewalk/plaza, paths left clear.",
           "asset": "pipeline:tong_sampah",
-          "x": -44.5,
-          "z": 59.0,
+          "x": -45.0,
+          "z": 62.5,
           "rotation": 0,
           "width": 2,
           "height": 2.737,
@@ -27571,8 +27571,8 @@
           "blocking": "no",
           "notes": "Mulung point (gang_timur). Function-first placement on sidewalk/plaza, paths left clear.",
           "asset": "pipeline:tong_sampah",
-          "x": -18.5,
-          "z": 62.5,
+          "x": -26.0,
+          "z": 54.0,
           "rotation": 0,
           "width": 2,
           "height": 2.737,
@@ -27711,8 +27711,8 @@
           "blocking": "no",
           "notes": "Mulung point (kali). Function-first placement on sidewalk/plaza, paths left clear.",
           "asset": "pipeline:tong_sampah",
-          "x": -45.5,
-          "z": 27.5,
+          "x": -45.0,
+          "z": 28.0,
           "rotation": 0,
           "width": 2,
           "height": 2.737,
@@ -27747,6 +27747,118 @@
           "name": "Botol bekas tepi Kali selatan",
           "subtype": "botol_plastik_hijau",
           "collision": false
+        },
+        {
+          "id": "vehicle-east-ojol",
+          "name": "Gojek / Ojol (Jl. Timur)",
+          "type": "vehicle",
+          "x": 16.5,
+          "z": 30.5,
+          "y": 0,
+          "rotation": 0,
+          "scale": 1,
+          "vehicleId": "gojek",
+          "visualOffset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "autoGround": true,
+          "motion": {
+            "mode": "road",
+            "direction": "auto",
+            "speed": 4,
+            "enabled": true,
+            "count": 5,
+            "idleAction": "idle"
+          },
+          "facing": "sw",
+          "collision": false,
+          "layer": "prop",
+          "subtype": "gojek",
+          "tags": [
+            "semesta",
+            "loop-preview",
+            "vehicle"
+          ],
+          "interactions": [],
+          "capacity": 1,
+          "entranceFacing": "",
+          "markerKind": "",
+          "blocking": "no",
+          "notes": "Auto-loop on painted road cells. Non-production preview."
+        },
+        {
+          "id": "vehicle-east-taxi",
+          "name": "Bluebird Taxi (Jl. Timur 2)",
+          "type": "vehicle",
+          "x": 41.5,
+          "z": 58.5,
+          "y": 0,
+          "rotation": 0,
+          "scale": 1,
+          "vehicleId": "taxi_bluebird",
+          "visualOffset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "autoGround": true,
+          "motion": {
+            "mode": "road",
+            "direction": "auto",
+            "speed": 4,
+            "enabled": true,
+            "count": 5,
+            "idleAction": "idle"
+          },
+          "facing": "sw",
+          "collision": false,
+          "layer": "prop",
+          "subtype": "taxi_bluebird",
+          "tags": [
+            "semesta",
+            "loop-preview",
+            "vehicle"
+          ],
+          "interactions": [],
+          "capacity": 1,
+          "entranceFacing": "",
+          "markerKind": "",
+          "blocking": "no",
+          "notes": "Auto-loop on painted road cells. Non-production preview."
+        },
+        {
+          "id": "njh-walker-east",
+          "type": "pedestrian",
+          "x": 19.5,
+          "z": 33.5,
+          "y": 0,
+          "rotation": 0,
+          "scale": 1,
+          "facing": "sw",
+          "layer": "character",
+          "tags": [
+            "njh-draft1"
+          ],
+          "interactions": [],
+          "capacity": 1,
+          "entranceFacing": "",
+          "markerKind": "",
+          "blocking": "no",
+          "notes": "",
+          "collision": false,
+          "profile": "native_mhs_m2",
+          "name": "Walker / Jl. Timur",
+          "subtype": "walker",
+          "motion": {
+            "mode": "sidewalk",
+            "direction": "auto",
+            "speed": 1.4,
+            "enabled": true,
+            "count": 5,
+            "idleAction": "idle"
+          }
         }
       ]
     },

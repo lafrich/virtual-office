@@ -23,17 +23,14 @@ SHIFT=25
 if EXPAND and mp['worldBounds']['maxX']<=-5:
     new={}
     for (c,r),t in list(cells.items()):
-        if -31<=c<=-7:
+        if -30<=c<=-6:
             if t!='plaza' or 20<=r<=40: new[(c+SHIFT,r)]=t        # block 1 east (+ its road): Pasar Timur plaza kept
             if t!='plaza': new[(c+2*SHIFT,r)]=t                   # block 2 east (+ road): kampung, no plaza
-    for r in range(14,77):
-        t=cells.get((-6,r))
-        if t: new[(44,r)]=t                         # outer sidewalk column
     for (c,r),t in new.items(): cells[(c,r)]=t
     mp['terrain']['cells']=[{'c':c,'r':r,'type':t} for (c,r),t in sorted(cells.items(),key=lambda k:(k[0][1],k[0][0]))]
     mp['worldBounds']={'minX':-57,'maxX':45,'minZ':14,'maxZ':77}
     mp['presetBounds']=dict(mp['worldBounds'])
-    mp['worldBoundsNote']='Offline APK 0.1.2: map extended east by two blocks (c -6..44: Pasar Timur + Kampung Timur, roads c 15..18 and 40..43). Players/NPCs stay inside minX=-57,maxX=45,minZ=14,maxZ=77.'
+    mp['worldBoundsNote']='Offline APK 0.1.2: map extended east by two blocks (c -5..44: Pasar Timur + Kampung Timur, roads c 15..18 and 40..43). Players/NPCs stay inside minX=-57,maxX=45,minZ=14,maxZ=77.'
     meta['bounds']={'minC':-57,'maxC':44,'minR':14,'maxR':76}
 WB=mp['worldBounds']
 def ttype(c,r): return cells.get((c,r),'grass')
