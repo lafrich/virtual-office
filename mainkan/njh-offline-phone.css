@@ -59,9 +59,10 @@ body.njh-offline.njh-play #desktop{background:#000!important}
  body.njh-offline:has(#characterScreen:not([hidden])) .window>.titlebar,
  body.njh-offline:has(#characterScreen:not([hidden])) .window>.menubar,
  body.njh-offline:has(#characterScreen:not([hidden])) .window>.statusbar{display:none!important}
- body.njh-offline:has(#characterScreen:not([hidden])) .window{top:0!important;margin:0!important;height:100dvh!important;max-height:100dvh!important}
+ body.njh-offline:has(#characterScreen:not([hidden])) .window{position:fixed!important;inset:0!important;transform:none!important;margin:0!important;width:100vw!important;max-width:none!important;height:100dvh!important;max-height:100dvh!important}
  body.njh-offline #classicCreator.cc-paint{grid-template-columns:1fr!important;grid-template-rows:1fr!important;grid-template-areas:"form"!important}
  body.njh-offline #classicCreator .cc-menu,body.njh-offline #classicCreator .cc-toolbox,body.njh-offline #classicCreator .cc-canvas-frame,
  body.njh-offline #classicCreator .cc-palette,body.njh-offline #classicCreator .cc-statusbar{display:none!important}
- body.njh-offline #classicCreator .cc-bottom-form{align-content:flex-start;align-items:flex-start;padding:4px 6px;overflow:auto}
+ body.njh-offline #classicCreator .cc-bottom-form{align-content:flex-start;align-items:flex-start;padding:4px 6px;overflow:auto;scroll-padding-top:22px}
+ body.njh-offline #characterScreen.screen,body.njh-offline #classicCreator.cc-paint{scroll-padding-top:22px}
 }
