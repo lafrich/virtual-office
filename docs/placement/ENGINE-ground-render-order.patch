@@ -1,0 +1,22 @@
+diff --git a/world-builder/builder.js b/world-builder/builder.js
+index a9b4612..118527c 100644
+--- a/world-builder/builder.js
++++ b/world-builder/builder.js
+@@ -586,6 +586,9 @@ const tilePalette={
+ const baseGround=new THREE.Mesh(new THREE.PlaneGeometry(1,1),texMat('grass',1,1));
+ baseGround.rotation.x=-Math.PI/2;baseGround.position.y=0;
+ baseGround.name='Unbounded ground';scene.add(baseGround);
++// Flat ground always draws first: iso billboards use renderOrder 20+depth*200 (negative when x+z<0) and
++// depthWrite=false, so ground drawn after them erased every sprite north-west of the origin (NJH 0.1.2 audit).
++baseGround.renderOrder=-1e6;
+ const nativeGrass=cityTexture('grass');
+ if(nativeGrass){baseGround.material.map=nativeGrass;baseGround.material.needsUpdate=true;}
+ 
+@@ -687,6 +690,7 @@ function rebuildTerrain(force=true){
+   mesh.instanceMatrix.needsUpdate=true;
+   if(mesh.instanceColor)mesh.instanceColor.needsUpdate=true;
+   mesh.frustumCulled=false;
++  mesh.renderOrder=-1e6+1; // flat terrain before every iso billboard (see baseGround)
+   tileGround.add(mesh);
+  }
+  rebuildGrid(b);
