@@ -32,8 +32,8 @@ test('traffic clip checker catches the 22 Nov cases on the old lanes',()=>{
  try{
   const r=check(tmp),has=(rule,v)=>r.fails.some(f=>f.rule===rule&&f.vehicle===v);
   assert.ok(has('T4','sedan'),'sedan half hidden under house roofs');
-  assert.ok(has('T1','vehicle-luy67o'),'taxi into the tree');
-  assert.ok(has('T6','vehicle-luy67o'),'taxi cannot respawn');
+  // placement 1 Dec 2026: the Angsana and Rumah 12 that the old taxi lane ran into are off that lane now,
+  // so the taxi case is covered by the tree probe below instead of the old lane.
   assert.ok(has('T6','vehicle-jff4pv'),'maxim cannot respawn');
  }finally{fs.rmSync(tmp,{force:true});}
 });
@@ -48,6 +48,19 @@ test('parked vehicle on a building lot fails (T1)',()=>{
  try{
   const r=check(tmp);
   assert.ok(r.fails.some(f=>f.vehicle==='probe-parked'&&f.rule==='T1'&&f.hit==='njh-minimarket'));
+ }finally{fs.rmSync(tmp,{force:true});}
+});
+
+test('vehicle parked on a tree trunk fails (T1)',()=>{
+ const raw=JSON.parse(fs.readFileSync(CITY,'utf8'));
+ const objs=raw.record.document.objects;
+ const tree=objs.find(o=>o.id==='jakarta-green-v5-22249');
+ objs.push({id:'probe-tree',type:'vehicle',vehicleId:'sedan_red',x:tree.x,z:tree.z,scale:1,motion:{enabled:false,mode:'road'}});
+ const tmp=path.join(os.tmpdir(),'njh-traffic-clip-tree-'+process.pid+'.city.json');
+ fs.writeFileSync(tmp,JSON.stringify(raw));
+ try{
+  const r=check(tmp);
+  assert.ok(r.fails.some(f=>f.vehicle==='probe-tree'&&f.rule==='T1'&&f.hit==='jakarta-green-v5-22249'));
  }finally{fs.rmSync(tmp,{force:true});}
 });
 

@@ -163,7 +163,8 @@ test('wires core + 7 r7 READY interiors; only Warung Kopi stays pending / Belum 
  assert.equal(oldIchsanStreet,null);
  assert.equal(api.resolveTemplate('njh_kos'),'njh_kos_noor');
  // offline 0.1.2: the Pecel Lele tent moved from (-26,37.5) to (-28,35.5) so it stops stacking on the stalls/Sate tent
- const tent=api.nearestEnterable(document.objects,-27.0,36.5,1.25);
+ // placement 1 Dec 2026: Pecel Lele tent re-placed in Pasar Barat at (-20.5,37.5) (visual bounds); query its use point
+ const tent=api.nearestEnterable(document.objects,-20.5,38.0,1.25);
  assert.equal(tent.o.id,'njh-tenda-pecel-lele');
  assert.equal(tent.o.njhInteriorPending,false);
  assert.equal(tent.o.njhInteriorTemplate,'njh_pecel_lele_tenda');
@@ -522,19 +523,21 @@ test('places NJH Mart on a free 5x4 main-road lot with a sidewalk use tile',()=>
 
  const bench=document.objects.find(o=>o.id==='njh-atm-16');
  // offline 0.1.2: the bench moved from (-22.5,55.9) so it no longer sits side by side with Pos Ronda (overlap guard)
- assert.equal(bench.x,-23.0);
- assert.equal(bench.z,56.4);
- const sit={id:'bench-sit',type:'avatar',x:-23.0,z:57.4,scale:1,collision:true};
+ // placement 1 Dec 2026: grid-snapped (0.25) by tools/offline/placement
+ assert.equal(bench.x,-22.75);
+ assert.equal(bench.z,56.5);
+ const sit={id:'bench-sit',type:'avatar',x:-22.75,z:57.5,scale:1,collision:true};
  assert.equal(typ(-23,57),'grass');
- const sitCheck=physics.check(sit,{x:-23.0,z:57.4},document.objects,document.map,catalog,style,new Map());
+ const sitCheck=physics.check(sit,{x:-22.75,z:57.5},document.objects,document.map,catalog,style,new Map());
  assert.equal(sitCheck.ok,true,'nudged bench still has a free sit tile, got '+sitCheck.reason+' '+sitCheck.id);
  const pole=document.objects.find(o=>o.id==='njh-atm-15');
  // offline 0.1.2: half a tile east so the pole no longer covers the NJH Mart sprite base (overlap guard)
- assert.equal(pole.x,-21.5);
- assert.equal(pole.z,58.5);
+ assert.equal(pole.x,-21.25);
+ assert.equal(pole.z,59.5);
  const papan=document.objects.find(o=>o.id==='njh-atm-17');
  // offline 0.1.2: moved off Pos Ronda Lapangan / the sidewalk pot (they shared a footprint at -21.2,54.5)
- assert.equal(papan.x,-13.7);
+ // placement 1 Dec 2026: grid-snapped
+ assert.equal(papan.x,-13.75);
  assert.equal(papan.z,63.0);
 
  const kost=document.objects.find(o=>o.id==='njh-kos-noor');

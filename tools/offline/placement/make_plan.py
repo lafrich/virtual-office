@@ -265,7 +265,7 @@ REGIONS.append(('south', [
  keep('njh-minimarket', reserve=front('njh-minimarket')), keep('ref-infill-extra-136'),
  keep('njh-atm-16', grid=0.25), keep('njh-atm-15', GS, grid=0.25), keep('njh-se1-h3', reserve=front('njh-se1-h3')),
  keep('njh-atm-17', GS, grid=0.25), keep('jakarta-v3-13541', reserve=front('jakarta-v3-13541')),
- keep('njh-kos-noor', grid=0.25), keep('njh-atm-11', GS, grid=0.25),
+ keep('njh-atm-11', GS, grid=0.25),
  keep('njh-sw2-h4', reserve=front('njh-sw2-h4')), keep('njh-sw3-h1', reserve=front('njh-sw3-h1')),
  keep('njh-se3-h3', reserve=front('njh-se3-h3')), keep('njh-se3-h5', reserve=front('njh-se3-h5')),
  keep('ref-infill-extra-169', reserve=front('ref-infill-extra-169')), keep('njh-se1-h4', reserve=front('njh-se1-h4')),

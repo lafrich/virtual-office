@@ -55,7 +55,7 @@
    "interiorTemplate": "njh_kos_ichsan",
    "homeSpawn": [
     -26.25,
-    71.3
+    71.5
    ],
    "partnerPlayer": "t_noor",
    "lobbyDoorId": "njh_door_kos_cove_lobby",
@@ -69,7 +69,7 @@
    "interiorTemplate": "njh_kos_noor",
    "homeSpawn": [
     -26.25,
-    71.3
+    71.5
    ],
    "partnerPlayer": "t_ichsan",
    "lobbyDoorId": "njh_door_kos_cove_lobby",
@@ -480,21 +480,21 @@
    "facing": "sw",
    "doorPoint": [
     -26.25,
-    70.8
+    71.0
    ],
    "useTile": [
     -27.0,
-    70.8
+    71.0
    ],
    "usePoint": [
     -26.25,
-    71.3
+    71.5
    ],
    "footprintRect": [
     -29.0,
     -23.5,
-    66.2,
-    70.8
+    66.4,
+    71.0
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null

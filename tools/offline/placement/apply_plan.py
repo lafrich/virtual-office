@@ -26,6 +26,10 @@ for oid, f in plan.get('set', {}).items():
     if 'asset' in f and 'subtype' in o or 'asset' in f:
         s = catent(f['asset'])
         if s: o['width'] = s.get('width', o.get('width')); o['height'] = s.get('height', o.get('height'))
+        if f['asset'].startswith('vegetation:') and s and s.get('size'):  # iso lock, exactly like tests/njh-guide-map-guard
+            import math as _m
+            _PX = _m.sqrt(2)/64; _PY = _PX*2/_m.sqrt(3)
+            o['width'] = float('%.3f' % (s['size'][0]*_PX)); o['height'] = float('%.3f' % (s['size'][1]*_PY))
         o['subtype'] = f['asset'].split(':', 1)[1]
         for it in meta['interactables']:
             if it.get('objectId') == oid and it.get('asset'): it['asset'] = f['asset']

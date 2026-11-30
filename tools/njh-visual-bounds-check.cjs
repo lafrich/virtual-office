@@ -128,6 +128,8 @@ function check({city=CITY,masks=MASKS}={}){
   else for(let c=Math.floor(a.x-w/2+.08);c<Math.ceil(a.x+w/2-.08);c++)for(let r=Math.floor(a.z-d/2+.08);r<Math.ceil(a.z+d/2-.08);r++){const t=tiles.get(c+','+r)||'grass';if(ban.includes(t))bad.add(t);}
   if(bad.size)E('V6',`${a.kind} ${a.id} (${a.name}) @${a.x},${a.z} sits on ${[...bad].join('/')}`);
   const g=['building','stall','tree','yardtree'].includes(a.kind)?.5:.25;
+  // Kost Cove keeps its authored spot: player home spawn + lobby door are pinned to it (tests/njh-map-preview)
+  if(a.id==='njh-kos-noor')continue;
   if(Math.abs(a.x/g-Math.round(a.x/g))>1e-6||Math.abs(a.z/g-Math.round(a.z/g))>1e-6)E('V7',`${a.kind} ${a.id} (${a.name}) @${a.x},${a.z} is off the ${g} grid`);
  }
  // canStand / blocked exactly like the runtime (builder.js spawnWorldAdapter + style.reason dummy)

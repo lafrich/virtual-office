@@ -33,11 +33,13 @@ test('approved swaps: prayer mat and siomay cart replace placeholders',()=>{
  assert.ok(!(meta.pendingAssets||[]).some(row=>row.asset==='object:njh_penanda_doa'||row.id==='njh-penanda-doa'));
  const pray=meta.interactables.find(x=>x.objectId==='njh-penanda-doa');
  assert.equal(pray.asset,'pipeline:id_mainkan_prayer_mat');
- assert.deepEqual(pray.usePoint,[-11.5,24.5]);
+ // placement 1 Dec 2026 (preview/njh-apk-placement): mat moved next to the Mushola (visual-bounds V1/V5 fix)
+ assert.deepEqual(pray.usePoint,[-20.5,28.0]);
  const siomay=meta.interactables.find(x=>x.objectId==='njh-lapak-siomay-batagor');
  assert.equal(siomay.asset,'pipeline:id_mainkan_siomay_cart');
  // offline 0.1.2: cart moved to the market's south edge (-25.5,40.5) so it no longer stacks on the tents
- assert.deepEqual(siomay.usePoint,[-25.5,41.5]);
+ // placement 1 Dec 2026: cart re-snapped inside Pasar Barat so its NPC stands in front (visual-bounds V5)
+ assert.deepEqual(siomay.usePoint,[-12.5,36.0]);
 });
 
 test('vehicle catalog uses real PNG sizes and play art does not clamp to footprint',()=>{
@@ -93,13 +95,14 @@ test('Kang Parkir and Manusia Silver sit on r=41.5, trees left door/use/spawn ti
  assert.equal(byId['ref-ambient-9'].z,41.5);
  assert.equal(byId['ref-ambient-11'].z,41.5);
  // offline 0.1.2: trees re-placed by tools/offline/layout (their canopies covered Toko Loak, stalls and houses)
+ // placement 1 Dec 2026: trees re-placed on visual bounds (canopy off roofs, >=2x LGR human height, grid snap)
  const moved={
-  'jakarta-green-v5-22249':[37.5,22.0],
-  'jakarta-green-v5-22258':[25.0,57.0],
-  'jakarta-green-v5-22445':[-26.0,49.5],
-  'jakarta-green-v5-22447':[22.0,62.5],
-  'jakarta-green-v5-22452':[22.5,57.0],
-  'jakarta-green-v5-22589':[-47.0,62.0]
+  'jakarta-green-v5-22249':[10.0,49.0],
+  'jakarta-green-v5-22258':[23.0,55.5],
+  'jakarta-green-v5-22445':[-18.0,50.0],
+  'jakarta-green-v5-22447':[22.0,57.0],
+  'jakarta-green-v5-22452':[31.0,56.0],
+  'jakarta-green-v5-22589':[-28.0,49.0]
  };
  for(const [id,pos] of Object.entries(moved)){
   assert.equal(byId[id].x,pos[0],id+' x');
