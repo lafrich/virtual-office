@@ -114,13 +114,14 @@ def run(items, statics, ctx, iters=60000, seed=7, log=print):
                     if unary(o,x,z)>=100: continue
                     c=ocost(i,x,z)
                     if c<bestc: bestc,bp=c,(x,z)
-            if bestc>20 and not o['pin'] and ctx.get('east'):
-                was=o['anyblock']; o['anyblock']=True; found=False
+            if bestc>20 and not o['pin'] and not o.get('noeast') and ctx.get('east'):
+                was=o['anyblock']; o['anyblock']=True; found=False; emin=1e9
                 for (x,z) in ctx['east']:
                     if unary(o,x,z)>=100: continue
-                    c=ocost(i,x,z)
+                    c=ocost(i,x,z); emin=min(emin,c)
                     if c<bestc*0.5 and c<bestc-5: bestc,bp=c,(x,z); found=True
                 if not found: o['anyblock']=was
+                log('   east min',round(emin,1))
             o['x'],o['z']=bp
             log('  ',o['id'],'->',bp,round(bestc,1))
     log('anneal end',round(total(),1))

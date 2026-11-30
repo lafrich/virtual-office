@@ -183,7 +183,7 @@ def tiles_ok(o,x,z):
 items=[]
 for o in movable:
     items.append(dict(id=o['id'],x=o['x'],z=o['z'],x0=o['_x0'],z0=o['_z0'],fp=fp_of(o),cat=cat_of(o),solid=solid(o),
-        pin=o['id'] in PIN,anyblock=bool(o.get('_anyblock')) or abs(o['x']-o['_x0'])>20,
+        pin=o['id'] in PIN,noeast=bool(doors.get(o['id']) or inter.get(o['id'])),anyblock=bool(o.get('_anyblock')) or abs(o['x']-o['_x0'])>20,
         use=[(u[0]-o['_x0'],u[1]-o['_z0']) for u in door_points(o,0,0)]))
 statics=[dict(id=p['id'],x=p['x'],z=p['z'],fp=p['fp'],solid=p['solid'],use=[]) for p in placed[:len([1 for o in fixed if not(L.is_flat(masks.get(o['id'],{})) or fp_of(o) is None)])]]
 anneal.run(items,statics,dict(tiles_ok=tiles_ok,in_market=in_market,bit=anneal.Bit(S),east=[(x*1.0,z*1.0) for x in range(-5,19) for z in range(16,75)]),iters=int(os.environ.get('NJH_ITERS','40000')))
