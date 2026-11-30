@@ -1124,7 +1124,10 @@ function runAction(action,args={}){
   worship:node?.id?.startsWith('prayer_')?node.id:'prayer'
  }[action];
  const inWarteg=(bridge?.interiorKind?.()||root.VLNjhPlayInteriors?.kind?.())==='warteg';
- if(required&&node?.id!==required&&!((action==='eat'||(action==='coffee'&&coffeeAtWarteg()))&&inWarteg)&&!interiorAct&&!seating){
+ // 0.1.2-offline: one building can carry two sites (WC Umum / Mandi Umum); the menu lists
+ // both, so accept the required site when it is within the same reach as nearest().
+ const reqNear=!!required&&node?.id!==required&&(()=>{const p=getPos();return sites.some(s=>s.id===required&&!s.placeholder&&Math.hypot(p.x-s.x,p.z-s.z)<2.5);})();
+ if(required&&node?.id!==required&&!reqNear&&!((action==='eat'||(action==='coffee'&&coffeeAtWarteg()))&&inWarteg)&&!interiorAct&&!seating){
   message('Dekati '+(sites.find(s=>s.id===required)?.label||required)+' dahulu.');return {ok:false,reason:'Lokasi aksi tidak sesuai'};
  }
  if(hooked?.args){for(const k of Object.keys(hooked.args))if(args[k]==null)args[k]=hooked.args[k];}
