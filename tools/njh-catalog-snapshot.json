@@ -2461,6 +2461,51 @@
    }
   },
   {
+   "file": "pipeline:id200_tanaman_pohon_kelapa_pesisir",
+   "id": "id200_tanaman_pohon_kelapa_pesisir",
+   "source": "pipeline-street",
+   "group": "prop",
+   "objectCategory": "plant",
+   "footprint": [
+    2.7,
+    2.7
+   ],
+   "width": 3.72,
+   "height": 4.04,
+   "pivot": [
+    84,
+    159
+   ],
+   "size": [
+    186,
+    202
+   ],
+   "published": true,
+   "collision": false,
+   "variants": {
+    "sw": {
+     "size": [
+      186,
+      202
+     ],
+     "pivot": [
+      84,
+      159
+     ]
+    },
+    "se": {
+     "size": [
+      186,
+      210
+     ],
+     "pivot": [
+      84,
+      167
+     ]
+    }
+   }
+  },
+  {
    "file": "pipeline:id200_tanaman_pohon_mangga_rindang",
    "id": "id200_tanaman_pohon_mangga_rindang",
    "source": "pipeline-street",

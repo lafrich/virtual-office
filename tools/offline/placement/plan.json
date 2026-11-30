@@ -423,7 +423,7 @@
   ],
   "jakarta-v3-8252": [
    -44.5,
-   22.5
+   22.25
   ],
   "jakarta-green-v5-22787": [
    -45.0,
@@ -509,6 +509,10 @@
    31.5,
    56.5
   ],
+  "ref-north-row-a": [
+   -47.5,
+   48.0
+  ],
   "ref-west-center-a": [
    -38.5,
    49.0
@@ -521,9 +525,13 @@
    -39.5,
    55.0
   ],
+  "njh-bengkel": [
+   -48.0,
+   68.0
+  ],
   "njh-wc-umum": [
    -40.0,
-   69.0
+   68.5
   ],
   "njh-sw3-h2": [
    -40.0,
@@ -533,6 +541,10 @@
    -48.5,
    60.0
   ],
+  "njh-atm-14": [
+   -43.75,
+   55.0
+  ],
   "njh-atm-04": [
    -42.75,
    48.0
@@ -541,25 +553,21 @@
    -43.0,
    61.0
   ],
-  "njh-atm-06": [
-   -43.0,
-   63.75
-  ],
   "njh-atm-08": [
-   -36.75,
+   -36.25,
    67.0
-  ],
-  "njh-atm-14": [
-   -43.75,
-   55.0
   ],
   "njh-atm-09": [
    -38.0,
    64.75
   ],
+  "njh-atm-06": [
+   -45.0,
+   53.25
+  ],
   "njh-atm-18": [
-   -49.75,
-   62.75
+   -50.0,
+   62.25
   ],
   "njh-se1-h2": [
    -21.5,
@@ -572,6 +580,10 @@
   "njh-atm-16": [
    -22.75,
    56.5
+  ],
+  "njh-atm-15": [
+   -21.5,
+   59.5
   ],
   "njh-se1-h3": [
    -24.5,
@@ -598,8 +610,8 @@
    49.0
   ],
   "jakarta-green-v5-22413": [
-   -45.0,
-   48.0
+   -25.0,
+   49.5
   ],
   "jakarta-green-v5-22445": [
    -3.0,
@@ -622,15 +634,15 @@
    49.0
   ],
   "jakarta-green-v5-22447": [
-   -42.0,
-   23.5
+   2.0,
+   49.0
   ],
   "njh-atm-01": [
    -50.25,
    15.0
   ],
   "jakarta-green-v5-22715": [
-   -49.25,
+   -49.0,
    16.5
   ],
   "jakarta-green-v5-22716": [
@@ -655,21 +667,8 @@
    "id": "njh-kt-pohon-1",
    "name": "Pohon mangga pekarangan",
    "asset": "pipeline:id200_tanaman_pohon_mangga_rindang",
-   "x": 21.5,
-   "z": 24.0,
-   "rotation": 0,
-   "scale": 1,
-   "tags": [
-    "njh-apk-placement"
-   ],
-   "layer": "vegetation"
-  },
-  {
-   "id": "njh-kt-pohon-2",
-   "name": "Pohon rambutan pekarangan",
-   "asset": "pipeline:id200_tanaman_pohon_rambutan",
-   "x": 34.5,
-   "z": 39.5,
+   "x": 32.5,
+   "z": 37.0,
    "rotation": 0,
    "scale": 1,
    "tags": [
@@ -683,6 +682,19 @@
    "asset": "pipeline:id200_tanaman_pohon_sawo",
    "x": 27.5,
    "z": 39.5,
+   "rotation": 0,
+   "scale": 1,
+   "tags": [
+    "njh-apk-placement"
+   ],
+   "layer": "vegetation"
+  },
+  {
+   "id": "njh-kt-pohon-4",
+   "name": "Pohon kelapa pekarangan",
+   "asset": "pipeline:id200_tanaman_pohon_kelapa_pesisir",
+   "x": 22.0,
+   "z": 24.5,
    "rotation": 0,
    "scale": 1,
    "tags": [
@@ -706,8 +718,8 @@
    "id": "njh-kt-pagar-2",
    "name": "Pagar roster",
    "asset": "pipeline:id200_rumah_pagar_roster",
-   "x": 25.0,
-   "z": 38.5,
+   "x": 34.0,
+   "z": 39.25,
    "rotation": 90,
    "scale": 1,
    "tags": [
@@ -718,8 +730,8 @@
    "id": "njh-kt-parabola",
    "name": "Parabola rumah",
    "asset": "pipeline:id200_rumah_parabola_rumah",
-   "x": 32.75,
-   "z": 36.5,
+   "x": 33.0,
+   "z": 25.75,
    "rotation": 0,
    "scale": 1,
    "tags": [
@@ -744,18 +756,6 @@
    "asset": "pipeline:id200_tanaman_bougenville_berbunga",
    "x": 21.25,
    "z": 34.0,
-   "rotation": 0,
-   "scale": 1,
-   "tags": [
-    "njh-apk-placement"
-   ]
-  },
-  {
-   "id": "njh-kt-bougenville-2",
-   "name": "Bougenville",
-   "asset": "pipeline:id200_tanaman_bougenville_berbunga",
-   "x": 32.5,
-   "z": 25.75,
    "rotation": 0,
    "scale": 1,
    "tags": [
@@ -1051,6 +1051,10 @@
   "njh-sw2-h1"
  ],
  "npcs": [
+  [
+   -49.3,
+   48.7
+  ],
   [
    -13.3,
    26.2

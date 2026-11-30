@@ -163,6 +163,7 @@ REGIONS.append(('pasar-barat', [
 def gsnap(v, g=0.5): return round(v/g)*g
 def keep(oid, ground=G, r=2.0, dx=0.0, dz=0.0, grid=0.5, **kw):
     o = B[oid]; x, z = gsnap(o["x"]+dx, grid), gsnap(o["z"]+dz, grid)
+    if 'reserve' not in kw and masks.by[oid]['m']['cat'] == 'building': kw['reserve'] = front(oid, 1.5)
     return it(oid, (x, z), (x-r, x+r, z-r, z+r), ground, grid=grid, **kw)
 # ---------------------------------------------------------------- NW kampung: houses stay (grid snap), plaza props come in
 NW = (-51, -36, 21, 41)
@@ -254,9 +255,10 @@ REGIONS.append(('south', [
  keep('njh-bengkel', reserve=front('njh-bengkel')), keep('njh-wc-umum', reserve=front('njh-wc-umum')),
  it('njh-sw3-h2', (-44.0, 68.5), (-51, -36, 46, 71), G, reserve=front('njh-sw3-h2')),
  it('njh-tenda-hobo', (-49.5, 60.0), (-51, -36, 58, 64), G),
- keep('njh-atm-04', GS, grid=0.25), keep('njh-atm-05', GS, r=4, grid=0.25), keep('njh-atm-06', GS, grid=0.25),
- keep('njh-atm-08', GS, grid=0.25), keep('njh-atm-14', GS, grid=0.25), keep('njh-atm-09', GS, grid=0.25),
+ keep('njh-atm-14', GS, grid=0.25), keep('njh-atm-04', GS, grid=0.25), keep('njh-atm-05', GS, r=4, grid=0.25),
+ keep('njh-atm-08', GS, grid=0.25), keep('njh-atm-09', GS, grid=0.25),
  keep('njh-atm-10', GS, grid=0.25),
+ it('njh-atm-06', (-40.0, 57.5), (-51, -36, 46, 71), GS, grid=0.25),
  it('njh-atm-18', (-37.0, 66.0), (-51, -36, 46, 71), GS, grid=0.25),
  keep('njh-se1-h2', reserve=front('njh-se1-h2')), keep('ref-infill-extra-137', reserve=front('ref-infill-extra-137')),
  keep('njh-minimarket', reserve=front('njh-minimarket')), keep('ref-infill-extra-136'),
@@ -269,6 +271,8 @@ REGIONS.append(('south', [
 ]))
 # ---------------------------------------------------------------- trees last (yards / open grass, never on roofs)
 TR = (-51, 39, 21, 71)
+# life NPCs bound to buildings outside the layout regions (positions from tools/njh-visual-bounds-check.cjs)
+W.npcs.append((-49.3, 48.7))  # npc_hansip at Pos Hansip Kali
 REGIONS.append(('trees', [
  it('jakarta-green-v5-22589', (-46.0, 62.0), TR, G),
  it('jakarta-green-v5-22413', (-45.5, 48.0), TR, G),
@@ -278,7 +282,7 @@ REGIONS.append(('trees', [
  it('jakarta-green-v5-22585', (-2.5, 70.0), TR, G),
  it('jakarta-green-v5-22588', (10.0, 70.0), TR, G),
  it('jakarta-green-v5-22249', (21.5, 22.5), TR, G),
- it('jakarta-green-v5-22447', (-37.5, 34.0), TR, G),
+ it('jakarta-green-v5-22447', (21.0, 27.5), TR, G),
 ]))
 # north edge props off the 0.25 grid (sidewalk pots / jemuran at z~15)
 REGIONS.append(('north-edge', [keep(i, GS, r=1.0, grid=0.25) for i in ('njh-atm-01', 'jakarta-green-v5-22715', 'jakarta-green-v5-22716', 'jakarta-green-v5-22720', 'jakarta-green-v5-22721', 'jakarta-green-v5-22722')]))
@@ -288,6 +292,10 @@ HOLD = ['njh-nw1-h3', 'njh-nw2-h3', 'njh-sw2-h1']
 plan['hold'] = HOLD
 # ---------------------------------------------------------------- run
 placed_init()
+# every building that no region moves keeps its door strip clear (trees/props must not land on it)
+for p in list(W.placed):
+    if p['kind'] == 'building' and p['id'] not in LAYOUT:
+        for r in front(p['id'], 1.5): W.reserved.append(('r:'+p['id'], (p['x']+r[0], p['x']+r[1], p['z']+r[2], p['z']+r[3])))
 for s in [(-14.5, 30.5), (-12.5, 30.5), (-14.5, 32.5), (-12.5, 32.5)]:
     W.reserved.append(('spawn', (s[0]-.6, s[0]+.6, s[1]-.6, s[1]+.6)))
 # home spawn + door use points stay clear

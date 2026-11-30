@@ -44,7 +44,7 @@ class World:
             if ar < 0.02: continue
             ks = {k, pk}
             if self.in_market(x, z) or self.in_market(p['x'], p['z']): self.why='market overlap %.2f %s'%(ar,p['id']); return False
-            if base_cover(A, (x, z), B, (p['x'], p['z'])) > 0.05: self.why='base '+p['id']; return False
+            if base_cover(A, (x, z), B, (p['x'], p['z'])) > 0.045: self.why='base '+p['id']; return False
             if abs((x+z)-(p['x']+p['z']))/math.sqrt(2) < 1.5 and ar > 0.05: self.why='side '+p['id']; return False
             if 'tree' in ks:
                 other = pk if k == 'tree' else k

@@ -422,21 +422,21 @@
    "facing": "sw",
    "doorPoint": [
     -48.0,
-    70.5
+    70.0
    ],
    "useTile": [
     -48.0,
-    70.5
+    70.0
    ],
    "usePoint": [
     -48.0,
-    71.0
+    70.5
    ],
    "footprintRect": [
     -50.0,
     -46.0,
-    66.5,
-    70.5
+    66.0,
+    70.0
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null
@@ -451,21 +451,21 @@
    "facing": "sw",
    "doorPoint": [
     -40.0,
-    70.85
+    70.35
    ],
    "useTile": [
     -40.0,
-    70.85
+    70.35
    ],
    "usePoint": [
     -40.0,
-    71.35
+    70.85
    ],
    "footprintRect": [
     -42.0,
     -38.0,
-    67.15,
-    70.85
+    66.65,
+    70.35
    ],
    "baymaxDoorId": null,
    "baymaxInteractionId": null
@@ -726,7 +726,7 @@
    "kind": "sit",
    "side": "front",
    "usePoint": [
-    -48.0,
+    -47.5,
     49.5
    ],
    "asset": "pipeline:pos_ronda",
@@ -1082,7 +1082,7 @@
    "kind": "arrest",
    "side": "front",
    "usePoint": [
-    -48.0,
+    -47.5,
     49.5
    ],
    "asset": "pipeline:pos_ronda"
