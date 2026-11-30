@@ -215,3 +215,8 @@ Wish-list (not blocking): LGR sprites for the old placeholder NPCs incl. Ibu Pas
 - njh-nw1-h3 — Rumah warga 03 (pipeline:rumah_kampung_e) at 28,23.5
 - njh-nw2-h3 — Rumah warga 07 (pipeline:rumah_kampung_b) at 28.5,31
 - njh-sw2-h1 — Rumah warga 12 (pipeline:rumah_kampung_a) at 33.5,38.5
+
+## 4-view self-check (1 Dec 2026, on 7c9dccb)
+- **Asset facings (LFB "four views"):** all 91 assets on the map were sheeted in sw/se/ne/nw (`docs/placement/renders/FOUR-VIEWS-ASSETS.jpg`, red = facing used; `tools/offline/placement/fourview_assets.py`). Every facing used on the map has real art. The 8 rotated objects (5 × rot 90 houses/fence, 2 rot-90 zebra, 7 selokan grills, dock rot 270) use their real `se`/`nw` PNG. Scale is consistent between views and there is no mirrored sign text (the id200 houses carry no text). Found: nothing to fix.
+- **Camera rotations:** the game camera is fixed at direction (+1,+1); there is no in-game camera rotation. The test-only bundle patch (`setDir`, not committed to the engine) shows that at (−1,+1) and (+1,−1) most building sprites vanish (one-sided billboards), and at (−1,−1) the sprites draw mirrored. Rotated cameras are therefore not a player state, so hidden-NPC, tree-on-roof and awning checks apply to the in-game view (+1,+1), where the mask-based checks pass. Pixel-checked closeups: Hansip, Siomay, Ibu Pasar and Babeh Loak are visible. Contact sheet: `docs/placement/renders/FOUR-VIEWS-AFTER.jpg`. Note for Baymax: if camera rotation is ever wanted, the engine needs view-dependent variants and double-sided or re-picked sprites.
+- Tool: `tools/offline/placement/four-views.mjs` (needs the test-only `setDir`/`probe4v` patch in the bundle copy).
